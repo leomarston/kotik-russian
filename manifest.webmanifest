@@ -1,0 +1,20 @@
+{
+  "name": "Котик: tiny Russian cartoons",
+  "short_name": "Котик",
+  "description": "A swipe feed of tiny cartoons that teach you Russian, level A2–B1.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E8492F",
+  "theme_color": "#0D4A4D",
+  "categories": ["education"],
+  "icons": [
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

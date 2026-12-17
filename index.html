@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Котик: tiny Russian cartoons</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Котик is a swipe feed of tiny cartoons that teach you Russian, level A2–B1.">
+<meta name="theme-color" content="#0D4A4D">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Котик">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <!-- the Kotik mark: colour plate first, then the ink plate printed slightly off register -->
+  <symbol id="cat" viewBox="0 0 100 100">
+    <path fill="#EFB23C" d="M17 47C14 31 15 13 20 7c8 3 15 10 20 17 6-2 14-2 20 0 5-7 12-14 20-17 5 6 6 24 3 40 7 15 3 33-13 39-12 5-28 5-40 0C14 80 10 62 17 47Z"/>
+    <path fill="#E8492F" d="M23 32c-1-7-1-12 0-15 5 3 9 7 12 12-5 0-9 1-12 3ZM77 32c1-7 1-12 0-15-5 3-9 7-12 12 5 0 9 1 12 3Z"/>
+    <path fill="#E8492F" d="m50 27 4 5-4 5-4-5Zm0 11.5 3 3.7-3 3.7-3-3.7Z"/>
+    <path fill="#FBF0D9" d="M50 63c9-2 19 2 19 10 0 9-9 13-19 13s-19-4-19-13c0-8 10-12 19-10Z"/>
+    <path fill="#FBF0D9" d="M22 51h22c0 8-4 13-11 13s-11-5-11-13ZM56 51h22c0 8-4 13-11 13s-11-5-11-13Z"/>
+    <g transform="translate(1.4 -1.2)" fill="none" stroke="#1B2138" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 47C14 31 15 13 20 7c8 3 15 10 20 17 6-2 14-2 20 0 5-7 12-14 20-17 5 6 6 24 3 40 7 15 3 33-13 39-12 5-28 5-40 0C14 80 10 62 17 47Z"/>
+      <path d="M21 51h24M55 51h24M22 52c0 7 4 12 11 12s11-5 11-12M56 52c0 7 4 12 11 12s11-5 11-12"/>
+      <path stroke-width="2.8" d="M41 74c1 5 8 5 9 0 1 5 8 5 9 0M50 74v-4M24 72 8 69M25 78 10 82M76 72l16-3M75 78l15 4"/>
+    </g>
+    <path fill="#1B2138" d="M33 50h9c0 6-2 9-4.5 9S33 56 33 50ZM67 50h9c0 6-2 9-4.5 9S67 56 67 50Z"/>
+    <path fill="#E8492F" stroke="#1B2138" stroke-width="2.4" stroke-linejoin="round" d="M44.5 65c3-1.5 8-1.5 11 0-1 3-3.5 5-5.5 5s-4.5-2-5.5-5Z"/>
+  </symbol>
+</svg>
+
+<div id="app">
+  <main id="feed" aria-label="Episodes">
+    <div id="scroller" tabindex="-1"></div>
+    <div id="fx" aria-hidden="true"></div>
+    <div id="brand" aria-hidden="true">К<svg><use href="#cat"/></svg>тик</div>
+    <button id="filter" class="tag" hidden></button>
+    <div id="seek" role="slider" tabindex="0" aria-label="Position in the episode" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"><i class="track"><b></b></i><i class="knob"><svg aria-hidden="true"><use href="#cat"/></svg></i><output></output></div>
+  </main>
+
+  <section id="page-topics" class="page" aria-labelledby="h-topics" hidden></section>
+  <section id="page-saved" class="page" aria-labelledby="h-saved" hidden></section>
+  <section id="page-me" class="page" aria-labelledby="h-me" hidden></section>
+
+  <nav id="tabs" aria-label="Main">
+    <button data-tab="feed" aria-current="page"><span class="ic"></span>Feed</button>
+    <button data-tab="topics"><span class="ic"></span>Topics</button>
+    <button data-tab="saved"><span class="ic"></span>Saved</button>
+    <button data-tab="me"><span class="ic"></span>Me</button>
+  </nav>
+
+  <div id="arrows"><button data-go="-1" aria-label="Previous episode"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="m9 25 11-11 11 11"/></svg></button><button data-go="1" aria-label="Next episode"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="m9 15 11 11 11-11"/></svg></button></div>
+
+  <div id="gate">
+    <div class="g-top">
+      <h1 class="press" data-t="Котик">Котик</h1>
+      <svg class="g-cat" aria-hidden="true"><use href="#cat"/></svg>
+      <svg class="g-paws" viewBox="0 0 260 60" aria-hidden="true"><g id="paw"><path fill="#EFB23C" d="M6 60C2 30 10 8 34 8s34 22 29 52Z"/><path transform="translate(2 -2)" fill="none" stroke="#1B2138" stroke-width="5" stroke-linecap="round" d="M6 60C2 30 10 8 34 8s34 22 29 52M25 60V44M44 60V44"/></g><use href="#paw" x="190"/></svg>
+    </div>
+    <div class="band"></div>
+    <div class="g-sub">
+      <p class="g-line"><span lang="ru">Приве́т!</span><small>Hi! Tiny cartoons that teach you Russian, level A2–B1.</small></p>
+      <button id="start" class="btn"><span>Start with sound</span></button>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheet-h"></dialog>
+<dialog id="cards" class="cards" aria-label="Practise my words"></dialog>
+<dialog id="ask" class="ask" aria-labelledby="ask-h"></dialog>
+
+<noscript><p class="nojs">Котик needs JavaScript to draw its cartoons. Turn it on and reload the page.</p></noscript>
+
+<script>try{if(JSON.parse(localStorage.getItem('kotik.v1')||'{}').gate)document.documentElement.className='back'}catch(e){}</script>
+<script src="engine/lib.js"></script>
+<script src="engine/props-food.js"></script>
+<script src="engine/props-home.js"></script>
+<script src="engine/props-world.js"></script>
+<script src="engine/actors-animals.js"></script>
+<script src="engine/actors-people.js"></script>
+<script src="engine/sets-indoor.js"></script>
+<script src="engine/sets-outdoor.js"></script>
+<script src="engine/asmr.js"></script>
+<script src="engine/player.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

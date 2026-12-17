@@ -173,9 +173,9 @@ class RUPlayer{
   this.fps=opt.fps||30;let pt=0;const loop=n=>{requestAnimationFrame(loop);if(!this.D)return;if(a.paused&&!this.dirty)return;if(n-pt<1000/this.fps-4)return;const dt=Math.min(.1,(n-pt)/1000);pt=n;let t;if(a.paused)t=a.currentTime||this.last;else{const r=a.currentTime;t=this.last+dt*a.playbackRate;if(Math.abs(t-r)>.09||r<.05)t=r;else t+= (r-t)*.08}this.last=t;this.dirty=false;this.render(t);if(!a.paused)this.e('time',t)};requestAnimationFrame(loop)}
  on(n,f){(this.h[n]=this.h[n]||[]).push(f);return this}e(n,x){for(const f of this.h[n]||[])try{f(x)}catch(e){console.error(e)}}
  static async prepare(){if(!RUPlayer._f)RUPlayer._f=Promise.all(['400 100px Dela','700 80px Ru','800 60px Sh','600 46px Sh'].flatMap(f=>[document.fonts.load(f,'Кот ры́ба'),document.fonts.load(f,'Cat!?,.—')])).catch(()=>{});return RUPlayer._f}
- async load(item){const k=++this.tok;this.a.pause();this.D=null;this.item=item;await RUPlayer.prepare();
+ async load(item){const k=++this.tok;this.a.pause();this.D=null;if(window.REEL)REEL.playing=false;this.item=item;await RUPlayer.prepare();
   if(item.type==='video'){this.a.src=this.base+(item.src||`eps/${item.id}.mp4`);this.a.load();if(k!==this.tok)return;this.D={type:'video',dur:item.dur}}
-  else{const r=await fetch(this.base+`eps/${item.id}.json`);if(!r.ok)throw new Error('episode '+r.status);const D=await r.json();if(k!==this.tok)return;D.c=compile(D);D.hue=[...D.id].reduce((s,c)=>s+c.charCodeAt(0),0)%5;this.a.src=this.base+`eps/${item.id}.mp3`;this.a.load();this.D=D}
+  else{const r=await fetch(this.base+`eps/${item.id}.json`);if(!r.ok)throw new Error('episode '+r.status);const D=await r.json();if(k!==this.tok)return;if(D.type==='reel'){REEL.preload(D)}else D.c=compile(D);D.hue=[...D.id].reduce((s,c)=>s+c.charCodeAt(0),0)%5;this.a.src=this.base+`eps/${item.id}.mp3`;this.a.load();this.D=D}
   this.a.playbackRate=this.rate_;this.a.muted=this._m;this.last=0;this.render(0);this.dirty=true}
  async play(){const p=this.a.play();this.a.playbackRate=this.rate_;return p}
  pause(){this.a.pause()}seek(t){this.a.currentTime=t;this.last=t;this.dirty=true}
@@ -183,9 +183,9 @@ class RUPlayer{
  get rate(){return this.rate_}set rate(v){this.rate_=v;this.a.preservesPitch=true;this.a.playbackRate=v}
  get showEn(){return this._en}set showEn(v){this._en=v;this.dirty=true}get muted(){return this._m}set muted(v){this._m=v;this.a.muted=v}
  render(t){const g=this.c.getContext('2d',{alpha:false});if(!this.D)return;if(this.D.type==='video'){if(this.a.readyState>=2)g.drawImage(this.a,0,0,this.c.width,this.c.height);else{g.fillStyle=C.wall;g.fillRect(0,0,this.c.width,this.c.height);this.dirty=true}return}
-  ctx=g;if(!SPK)mkSpeck();cur=this.D;g.setTransform(this.c.width/W,0,0,this.c.width/W,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';try{frame(Math.min(t,cur.dur-.01),this._en)}catch(e){if(!this.err){this.err=1;console.error('frame',t,e)}g.setTransform(1,0,0,1,0,0)}}
+  ctx=g;if(!SPK)mkSpeck();if(this.D.type!=='reel')cur=this.D;else{REEL.playing=!this.a.paused;REEL.dirty=()=>{this.dirty=true}}g.setTransform(this.c.width/W,0,0,this.c.width/W,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';try{if(this.D.type==='reel')REEL.draw(this.D,Math.min(t,this.D.dur-.01),this._en);else frame(Math.min(t,cur.dur-.01),this._en)}catch(e){if(!this.err){this.err=1;console.error('frame',t,e)}g.setTransform(1,0,0,1,0,0)}}
  /* for tools: draw one moment without sound */
- static still(canvas,D,t,en=true){const p=RUPlayer._s||(RUPlayer._s={c:canvas,D:null,_en:en,err:0});p.c=canvas;if(p.D!==D){p.D=D;if(!D.c)D.c=compile(D);D.hue=D.hue||0}p.err=0;RUPlayer.prototype.render.call(p,t);return p.err}
+ static still(canvas,D,t,en=true){const p=RUPlayer._s||(RUPlayer._s={c:canvas,D:null,_en:en,err:0});p.c=canvas;if(p.D!==D){p.D=D;if(!D.c&&D.type!=='reel')D.c=compile(D);D.hue=D.hue||0}p.err=0;RUPlayer.prototype.render.call(p,t);return p.err}
 }
 window.RUPlayer=RUPlayer;
 })();

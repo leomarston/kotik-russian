@@ -11,11 +11,12 @@ function urls(f){const n=f.replace(/^File:/,'').trim().replace(/ /g,'_'),name=n[
  return{orig:B+p,img,vid:[`${B}transcoded/${p}/${e}.480p.vp9.webm`,`${B}transcoded/${p}/${e}.360p.mpeg4.mov`,B+p],still:w=>`${B}thumb/${p}/${w}px--${e}.jpg`,page:'https://commons.wikimedia.org/wiki/File:'+e}}
 const isVid=f=>/\.(webm|ogv|ogg|mpe?g)$/i.test(f);
 const cache=new Map();
-function load(m){if(!m||!m.f)return null;const key=m.f+(m.s||0);if(cache.has(key))return cache.get(key);const U=urls(m.f),o={ok:false,w:0,h:0,m};
- const pic=list=>{const im=new Image();let i=0;im.onload=()=>{o.el=im;o.w=im.naturalWidth;o.h=im.naturalHeight;o.ok=true;REEL.dirty&&REEL.dirty()};im.onerror=()=>{if(++i<list.length)im.src=list[i]};im.src=list[0]};
+const views=new WeakMap();function load(m){if(!m||!m.f)return null;const o=load0(m);if(o.m===m)return o;let v=views.get(m);if(!v||Object.getPrototypeOf(v)!==o){v=Object.create(o);v.m=m;views.set(m,v)}return v}
+function load0(m){const key=m.f+(m.s||0);if(cache.has(key))return cache.get(key);const U=urls(m.f),o={ok:false,w:0,h:0,m};
+ const pic=list=>{const im=new Image();let i=0;im.onload=()=>{o.el=im;o.w=im.naturalWidth;o.h=im.naturalHeight;o.ok=true;REEL.dirty&&REEL.dirty()};im.onerror=()=>{if(++i<list.length){if(list[i])im.src=list[i];else{i++;setTimeout(()=>{im.src=list[i]},1200+Math.random()*900)}}};im.src=list[0]};
  if(window.REEL_MOCK){pic([REEL_MOCK[[...m.f].reduce((a,c)=>a+c.charCodeAt(0),0)%REEL_MOCK.length]]);cache.set(key,o);return o}
- if(isVid(m.f)){const v=document.createElement('video');v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.loop=true;v.preload='auto';let i=0;v.onerror=()=>{if(++i<U.vid.length)v.src=U.vid[i]};v.onloadeddata=()=>{o.el=v;o.w=v.videoWidth;o.h=v.videoHeight;o.ok=true;if(m.s)try{v.currentTime=m.s}catch(e){}};v.src=U.vid[0];o.v=v;pic([U.still(960)])}
- else pic([U.img(1280),U.img(960),U.orig]);
+ if(isVid(m.f)){const v=document.createElement('video');v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.loop=true;v.preload='auto';let i=0;v.onerror=()=>{if(++i<6)setTimeout(()=>{if(o.v===v)v.src=U.vid[i%U.vid.length]},i>=3?1500:0)};v.onloadeddata=()=>{o.el=v;o.w=v.videoWidth;o.h=v.videoHeight;o.ok=true;if(m.s)try{v.currentTime=m.s}catch(e){}};v.src=U.vid[0];o.v=v;pic([U.still(960),U.still(500),0,U.still(960),U.still(500)])}
+ else pic([U.img(1280),U.img(960),U.img(500),0,U.img(1280),U.img(960),U.img(500),0,U.img(960),U.orig]);
  cache.set(key,o);if(cache.size>26){const k=cache.keys().next().value,q=cache.get(k);if(q.v){q.v.pause();q.v.removeAttribute('src')}cache.delete(k)}return o}
 /* what style code receives */
 const R={load,urls,

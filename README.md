@@ -1,6 +1,8 @@
-# Котик — Russian in short cartoons (A2–B1)
+# Лента — learn Russian by scrolling (A2–B1)
 
-A swipe feed of short animated stories that teach Russian. Static site, no build step, no tracking.
-Every episode is drawn live in the browser from a small script (`eps/<id>.json`) plus a soundtrack (`eps/<id>.mp3`).
+A swipe feed of short Russian videos: ten accounts of true stories, scary stories, chats, confessions, facts and riddles, plus the cartoon series «Кот и рыба».
+Static site, no build step, no tracking. Every video is drawn live in the browser from a small script (`eps/<id>.json`) and a soundtrack (`eps/<id>.mp3`).
 
-Voices: synthetic, made with [Piper](https://github.com/OHF-Voice/piper1-gpl) Russian voices (irina, denis, dmitri). Music, sound effects, drawings and stories are original. Fonts: Rubik, Shantell Sans, Dela Gothic One (SIL Open Font License).
+- Stories are original retellings; sources are listed in each video's details. Invented stories are labelled «Вымышленная история».
+- Photos and footage come from Wikimedia Commons under free licences (CC BY, CC BY-SA, CC0, public domain). Author, licence and link are shown in each video's details.
+- Voices are synthetic, made with [Piper](https://github.com/OHF-Voice/piper1-gpl) Russian voices. Music, sound effects and drawings are original. Fonts: SIL Open Font License.

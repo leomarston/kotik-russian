@@ -62,7 +62,8 @@ svg{display:block}
 #scroller{position:absolute;inset:0;overflow-y:scroll;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #scroller::-webkit-scrollbar{display:none}
 .slide{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;contain:strict;background:var(--tealD);color:var(--cream)}
-.frame{position:absolute;left:50%;top:var(--ft);width:var(--cw);height:var(--fh);margin-left:calc(var(--cw)/-2);overflow:hidden}
+.frame{position:absolute;left:var(--fx);top:var(--ft);width:var(--cw);height:var(--fh);overflow:hidden}
+.short .slide::before{content:"";position:absolute;left:calc(var(--fx) + var(--cw));top:0;bottom:calc(var(--pb) - var(--ch)*.036);width:2px;background:var(--ink);z-index:1}
 .frame>*{position:absolute;left:0;top:var(--cy);width:var(--cw);height:var(--ch)}
 .frame canvas{opacity:0;background:transparent}
 .is-live .frame canvas{opacity:1;transition:opacity .14s}
@@ -76,7 +77,7 @@ svg{display:block}
 .tap{position:absolute;inset:0;width:100%;height:100%;z-index:1}
 .tap:focus-visible{outline-offset:-6px;box-shadow:none}
 
-.rail{position:absolute;right:max(2px,calc((100% - var(--cw))/2 + 2px));bottom:calc(var(--pb) + 6px);z-index:3;display:flex;flex-direction:column;align-items:center;gap:2px}
+.rail{position:absolute;right:max(0px,var(--fx));bottom:calc(var(--pb) + 6px);z-index:3;display:flex;flex-direction:column;align-items:center;gap:2px}
 .rail button{width:50px;height:48px;display:grid;place-items:center;position:relative}
 .rail svg{width:38px;height:38px;overflow:visible;transition:transform .12s}
 .rail button:active svg{transform:scale(.88)}
@@ -100,7 +101,7 @@ svg{display:block}
 .next{--c:var(--yel);font-size:13px;white-space:nowrap}
 .next svg{width:9px;height:11px;fill:var(--ink)}
 /* short screens: a paper label above the ornament, it steps aside while the cartoon plays */
-.short .meta{left:calc((100% - var(--cw))/2 + 10px);bottom:calc(var(--pb) + 10px);max-width:calc(var(--cw) - 74px);flex-direction:column;align-items:flex-start;gap:7px}
+.short .meta{left:calc(var(--fx) + 10px);bottom:calc(var(--pb) + 10px);max-width:calc(var(--cw) - 74px);flex-direction:column;align-items:flex-start;gap:7px}
 .short .meta .tt{color:var(--ink);background:var(--cream);border:2px solid var(--ink);padding:5px 11px 7px}
 .short .meta-off .meta{opacity:0;pointer-events:none}
 /* tall screens: spare space under the picture carries the title */
@@ -110,7 +111,7 @@ svg{display:block}
 .tall .meta .chips{flex:none;order:2}
 .tall .has-next .chip{display:none}
 
-.state{position:absolute;z-index:2;left:50%;top:calc(var(--ft) + var(--cy) + var(--ch)*.36);transform:translate(-50%,-50%);display:none;flex-direction:column;align-items:center;gap:12px;text-align:center;pointer-events:none}
+.state{position:absolute;z-index:2;left:calc(var(--fx) + var(--cw)/2);top:calc(var(--ft) + var(--cy) + var(--ch)*.36);transform:translate(-50%,-50%);display:none;flex-direction:column;align-items:center;gap:12px;text-align:center;pointer-events:none}
 .is-paused .s-play,.is-need .s-play,.is-slow .s-load,.is-error .s-err{display:flex}
 .is-error .s-play,.is-error .s-load,.is-paused .s-load{display:none}
 .s-play svg{width:92px;height:92px;overflow:visible}
@@ -128,7 +129,7 @@ svg{display:block}
 #brand{position:absolute;inset:0 0 auto;height:var(--ft);padding:calc(var(--st) + 2px) 14px 0;background:var(--tealD);display:none;align-items:center;font:400 20px/1 Dela,Sh;color:var(--cream);z-index:4}
 #brand svg{width:26px;height:26px;margin:-5px -2px 0}
 .head #brand{display:flex}
-#filter{position:absolute;z-index:5;left:max(12px,calc((100% - var(--cw))/2 + 12px));top:calc(max(var(--st),var(--ft)) + 12px);font-size:15px;min-height:30px}
+#filter{position:absolute;z-index:5;left:calc(var(--fx) + 12px);top:calc(max(var(--st),var(--ft)) + 12px);font-size:15px;min-height:30px}
 #filter svg{width:11px;height:11px;stroke:var(--ink);stroke-width:3;stroke-linecap:round}
 .head #filter{left:auto;right:14px;top:calc(var(--st) + 5px);font-size:14px;min-height:27px}
 
@@ -342,8 +343,8 @@ dialog::backdrop{background:rgb(27 33 56/.55)}
 
 /* a phone held sideways */
 @media (max-height:480px) and (orientation:landscape){
-  .rail{bottom:12px;right:calc((100% - var(--cw))/2 - 116px);display:grid;grid-template-columns:1fr 1fr}
-  .short .meta{left:12px;max-width:calc((100% - var(--cw))/2 - 24px);bottom:16px}
+  .rail{bottom:12px;right:calc(var(--fx) - 116px);display:grid;grid-template-columns:1fr 1fr}
+  .short .meta{left:12px;max-width:calc(var(--fx) - 24px);bottom:16px}
   .g-top .press{font-size:44px}.g-cat{display:none}.g-line small{max-width:none}
 }
 

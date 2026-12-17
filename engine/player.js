@@ -44,7 +44,7 @@ function compile(D){const segs=[];let S=null;const end=D.ev.find(e=>e.a==='endst
   case'look':A(w,t).look.push([t,e.at]);break;
   case'hold':A(w,t).hold.push([t,e.p||null]);break;
   case'sleep':{const a=A(w,t);tw(a.sleep,t,.4,1);break}case'wake':{const a=A(w,t);tw(a.sleep,t,.15,0);tw(a.rot,t,.3,0,'b');a.mv.push({k:'jump',t,d:.4});break}
-  case'fall':case'faint':{const a=A(w,t);tw(a.rot,t,e.a==='fall'?.4:.65,(last(a.x)<540?-1:1)*1.45,'i');if(e.a==='faint')tw(a.sleep,t,.5,1);else{a.rot.push([t+1.5,last(a.rot),'h'],[t+1.95,0,'b'])}a.mv.push({k:'land',t:t+(e.a==='fall'?.4:.65),d:.3});break}
+  case'fall':case'faint':{const a=A(w,t);tw(a.rot,t,e.a==='fall'?.4:.65,(last(a.x)<541?1:-1)*1.45,'i');if(e.a==='faint')tw(a.sleep,t,.5,1);else{a.rot.push([t+1.5,last(a.rot),'h'],[t+1.95,0,'b'])}a.mv.push({k:'land',t:t+(e.a==='fall'?.4:.65),d:.3});break}
   case'grow':tw(A(w,t).s,t,d,last(A(w,t).s)*1.55,'e');break;case'shrink':tw(A(w,t).s,t,d,last(A(w,t).s)*.5,'b');break;
   case'eat':{const a=A(w,t);a.mv.push({k:'eat',t,d});a.hold.push([t+d*.96,null]);break}
   case'jump':case'shake':case'nod':case'no':case'spin':case'drink':case'rumble':case'laugh':case'cry':case'dance':case'walkinplace':A(w,t).mv.push({k:e.a,t,d:e.a==='cry'?2.2:e.a==='laugh'?1.5:e.a==='dance'?2.4:d});break;
@@ -70,7 +70,7 @@ function aim(S,id,t){const r=propState(S,id,t,1);if(r){const f=FRAME[r.n];return
 function warped(S,o,t,x,y,s){for(const w of o.warp||[]){const u=(t-w.t)/w.d;if(u<0||u>1)continue;const k=w.dir>0?EZ.i(u):1-EZ.b(u),[ax,ay]=aim(S,w.id,t);const z=lerp(1,.04,cl(k,-.3,1));return[lerp(x,ax,k),lerp(y,ay,k)-Math.sin(u*3.14)*90,s*z,Math.sin(u*3.14)*(w.dir>0?2.2:-.9)]}return[x,y,s,0]}
 function propState(S,id,t,raw){const p=S.pr[id];if(!p)return null;const n=at(p.p,t)[1],q=prop(n);let x=kfv(p.x,t);const on=at(p.on,t)[1];let y=propBase(S,p,t),sx=1,sy=1;for(const [t0,d,k] of p.drop){const u=t-t0;if(k==='sq'){if(u>=0&&u<d){const z=Math.sin(u/d*3.14)*.25;sx+=z;sy-=z}}else if(u>=0&&u<d)y-=(1-EZ.i(u/d))*1100;else if(u>=d&&u<d+.3){const z=Math.sin((u-d)/.3*3.14)*.22;sx+=z;sy-=z}}let s=p.s0*kfv(p.vis,t),rot=0;if(p.warp&&!raw)[x,y,s,rot]=warped(S,p,t,x,y,s);return{p,q,n,x,y,s,sx,sy,on,rot,id}}
 function actorState(S,w,t,raw){const a=S.act[w];if(!a)return null;const q=actor(w),vis=kfv(a.vis,t);let x=kfv(a.x,t),y=S.floor-kfv(a.y,t),s=kfv(a.s,t),face=at(a.face,t)[1],rot=kfv(a.rot,t),sx=1,sy=1,wk=0,eatK=null,rum=0,tear=0,sweat=0,forceG=null,laugh=0;
- let front=null;for(const id in S.pr){const r=propState(S,id,t);if(r&&r.s>.5&&!r.on&&Math.abs(r.x-x)<95){if(BEHIND.has(r.n)){y-=r.n==='table'||r.n==='stove'?6:60;front=id}else if(ONTOP.has(r.n))y-=(r.q.top?-r.q.top:200)*.62}}
+ let front=null;for(const id in S.pr){const r=propState(S,id,t,raw);if(r&&r.s>.5&&!r.on&&Math.abs(r.x-x)<95){if(BEHIND.has(r.n)){y-=r.n==='table'||r.n==='stove'?6:60;front=id}else if(ONTOP.has(r.n))y-=(r.q.top?-r.q.top:200)*.62}}
  for(const m of a.mv){const u=(t-m.t)/m.d;if(u<0||u>1)continue;const b=Math.sin(u*3.1416);switch(m.k){
   case'walk':wk=Math.min(1,b*3);break;case'walkinplace':wk=Math.min(1,b*3);break;case'hop':y-=Math.abs(Math.sin(u*6.283))*120;break;case'jump':y-=b*130;sy+=b*.06-(u<.12||u>.9?.1:0);break;case'land':sy-=b*.16;sx+=b*.12;break;
   case'shake':x+=Math.sin(t*62)*11*(1-u);break;case'nod':sy-=Math.max(0,Math.sin(u*12.566))*.05;rot+=face*Math.max(0,Math.sin(u*12.566))*.05;break;case'no':rot+=Math.sin(u*18.85)*.05;x+=Math.sin(u*18.85)*9;break;
@@ -164,7 +164,7 @@ function panel(t,en){ctx.fillStyle=C.tealD;ctx.fillRect(0,SH,W,H-SH);ctx.drawIma
 let BORD=null;function border(){if(BORD)return BORD;BORD=document.createElement('canvas');BORD.width=W;BORD.height=70;const g=BORD.getContext('2d');g.fillStyle=C.ink;g.fillRect(0,0,W,70);g.fillStyle=C.cream;g.fillRect(0,6,W,59);for(let x=-8;x<W+40;x+=54){const p=6,X=x,Y=35;g.fillStyle=C.tom;for(let i=-3;i<=3;i++)for(let j=-3;j<=3;j++){const m=Math.abs(i)+Math.abs(j);if(m===3||m===0||m===1)g.fillRect(X+i*p-p/2,Y+j*p-p/2,p-.8,p-.8)}g.fillStyle=C.tealL;for(const j of[-2,-1,0,1,2])g.fillRect(X+27-p/2,Y+j*p-p/2,p-.8,p-.8);for(const i of[-1,1])g.fillRect(X+27+i*p-p/2,Y-p/2,p-.8,p-.8)}return BORD}
 /* ---- whole frame ---- */
 function cardAt(t){let c=null;for(const q of cur.c.cards)if(t>=q.t)c=q;return c}
-function body(t){const c=cardAt(t);if(c)return()=>drawCard(c,t);if(cur.type==='asmr'){const s=cur.c.steps;let i=0;for(let j=0;j<s.length;j++)if(t>=s[j].t)i=j;return()=>ASMR.draw(cur.ep,i,t-s[i].t,s[i].d)}return()=>drawStory(t)}
+function body(t){const c=cardAt(t);if(c)return()=>drawCard(c,t);if(cur.type==='asmr'){const s=cur.c.steps;let i=0;for(let j=0;j<s.length;j++)if(t>=s[j].t)i=j;cur.ep.mo=w=>{const c=codeOf[base(w)];return cur.lines.some(l=>l.sp===c&&t>=l.s-.05&&t<l.e+.08)?mouthAt(c,t,w):null};return()=>ASMR.draw(cur.ep,i,t-s[i].t,s[i].d)}return()=>drawStory(t)}
 function frame(t,en){T=t;BF=Math.floor(t*8)+3;G(()=>{const P=new Path2D();P.rect(0,0,W,SH+4);ctx.clip(P);const c=cardAt(t);if(c&&t-c.t<.34){const b=body(c.t-.002);const tt=T;T=c.t;G(b);T=tt;const e=EZ.io((t-c.t)/.34);ctx.translate((1-e)*1130,0);ctx.rotate((1-e)*.05);ctx.fillStyle='rgba(20,20,40,.3)';ctx.fillRect(-46,0,40,SH);G(()=>drawCard(c,t))}else G(body(t))});panel(t,en)}
 /* ---- public class ---- */
 class RUPlayer{

@@ -73,7 +73,7 @@ const cells = (list, x, y) => list.map(([a, b]) => `M${x + a} ${y + b}h1v1h-1z`)
 function stitches(flags, perRow, opt = {}) {
   const n = flags.length, cols = Math.max(perRow || n, 1), gx = 7, gy = 7; let d = '', t = '', o = '';
   flags.forEach((f, i) => { const x = (i % cols) * gx, r = Math.floor(i / cols), y = r * gy; if (f) { if (opt.two && r % 2) t += cells(DIA, x, y); else d += cells(DIA, x, y); } else o += opt.dots ? cells([[2, 2]], x, y) : cells([[2, 0], [1, 1], [3, 1], [0, 2], [4, 2], [1, 3], [3, 3], [2, 4]], x, y); });
-  return `<svg class="st" viewBox="0 0 ${cols * gx - 2} ${Math.ceil(n / cols) * gy - 2}" shape-rendering="${cols > 14 ? 'auto' : 'crispEdges'}" aria-hidden="true"><path class="n" d="${o}"/><path class="d" d="${d}"/><path class="t" d="${t}"/></svg>`;
+  return `<svg class="st" style="max-width:${cols * 24}px" viewBox="0 0 ${cols * gx - 2} ${Math.ceil(n / cols) * gy - 2}" shape-rendering="${cols > 14 ? 'auto' : 'crispEdges'}" aria-hidden="true"><path class="n" d="${o}"/><path class="d" d="${d}"/><path class="t" d="${t}"/></svg>`;
 }
 const star = on => `<svg class="st" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path class="${on ? 'd' : 'n'}" d="${cells(on ? DIA7 : DIA7.filter(([a, b]) => Math.abs(a - 3) + Math.abs(b - 3) === 3), 0, 0)}"/></svg>`;
 
@@ -152,16 +152,17 @@ const slideAt = i => sc.children[i];
 function layout() {
   W = feed.clientWidth; H = feed.clientHeight; if (!W || !H) return;
   const sTop = parseFloat(getComputedStyle(probe).paddingTop) || 0, full = W * 16 / 9, spare = H - full;
-  let ft = 0, fh, cw = W, ch = full, cy = 0, head = false; tall = spare >= 50;
+  let ft = 0, fx = 0, fh, cw = W, ch = full, cy = 0, head = false; tall = spare >= 50;
   if (tall) {                       // whole picture + title strip below, the rest above
     const strip = Math.min(spare, 62), up = spare - strip;
     head = up - sTop >= 33; ft = up >= 33 || sTop ? Math.min(up, sTop + 40) : 0; fh = ch;
   } else if (spare >= 0) fh = ch;
-  else {                            // short screen: trim at most 7 % (empty wall above, empty panel below), then narrow
-    ch = Math.min(full, H / .93); cw = ch * 9 / 16; if (W - cw < 8) { cw = W; ch = full; } fh = H; cy = -(ch - H) * .75;
+  else {                            // short screen: trim at most 5 % of the wall at the top, then narrow. The subtitles reach the bottom edge, so nothing is cut there
+    fh = H - 4; ch = Math.min(full, fh / .95); cw = ch * 9 / 16; if (W - cw < 8) { cw = W; ch = full; } cy = fh - ch;
+    fx = W - cw < 70 ? 0 : (W - cw) / 2;   // flush left: the buttons get the free strip on the right and hide less of the picture
   }
   const set = (k, v) => feed.style.setProperty(k, v.toFixed(2) + 'px');
-  set('--ft', ft); set('--fh', fh); set('--cw', cw); set('--ch', ch); set('--cy', cy); set('--pb', H - (ft + cy + ch * .725));
+  set('--ft', ft); set('--fx', fx); set('--fh', fh); set('--cw', cw); set('--ch', ch); set('--cy', cy); set('--pb', H - (ft + cy + ch * .725));
   feed.classList.toggle('tall', tall); feed.classList.toggle('short', !tall); feed.classList.toggle('head', head);
   if (cur >= 0) { locked = true; sc.scrollTop = cur * H; requestAnimationFrame(() => { sc.scrollTop = cur * H; requestAnimationFrame(() => locked = false); }); }
 }

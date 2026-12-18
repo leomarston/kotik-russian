@@ -175,7 +175,7 @@ class RUPlayer{
  static async prepare(){if(!RUPlayer._f)RUPlayer._f=Promise.all(['400 100px Dela','700 80px Ru','800 60px Sh','600 46px Sh'].flatMap(f=>[document.fonts.load(f,'Кот ры́ба'),document.fonts.load(f,'Cat!?,.—')])).catch(()=>{});return RUPlayer._f}
  async load(item){const k=++this.tok;this.a.pause();this.D=null;if(typeof REEL!=='undefined')REEL.playing=false;this.item=item;await RUPlayer.prepare();
   if(item.type==='video'){this.a.src=this.base+(item.src||`eps/${item.id}.mp4`);this.a.load();if(k!==this.tok)return;this.D={type:'video',dur:item.dur}}
-  else{const r=await fetch(this.base+`eps/${item.id}.json`);if(!r.ok)throw new Error('episode '+r.status);const D=await r.json();if(k!==this.tok)return;if(D.type==='reel'){REEL.preload(D)}else D.c=compile(D);D.hue=[...D.id].reduce((s,c)=>s+c.charCodeAt(0),0)%5;this.a.src=this.base+`eps/${item.id}.mp3`;this.a.load();this.D=D}
+  else{const r=await fetch(this.base+`eps/${item.file||item.id}.json`);if(!r.ok)throw new Error('episode '+r.status);const D=await r.json();if(k!==this.tok)return;if(D.type==='reel'){REEL.preload(D)}else D.c=compile(D);D.hue=[...D.id].reduce((s,c)=>s+c.charCodeAt(0),0)%5;this.a.src=this.base+`eps/${item.file||item.id}.mp3`;this.a.load();this.D=D}
   this.a.playbackRate=this.rate_;this.a.muted=this._m;this.last=0;this.render(0);this.dirty=true}
  async play(){const p=this.a.play();this.a.playbackRate=this.rate_;return p}
  pause(){this.a.pause()}seek(t){this.a.currentTime=t;this.last=t;this.dirty=true}

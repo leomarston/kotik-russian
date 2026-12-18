@@ -434,3 +434,19 @@ dialog::backdrop{background:rgb(0 0 0/.5)}
   #fx svg.s{display:none}
   @keyframes fade{0%,60%{opacity:1}100%{opacity:0}}
 }
+
+/* language level */
+#top #lvl{position:absolute;right:10px;height:30px;top:calc(var(--st) + 8px);padding:0 10px;border-radius:9px;border:1.5px solid rgb(255 255 255/.75);color:#fff;font-size:14px;font-weight:750;background:rgb(0 0 0/.28)}
+#top #lvl::after{content:"";position:absolute;inset:-8px}
+.tile .lv{position:absolute;left:6px;bottom:6px;height:20px;padding:0 6px;border-radius:5px;background:rgb(0 0 0/.72);color:#fff;font-size:12px;font-weight:700;line-height:20px}
+.lvs{display:grid;gap:8px;width:100%;margin-top:14px}
+.lvs button{display:flex;align-items:center;gap:14px;text-align:left;min-height:60px;padding:8px 14px;border-radius:14px;background:var(--fill);color:inherit}
+.lvs b{font-size:21px;font-weight:800;min-width:34px}
+.lvs span{font-size:15.5px;font-weight:650;line-height:1.25}
+.lvs small{display:block;font-size:13px;font-weight:450;opacity:.72;margin-top:1px}
+.lvs [aria-checked=true]{background:var(--fg);color:var(--bg)}
+#g-lv{width:100%}
+#gate .lvs{margin:4px 0 6px;max-width:420px}
+#gate .lvs button{background:rgb(255 255 255/.14);color:#fff}
+#gate .lvs [aria-checked=true]{background:#fff;color:#000}
+.set .opt [data-lv]{min-width:48px}

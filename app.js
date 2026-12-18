@@ -13,7 +13,7 @@ const hash = s => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>>
 
 /* ---------------------------------------------------------------- storage (the key is from the first version, so nothing he saved is lost) */
 const KEY = 'kotik.v1';
-const blank = () => ({liked: {}, saved: {}, words: {}, seen: {}, opened: {}, follow: {}, hist: [], days: [], last: null, set: {en: true, rate: 1}, gate: 0});
+const blank = () => ({liked: {}, saved: {}, words: {}, seen: {}, opened: {}, follow: {}, hist: [], days: [], last: null, set: {en: true, rate: 1, level: 'A2'}, gate: 0});
 let canStore = true;
 const st = blank(), obj = v => v && typeof v === 'object' && !Array.isArray(v);
 (function read() {
@@ -23,7 +23,7 @@ const st = blank(), obj = v => v && typeof v === 'object' && !Array.isArray(v);
   for (const k of ['liked', 'saved', 'words', 'seen', 'opened', 'follow']) if (obj(o[k])) st[k] = o[k];
   for (const k of ['hist', 'days']) if (Array.isArray(o[k])) st[k] = o[k].filter(x => typeof x === 'string');
   if (obj(o.last) && o.last.id) st.last = o.last;
-  if (obj(o.set)) { st.set.en = o.set.en !== false; st.set.rate = o.set.rate === .75 ? .75 : 1; }
+  if (obj(o.set)) { st.set.en = o.set.en !== false; st.set.rate = o.set.rate === .75 ? .75 : 1; if (['A1', 'A2', 'B1'].includes(o.set.level)) st.set.level = o.set.level; }
   st.gate = +o.gate || 0;
 })();
 let saveT = 0;
@@ -101,15 +101,26 @@ function ingest(cat) {
   for (const a of cat.accounts || []) if (a && a.id) { const o = acc(a.id); if (a.ru) o.ru = a.ru; if (a.en) o.en = a.en; }
   items = (cat.items || []).filter(i => i && i.id && !seen.has(i.id) && seen.add(i.id)).map((i, k) => {
     const topic = i.topic || null, ac = i.acc || (ACC[topic] ? topic : 'kotryba');
-    return {...i, k, acc: ac, topic, n: num(i.id), type: i.type || 'live', ru: i.ru || (i.title && i.title.ru) || '', en: i.en || (i.title && i.title.en) || '', hook: obj(i.hook) ? i.hook : null, img: obj(i.img) && i.img.f ? i.img : null, fiction: !!i.fiction, words: Array.isArray(i.words) ? i.words.filter(w => w && w[0]) : []};
+    return {...i, k, acc: ac, topic, n: num(i.id), type: i.type || 'live', ru: i.ru || (i.title && i.title.ru) || '', en: i.en || (i.title && i.title.en) || '', hook: obj(i.hook) ? i.hook : null, img: obj(i.img) && i.img.f ? i.img : null, fiction: !!i.fiction, words: Array.isArray(i.words) ? i.words.filter(w => w && w[0]) : [], v: obj(i.v) ? i.v : {}};
   });
   byId = new Map(items.map(i => [i.id, i])); groups = new Map();
   for (const i of items) { if (!groups.has(i.acc)) groups.set(i.acc, []); groups.get(i.acc).push(i); }
   const top = t => t === 'kotryba' || !t ? -1 : (EASE.indexOf(t) + 1 || 99);
   for (const [a, g] of groups) g.sort((x, y) => (a === 'kotryba' ? top(x.topic) - top(y.topic) : 0) || x.n - y.n || x.k - y.k);
+  for (const i of items) { i.w0 = i.words; i.d0 = i.dur; } useLevel();
   accs = [...groups.keys()].sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
 }
 const of = a => groups.get(a) || [];
+/* Language level. A video keeps its pictures; i.lv is the level of its first text, i.v holds the other versions {A1: {d: seconds, w: words}, …} */
+const LV = {A1: ['Beginner', 'Very short sentences, easy words, slower voice'], A2: ['Elementary', 'Simple everyday Russian'], B1: ['Intermediate', 'Full stories in natural Russian']};
+const lvl = () => st.set.level;
+const fits = i => !i.lv || i.lv === lvl() || !!i.v[lvl()];
+let lanes = new Map();
+const lane = a => { if (!lanes.has(a)) lanes.set(a, of(a).filter(fits)); return lanes.get(a); };       // the videos of one account at his level
+function useLevel() {
+  const L = lvl(); lanes = new Map();
+  for (const i of items) { const v = i.lv && i.lv !== L ? i.v[L] : null; i.now = v || i.lv === L ? L : i.lv || L; i.file = v ? `${i.id}.${L}` : i.id; i.words = v ? v.w : i.w0; i.dur = v ? v.d : i.d0; i._s = null; }
+}
 const series = () => of('kotryba').filter(i => i.topic === 'kotryba' || !i.topic);
 
 /* The feed. Reels lead; one cartoon in eight slides at most; never the same account twice in a row.
@@ -124,12 +135,12 @@ class Flow {
   head(pool, fresh) {
     const free = pool.filter(i => !this.used.has(i.id)), f = free.filter(i => !isSeen(i.id));
     if (fresh) return f.find(i => !st.opened[i.id]) || f[0];
-    const recent = new Set(this.out.slice(-Math.min(20, Math.floor(items.length / 2))));
+    const recent = new Set(this.out.slice(-Math.min(20, Math.floor(accs.reduce((n, x) => n + lane(x).length, 0) / 2))));
     return pool.filter(i => !recent.has(i.id)).sort((x, y) => (st.seen[x.id] || 0) - (st.seen[y.id] || 0) || this.out.lastIndexOf(x.id) - this.out.lastIndexOf(y.id))[0];
   }
   toon() {
-    const day = of('kotryba').filter(i => i.topic && i.topic !== 'kotryba').sort((x, y) => x.n - y.n || EASE.indexOf(x.topic) - EASE.indexOf(y.topic));
-    const lanes = [['kotryba', series(), 1], ['magic', of('magic')], ['kotryba', day], ['asmr', of('asmr')]].filter(([a, p]) => p.length && this.ok(a)), last = this.out.length ? byId.get(this.out[this.out.length - 1]).acc : '';
+    const day = lane('kotryba').filter(i => i.topic && i.topic !== 'kotryba').sort((x, y) => x.n - y.n || EASE.indexOf(x.topic) - EASE.indexOf(y.topic));
+    const lanes = [['kotryba', series().filter(fits), 1], ['magic', lane('magic')], ['kotryba', day], ['asmr', lane('asmr')]].filter(([a, p]) => p.length && this.ok(a)), last = this.out.length ? byId.get(this.out[this.out.length - 1]).acc : '';
     for (const fresh of [1, 0]) for (let k = 0; k < lanes.length; k++) {
       const n = (this.toonTurn + k) % lanes.length, [a, p, inOrder] = lanes[n]; if (a === last && lanes.some(l => l[0] !== a)) continue;
       const it = inOrder && fresh ? p.find(i => !isSeen(i.id) && !this.used.has(i.id)) : this.head(p, fresh);   // the series always goes on in order
@@ -138,21 +149,21 @@ class Flow {
     return null;
   }
   next() {
-    const real = accs.filter(a => this.ok(a) && of(a).some(i => !isToon(i))), last = this.out.length ? byId.get(this.out[this.out.length - 1]).acc : '';
+    const real = accs.filter(a => this.ok(a) && lane(a).some(i => !isToon(i))), last = this.out.length ? byId.get(this.out[this.out.length - 1]).acc : '';
     let it = null;
     if (!real.length || (this.toonGap >= 7 && this.out.length >= 5)) it = this.toon();
     if (!it) for (const fresh of [1, 0]) {
       let best = -1;
       for (const a of real) {
         if (a === last && real.length > 1) continue;
-        const h = this.head(of(a).filter(i => !isToon(i)), fresh); if (!h) continue;
+        const h = this.head(lane(a).filter(i => !isToon(i)), fresh); if (!h) continue;
         const k = Flow.kind(h), kk = this.kinds.slice(-2); let s = this.weight(a) * (this.gap[a] + 1) * (1 + (hash(h.id + dayKey()) % 100) / 400);
         if (kk[kk.length - 1] === k) s *= .7; if (kk.length === 2 && kk.every(x => x[0] === k[0])) s *= .8;
         if (s > best) { best = s; it = h; }
       }
       if (it) break;
     }
-    if (!it) it = this.toon() || items[this.out.length % items.length];
+    if (!it) it = this.toon() || (p => p[this.out.length % p.length])(items.some(fits) ? items.filter(fits) : items);
     if (!it) return null; this.note(it.id); return it.id;
   }
   take(n) { const r = []; while (n-- > 0) { const i = this.next(); if (!i) break; r.push(i); } return r; }
@@ -183,7 +194,7 @@ const fs = fit(text, it.acc, o.ar, toon);
   const mark = a.a.replace(/<path fill="#[^"]+" d="M0 0h48v48H0Z"\/>/, '').replace('<svg ', '<svg class="mk" ');
   return `<span class="cv a-${esc(it.acc)} ${toon ? 'toon-cv' : ''}" style="--c1:${a.c};--fs:${fs.toFixed(2)}${o.ar ? `;--ar:${o.ar}` : ''}">${url ? `<img alt="" src="${esc(url)}"${o.now ? '' : ' loading="lazy"'} decoding="async" referrerpolicy="no-referrer">` : ''}${toon ? '' : mark}<span class="sh"></span><span class="hk" lang="ru"><i>${esc(text)}</i></span>${it.acc === 'zagadki' ? svg('<circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4"/><path d="M24 4a20 20 0 1 1-20 20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="24" y="29.5">6</text>', 'ring', '0 0 48 48') : ''}${o.seen && isSeen(it.id) ? `<span class="ok2">${IC.check}</span>` : ''}</span>`;
 }
-const tile = (it, o = {}) => `<button class="tile" data-play="${esc(it.id)}" aria-label="${esc(`${bare(it.ru)}. ${it.en}${isSeen(it.id) ? '. Watched' : ''}`)}">${cover(it, {seen: 1, ...o})}${o.by ? `<span class="by">${ava(it.acc)}<span lang="ru">${esc(acc(it.acc).ru)}</span></span>` : ''}</button>`;
+const tile = (it, o = {}) => `<button class="tile" data-play="${esc(it.id)}" aria-label="${esc(`${bare(it.ru)}. ${it.en}${isSeen(it.id) ? '. Watched' : ''}${fits(it) ? '' : `. Only in ${it.now}`}`)}">${cover(it, {seen: 1, ...o})}${fits(it) ? '' : `<span class="lv">${esc(it.now)}</span>`}${o.by ? `<span class="by">${ava(it.acc)}<span lang="ru">${esc(acc(it.acc).ru)}</span></span>` : ''}</button>`;
 const folBtn = (a, c = 'btn sm') => { const on = !!st.follow[a]; return `<button class="${c}${on && c !== 'fol' ? ' sec' : ''}" data-fol="${esc(a)}" aria-pressed="${on}">${on ? 'Following' : 'Follow'}</button>`; };
 const accRow = a => `<div class="rowa"><button class="who2" data-acc="${esc(a)}" aria-label="Open @${esc(acc(a).h)}">${ava(a)}<span class="tx"><b lang="ru">${esc(acc(a).ru)}</b><span>@${esc(acc(a).h)}</span></span></button>${folBtn(a)}</div>`;
 function setFollow(a, quiet) {
@@ -226,7 +237,7 @@ function layout() {
 /* where "more" leads: the next episode of the series, or the rest of the account */
 function moreOf(it) {
   if (it.acc === 'kotryba' && (!it.topic || it.topic === 'kotryba')) { const s = series(), n = s[s.indexOf(it) + 1]; return n ? {id: n.id, t: `Episode ${s.indexOf(n) + 1}`, l: `Next episode: ${n.en}`} : null; }
-  const g = of(it.acc).filter(i => i.topic === it.topic || !isToon(it)), k = g.indexOf(it), rest = [...g.slice(k + 1), ...g.slice(0, Math.max(k, 0))], n = rest.find(i => !isSeen(i.id)) || rest[0];
+  const g = of(it.acc).filter(i => i.topic === it.topic || !isToon(it)), k = g.indexOf(it), rest = [...g.slice(k + 1), ...g.slice(0, Math.max(k, 0))], n = rest.find(i => !isSeen(i.id) && fits(i)) || rest.find(fits) || rest[0];
   return n ? {id: n.id, t: `More from @${acc(it.acc).h}`, l: `More from ${acc(it.acc).en}`} : null;
 }
 function slideHTML(it) {
@@ -282,7 +293,7 @@ function goTo(i, now) {
 let goal = -1, goalT = 0;
 function step(d) { const from = goal >= 0 ? goal : cur; goal = clamp(from + d, 0, list.ids.length - 1); clearTimeout(goalT); goalT = setTimeout(() => goal = -1, 700); goTo(goal); }
 
-function remember(force) { const it = itemAt(act); if (it && loaded) st.last = {id: it.id, t: Math.round((player.time || 0) * 10) / 10, done: !!it._done}; if (force) flush(); else save(); }
+function remember(force) { const it = itemAt(act); if (it && loaded) st.last = {id: it.id, lv: it.now, t: Math.round((player.time || 0) * 10) / 10, done: !!it._done}; if (force) flush(); else save(); }
 function halt() { if (player) try { player.pause(); player.showEn = st.set.en; } catch (e) {} }      // the setter asks for one more frame, which also stops background footage
 function leave() { clearTimeout(slowT); clearTimeout(skipT); clearTimeout(metaT); token++; if (loaded) remember(); loaded = false; halt(); }
 function setCurrent(i) {
@@ -311,7 +322,7 @@ async function activate() {
   if (my !== token) return;
   clearTimeout(slowT); s.classList.remove('is-slow'); loaded = true; apply();
   const dur = player.dur || it.dur || 0;
-  if (resume && resume.id === it.id && resume.t > 2 && resume.t < dur - 3) { try { player.seek(resume.t); } catch (e) {} }
+  if (resume && resume.id === it.id && (resume.lv || it.lv) === it.now && resume.t > 2 && resume.t < dur - 3) { try { player.seek(resume.t); } catch (e) {} }
   resume = null; secShown = -1; onTime(); seek.setAttribute('aria-valuemax', Math.round(dur));
   s.classList.add('is-live'); sync();
 }
@@ -340,12 +351,12 @@ async function tryPlay(s) {
 /* warm the cache with the next video so that a swipe starts at once */
 const warmed = new Set(); let warmT = 0;
 function prefetch() {
-  clearTimeout(warmT); const it = itemAt(act + 1); if (!it || warmed.has(it.id) || it.type === 'video' || (navigator.connection || {}).saveData) return; const my = token, u = `eps/${encodeURIComponent(it.id)}.`;
-  warmT = setTimeout(() => { if (my !== token) return; warmed.add(it.id); fetch(u + 'mp3', {priority: 'low'}).then(r => r.blob()).catch(() => {});
+  clearTimeout(warmT); const it = itemAt(act + 1); if (!it || warmed.has(it.file) || it.type === 'video' || (navigator.connection || {}).saveData) return; const my = token, u = `eps/${encodeURIComponent(it.file)}.`;
+  warmT = setTimeout(() => { if (my !== token) return; warmed.add(it.file); fetch(u + 'mp3', {priority: 'low'}).then(r => r.blob()).catch(() => {});
     episode(it).then(D => { if (D && D.sc && my === token) REEL.preload({sc: D.sc.slice(0, 3)}); }).catch(() => {}); }, 2500);
 }
 const epCache = new Map();
-function episode(it) { if (it.type === 'video') return Promise.resolve(null); if (!epCache.has(it.id)) { const p = fetch(`eps/${encodeURIComponent(it.id)}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); p.catch(() => epCache.delete(it.id)); epCache.set(it.id, p); if (epCache.size > 12) epCache.delete(epCache.keys().next().value); } return epCache.get(it.id); }
+function episode(it) { if (it.type === 'video') return Promise.resolve(null); if (!epCache.has(it.file)) { const p = fetch(`eps/${encodeURIComponent(it.file)}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); p.catch(() => epCache.delete(it.file)); epCache.set(it.file, p); if (epCache.size > 12) epCache.delete(epCache.keys().next().value); } return epCache.get(it.file); }
 function hideMetaSoon(s) { clearTimeout(metaT); metaT = setTimeout(() => { if (!want || s !== slideAt(act)) return; if (!nearEnd()) s.classList.add('meta-off'); feed.classList.add('quiet'); }, 3600); }      // the feed names step aside, the next tap or swipe brings them back
 const nearEnd = () => { const it = itemAt(act); return it && player && player.dur && (player.time > player.dur - 5 || (it._done && it.acc === 'kotryba')); };
 
@@ -482,13 +493,32 @@ $('#feeds').addEventListener('click', e => { const b = e.target.closest('button'
 
 function buildMain(startId) {
   const last = st.last && byId.has(st.last.id) ? st.last : null, reels = items.some(i => !isToon(i)), flow = new Flow();
-  let start = startId || (last && !last.done && (!reels || !isToon(byId.get(last.id))) ? last.id : null);     // do not start on an old cartoon when there are reels
+  let start = startId || (last && !last.done && fits(byId.get(last.id)) && (!reels || !isToon(byId.get(last.id))) ? last.id : null);     // do not start on an old cartoon when there are reels
   if (start && last && start === last.id) resume = last;
-  const hist = st.hist.filter(i => byId.has(i) && i !== start && (!reels || !isToon(byId.get(i)))).slice(-12);
+  const hist = st.hist.filter(i => byId.has(i) && fits(byId.get(i)) && i !== start && (!reels || !isToon(byId.get(i)))).slice(-12);
   hist.forEach(i => flow.out.push(i)); hist.slice(-3).forEach(i => flow.gap[byId.get(i).acc] = 0); if (start) flow.note(start);
   const ids = [...hist, ...(start ? [start] : []), ...flow.take(14)];
   return {kind: 'all', flow, ids, idx: hist.length};
 }
+
+/* level: one switch for everything. The video on the screen starts again in the new version */
+const lvBtn = $('#lvl');
+const drawLv = () => { lvBtn.textContent = lvl(); lvBtn.setAttribute('aria-label', `Level ${lvl()}. Change`); $$('[data-lv]').forEach(b => b.setAttribute('aria-checked', b.dataset.lv === lvl())); };
+const lvRows = () => `<div class="lvs" role="radiogroup" aria-label="My level">${Object.keys(LV).map(k => `<button role="radio" data-lv="${k}" aria-checked="${k === lvl()}"><b>${k}</b><span>${LV[k][0]}<small>${LV[k][1]}</small></span></button>`).join('')}</div>`;
+function setLevel(L, quiet) {
+  if (!LV[L]) return; if (L === lvl()) return drawLv();
+  const it = itemAt(cur), main = isMain(), kind = list.kind; leave(); st.set.level = L; st.last = null; save(); useLevel(); drawLv(); epCache.clear(); warmed.clear();
+  if (!items.length) return;
+  mainList = folList = null;
+  if (main || list === EMPTY) { mainList = buildMain(it && fits(it) && !isToon(it) ? it.id : null); if (kind === 'fol') openFeed('fol', true); else { list = EMPTY; openList(mainList, mainList.idx); } }
+  else { const l = list; openList(l, Math.max(cur, 0)); }
+  if (!quiet) toast(`Level ${L}. Same videos, ${L === 'A1' ? 'easier' : L === 'B1' ? 'richer' : 'simple'} Russian`);
+}
+function askLevel() {
+  const d = dlg.ask; d.innerHTML = `<h2 id="ask-h">My level</h2><p>The videos stay the same. Only the Russian changes.</p>${lvRows()}`;
+  d.onclick = e => { const b = e.target.closest('[data-lv]'); if (!b) return; closeD(d); setLevel(b.dataset.lv); }; openD(d);
+}
+lvBtn.addEventListener('click', e => { e.stopPropagation(); lvBtn.blur(); askLevel(); });
 
 const pages = {explore: $('#page-explore'), saved: $('#page-saved'), me: $('#page-me')}, pProf = $('#page-prof'), tabsEl = $('#tabs'), dark = matchMedia('(prefers-color-scheme:dark)');
 function place(t, p, keep) {         // what is on top: the feed, a page, or an account over it
@@ -539,8 +569,8 @@ function drawExplore() {
   fillGrid();
 }
 function fillGrid() {
-  const flow = new Flow(), ok = FILT[exF][2], pool = items.filter(ok);
-  if (exF === 'all' && items.some(i => !isToon(i))) { flow.gap.zagadki = 9; exIds = flow.take(items.length); exIds = [...new Set(exIds)]; for (const i of items) if (!exIds.includes(i.id)) exIds.push(i.id); }
+  const flow = new Flow(), ok = FILT[exF][2], mine = items.filter(fits), pool = mine.filter(ok);
+  if (exF === 'all' && items.some(i => !isToon(i))) { flow.gap.zagadki = 9; exIds = flow.take(mine.length); exIds = [...new Set(exIds)]; for (const i of mine) if (!exIds.includes(i.id)) exIds.push(i.id); }
   else exIds = pool.map(i => [i.id, (isSeen(i.id) ? 1e6 : 0) + of(i.acc).indexOf(i) * 100 + hash(i.acc + dayKey()) % 100]).sort((a, b) => a[1] - b[1]).map(a => a[0]);
   exN = 0; exH = [0, 0]; $$('.mas>div', pages.explore).forEach(c => c.textContent = ''); moreGrid();
   if (exIO) exIO.disconnect(); if (window.IntersectionObserver) { exIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) moreGrid(); }, {root: pages.explore, rootMargin: '900px 0px'}); exIO.observe($('#ex-end')); } else while (exN < exIds.length) moreGrid();
@@ -596,7 +626,7 @@ function drawMe() {
   <section class="streak" aria-label="Streak: ${n} days in a row"><div class="num"><strong>${n}</strong><div><span lang="ru">${plural(n, 'день', 'дня', 'дней')} подряд</span><small>${n === 1 ? 'day' : 'days'} in a row${days.has(dayKey()) ? '' : '. One video today keeps it going'}</small></div></div><div class="week">${week}</div></section>
   <div class="stats"><div><b>${done}</b>of ${items.length} videos watched</div><div><b>${Object.keys(st.words).length}</b>words saved</div><div><b>${sorted(st.liked).length}</b>videos liked</div></div>
   <h2 class="h2">Following</h2>${fol.length ? fol.map(accRow).join('') : '<p class="pad" style="color:var(--mut)">Nobody yet. Follow an account and you see more of it in your feed.</p>'}
-  <h2 class="h2">Settings</h2><section class="set"><button class="r" role="switch" aria-checked="${st.set.en}" data-set="en"><span>English subtitles<small>Under the Russian line</small></span><span class="sw"></span></button>
+  <h2 class="h2">Settings</h2><section class="set"><div class="r"><span>My level<small>${LV[lvl()][1]}</small></span><span class="opt" role="radiogroup" aria-label="My level">${Object.keys(LV).map(k => `<button role="radio" data-lv="${k}" aria-checked="${k === lvl()}">${k}</button>`).join('')}</span></div><button class="r" role="switch" aria-checked="${st.set.en}" data-set="en"><span>English subtitles<small>Under the Russian line</small></span><span class="sw"></span></button>
   <div class="r"><span>Speed</span><span class="opt" role="radiogroup" aria-label="Speed"><button role="radio" data-rate="1" aria-checked="${st.set.rate === 1}">1×</button><button role="radio" data-rate="0.75" aria-checked="${st.set.rate !== 1}">0.75×</button></span></div>
   <button class="r" data-a="credits"><span>Photo and video credits<small>Every author and licence</small></span>${IC.next}</button><button class="r" data-a="reset"><span>Reset my progress</span>${IC.next}</button></section>
   ${standalone ? '' : '<p class="tip"><b>Keep Лента on your home screen</b>Open your browser’s share button or menu and choose “Add to Home Screen”. It then opens full screen, like an app.</p>'}
@@ -604,7 +634,8 @@ function drawMe() {
 }
 pages.me.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (d.set === 'en') { setEn(!st.set.en); b.setAttribute('aria-checked', st.set.en); }
+  if (d.lv) { setLevel(d.lv); const y = pages.me.scrollTop; drawMe(); pages.me.scrollTop = y; $(`[data-lv=${d.lv}]`, pages.me)?.focus({preventScroll: true}); }
+  else if (d.set === 'en') { setEn(!st.set.en); b.setAttribute('aria-checked', st.set.en); }
   else if (d.rate) { setRate(+d.rate); $$('[data-rate]', pages.me).forEach(x => x.setAttribute('aria-checked', +x.dataset.rate === st.set.rate)); }
   else if (d.acc) openProf(d.acc); else if (d.fol) { setFollow(d.fol, true); } else if (d.a === 'reset') askReset(); else if (d.a === 'credits') openCredits();
 });
@@ -695,7 +726,7 @@ function openCards() {
 }
 function askReset() {
   const d = dlg.ask; d.innerHTML = `<h2 id="ask-h">Reset everything?</h2><p>Likes, saved videos, words, follows and your streak are deleted from this phone. This cannot be undone.</p><div class="acts"><button class="btn sec" data-a="no">Keep it</button><button class="btn" data-a="yes">Reset</button></div>`;
-  d.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.a === 'yes') { leave(); Object.assign(st, blank(), {gate: 2}); apply(); items.forEach(i => i._done = false); flush(); mainList = folList = null; closeD(d); openFeed('all', true); place('me'); drawMe(); toast('Progress reset'); } else closeD(d); };
+  d.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.a === 'yes') { leave(); Object.assign(st, blank(), {gate: 3}); useLevel(); drawLv(); apply(); items.forEach(i => i._done = false); flush(); mainList = folList = null; closeD(d); openFeed('all', true); place('me'); drawMe(); toast('Progress reset'); } else closeD(d); };
   openD(d);
 }
 
@@ -733,15 +764,15 @@ function deep() {
 addEventListener('hashchange', () => { const x = deep(); if (!x) return; if (x.a) return openProf(x.a); mainList = buildMain(x.v); place('feed'); openFeed('all'); });
 
 function openGate() {
-  if (!gateOpen) return; gateOpen = false; st.gate = 2; save(); want = true;
+  if (!gateOpen) return; gateOpen = false; st.gate = 3; save(); want = true;
   if (player && !loaded) try { Promise.resolve(player.play()).catch(() => {}); } catch (e) {}   // unlocks the media element on iOS even if the video is still loading
   gate.classList.add('bye'); setTimeout(() => gate.remove(), calm() ? 0 : 280); sync();    // sync() calls play() inside the tap
 }
-gate.addEventListener('click', openGate);
+gate.addEventListener('click', e => { const b = e.target.closest('[data-lv]'); if (b) return setLevel(b.dataset.lv, true); if (!e.target.closest('.lvs')) openGate(); });
 
 async function boot() {
   $$('button', tabsEl).forEach(b => $('.ic', b).innerHTML = TAB[b.dataset.tab]); tabsEl.classList.add('dark');
-  if (!gateOpen) gate.remove();
+  if (!gateOpen) gate.remove(); else $('#g-lv').innerHTML = lvRows(); drawLv();
   if (document.fonts) { const f = ['800 40px Sh', '700 40px Ru', '400 40px Dela']; await Promise.race([Promise.all(f.flatMap(x => [document.fonts.load(x, 'Привет'), document.fonts.load(x, 'Hello')])).catch(() => {}), wait(2500)]); }
   let cat = null;
   for (let k = 0; k < 2 && !cat; k++) try { const r = await fetch('catalog.json', {cache: k ? 'reload' : 'no-cache'}); if (r.ok) cat = await r.json(); } catch (e) { await wait(500); }

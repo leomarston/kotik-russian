@@ -1,0 +1,79 @@
+/* Учёба tab and lesson screen */
+#page-learn .h1 small,#page-learn .h2 small{font-weight:500}
+.lp-msg{padding:14px 16px;color:var(--mut)}
+.lp-stats{margin:4px 16px 14px;padding:16px;border-radius:18px;background:var(--fill);display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px}
+.lp-stats>div b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.lp-stats>div span{font-size:13px;color:var(--mut)}
+.lp-stats .bar{grid-column:1/-1;position:relative;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.lp-stats .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--mut);border-radius:4px}
+.lp-stats .bar i.l{background:var(--hot)}
+.lp-stats p{grid-column:1/-1;font-size:13px;color:var(--mut);line-height:1.35}
+.lp-go{display:flex;width:calc(100% - 32px);margin:0 16px 10px}
+.lp-days{list-style:none;padding:0 8px 20px}
+.lp-days li>button,.lp-days li.off{display:flex;align-items:center;gap:12px;width:100%;padding:10px 8px;border-radius:14px;text-align:left}
+.lp-days li>button:active{background:var(--fill)}
+.lp-days .n{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:750;background:var(--fill)}
+.lp-days .is-done .n{background:var(--fg);color:var(--bg)}
+.lp-days .is-cur .n{background:var(--hot);color:#fff}
+.lp-days .t{flex:1;min-width:0;display:flex;flex-direction:column}
+.lp-days .t small{color:var(--mut);font-size:13px}
+.lp-days .go{font-size:24px;color:var(--mut)}
+.lp-days li.off{opacity:.4}
+
+#learn-run{position:absolute;inset:0;z-index:30;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;opacity:0;transform:translateY(12px);transition:opacity .2s,transform .2s}
+#learn-run.on{opacity:1;transform:none}
+#learn-run[hidden]{display:none}
+#learn-run header{flex:none;display:flex;align-items:center;gap:10px;padding:calc(var(--st) + 8px) 10px 8px}
+#learn-run header .x{width:44px;height:44px;font-size:20px;display:grid;place-items:center}
+#learn-run .prog{flex:1;height:8px;border-radius:4px;background:var(--fill);overflow:hidden}
+#learn-run .prog i{display:block;height:100%;width:0;background:var(--hot);border-radius:4px;transition:width .3s}
+#learn-run header .en{height:30px;padding:0 9px;border-radius:8px;border:2px solid var(--line);font-weight:750;font-size:13px}
+#learn-run header .en[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+#learn-run main{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:8px 18px 20px}
+#learn-run footer{flex:none;display:flex;flex-wrap:wrap;gap:10px;padding:10px 16px calc(var(--sb) + 14px);border-top:1px solid var(--line)}
+#learn-run footer .btn{flex:1;flex-direction:column;gap:0;line-height:1.1;min-height:54px;border-radius:27px}
+#learn-run footer .btn small{font-size:11.5px;font-weight:500;opacity:.7}
+#learn-run .verdict{width:100%;font-weight:700;font-size:15px}
+#learn-run .verdict.ok{color:#1E9E52}
+#learn-run .verdict.no{color:#D93A2B}
+.kick{font-size:13px;color:var(--mut);margin:10px 0 14px}
+.kick span{font-weight:700;color:var(--fg)}
+.lr-card,.lr-quiz{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:6vh}
+.lr-card .big,.lr-quiz .big{font-size:42px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.lr-card .big .spk,.lr-quiz .big .spk{font-size:22px;vertical-align:middle;opacity:.6}
+.lr-quiz .big.lr-say{font-size:46px;width:96px;height:96px;border-radius:50%;background:var(--fill)}
+.lr-card .mean{font-size:21px;font-weight:600;margin-top:12px}
+.lr-card .type{color:var(--mut);font-size:14px;margin-top:4px}
+.lr-card .ex{margin-top:28px;padding:14px 16px;border-radius:16px;background:var(--fill);text-align:left;font-size:18px;line-height:1.4;display:flex;flex-direction:column;gap:6px;max-width:100%}
+.lr-card .ex small{font-size:14px;color:var(--mut)}
+.lr-card .ex b.hit{color:var(--hot)}
+.lr-card .from{color:var(--mut);font-size:12.5px;margin-top:8px}
+.lr-card.is-end .big{font-size:64px;color:var(--hot)}
+.lr-quiz .tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--hot)}
+.lr-quiz .q{margin-top:12px;color:var(--mut)}
+.lr-quiz .reveal{margin-top:14px;font-size:18px}
+.lr-quiz .reveal b{color:var(--hot);font-weight:700}
+.lr-quiz .opts{display:flex;flex-direction:column;gap:10px;width:100%;margin-top:30px}
+.lr-quiz .opts button{min-height:54px;padding:10px 16px;border-radius:14px;border:2px solid var(--line);font-size:17px;font-weight:600;text-align:center}
+.lr-quiz .opts button.ok{border-color:#1E9E52;background:rgb(30 158 82/.12)}
+.lr-quiz .opts button.no{border-color:#D93A2B;background:rgb(217 58 43/.1)}
+.lr-quiz .opts button:disabled{opacity:1;color:var(--fg)}
+.lr-scene h2{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.lr-scene .sub{color:var(--mut);margin-bottom:16px}
+.lr-scene .chat{list-style:none;display:flex;flex-direction:column;gap:10px}
+.lr-scene .chat li{display:flex;flex-direction:column;max-width:86%;animation:pop .25s ease}
+.lr-scene .chat li[hidden]{display:none}
+.lr-scene .chat li.l{align-self:flex-start;align-items:flex-start}
+.lr-scene .chat li.r{align-self:flex-end;align-items:flex-end}
+.lr-scene .who{font-size:12px;color:var(--mut);margin:0 10px 3px;font-weight:600}
+.lr-scene .bub{padding:10px 14px;border-radius:18px;background:var(--fill);font-size:18px;line-height:1.35;text-align:left;display:flex;flex-direction:column;gap:4px}
+.lr-scene .r .bub{background:var(--fg);color:var(--bg)}
+.lr-scene .bub b.nw{color:var(--hot);font-weight:700}
+.lr-scene .r .bub b.nw{color:#FF8A5C}
+.lr-scene .bub small{display:none;font-size:14px;opacity:.72}
+.lr-scene li.open .bub small,#learn-run.show-en .lr-scene .bub small,#learn-run.show-en .lr-card .ex small{display:block}
+.lr-scene li.now .bub{box-shadow:0 0 0 2px var(--hot)}
+.lr-scene .hint{margin-top:18px;font-size:13px;color:var(--mut);text-align:center}
+#learn-run .lr-card .ex small{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#learn-run,.lr-scene .chat li{transition:none;animation:none}}

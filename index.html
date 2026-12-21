@@ -18,6 +18,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=5">
 <link rel="preconnect" href="https://upload.wikimedia.org">
 <link rel="stylesheet" href="app.css?v=5">
+<link rel="stylesheet" href="learn.css?v=1">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="logo" viewBox="0 0 100 100"><path fill="#FF4F1A" d="M38 12h26L38 90 25.5 79 8 90Z"/><path fill="currentColor" d="M64 12h26v78L77 79 64 90Z"/><path fill="#B93207" d="M64 12v26l-10.5 5.5Z"/></symbol></svg>
@@ -38,6 +39,7 @@
     <div id="seek" role="slider" tabindex="0" aria-label="Position in the video" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"><i class="track"><b></b></i><i class="knob"></i><output></output></div>
   </main>
 
+  <section id="page-learn" class="page" aria-label="Learn" hidden></section>
   <section id="page-explore" class="page" aria-label="Explore" hidden></section>
   <section id="page-saved" class="page" aria-label="Saved" hidden></section>
   <section id="page-me" class="page" aria-label="Me" hidden></section>
@@ -45,6 +47,7 @@
 
   <nav id="tabs" aria-label="Main">
     <button data-tab="feed" aria-current="page"><span class="ic"></span>Feed</button>
+    <button data-tab="learn"><span class="ic"></span>Learn</button>
     <button data-tab="explore"><span class="ic"></span>Explore</button>
     <button data-tab="saved"><span class="ic"></span>Saved</button>
     <button data-tab="me"><span class="ic"></span>Me</button>
@@ -86,6 +89,7 @@
 <script src="engine/styles-ui.js?v=5"></script>
 <script src="engine/styles-pop.js?v=5"></script>
 <script src="engine/player.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="learn.js?v=1"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

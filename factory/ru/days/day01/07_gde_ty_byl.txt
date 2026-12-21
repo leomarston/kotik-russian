@@ -1,0 +1,11 @@
+Мама: Ты где был?	Where were you?
+Сын: Да у друга был.	At a friend's.
+Мама: У кого?	Whose?
+Сын: У Миши, мам. Мы с ним говорили.	Misha's, Mom. We were talking.
+Мама: Что вы делали?	What were you doing?
+Сын: Говорили.	Talking.
+Мама: Мама Миши говорит, что он был у тебя.	Misha's mom says he was at our place.
+Сын: Да, и у меня он тоже был.	Yeah, and he was at mine too.
+Мама: Так где вы были?	So where were you?
+Сын: И у него были, и у меня, мам.	At his place and at mine, Mom.
+Мама: Хорошо, так и говорю папе: и у него, и у тебя.	Fine, that's what I'll tell your dad: his place and ours.

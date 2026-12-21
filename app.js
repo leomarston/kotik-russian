@@ -52,6 +52,7 @@ const IC = {
 const TAB = {
   feed: svg('<rect class="f" x="5.5" y="3" width="13" height="18" rx="3"/><path class="n" d="M10.3 9v6l4.7-3Z" style="fill:none"/>'),
   explore: svg('<circle class="f" cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.8 4.8"/>'),
+  learn: svg('<path class="f" d="M3.5 6.2c2.9-1.4 5.8-1.2 8.5.8 2.7-2 5.6-2.2 8.5-.8v12.6c-2.9-1.4-5.8-1.2-8.5.8-2.7-2-5.6-2.2-8.5-.8Z"/><path d="M12 7v12.6"/>'),
   saved: svg(`<path class="f" d="${pMark}"/>`), me: svg('<circle class="f" cx="12" cy="8" r="4.3"/><path class="f" d="M4 20.5c.6-4.3 3.8-6.3 8-6.3s7.4 2 8 6.3Z"/>')
 };
 
@@ -520,7 +521,7 @@ function askLevel() {
 }
 lvBtn.addEventListener('click', e => { e.stopPropagation(); lvBtn.blur(); askLevel(); });
 
-const pages = {explore: $('#page-explore'), saved: $('#page-saved'), me: $('#page-me')}, pProf = $('#page-prof'), tabsEl = $('#tabs'), dark = matchMedia('(prefers-color-scheme:dark)');
+const pages = {learn: $('#page-learn'), explore: $('#page-explore'), saved: $('#page-saved'), me: $('#page-me')}, pProf = $('#page-prof'), tabsEl = $('#tabs'), dark = matchMedia('(prefers-color-scheme:dark)');
 function place(t, p, keep) {         // what is on top: the feed, a page, or an account over it
   toastEl.classList.remove('on'); const was = tab; tab = t; prof = p || null;
   for (const k in pages) pages[k].hidden = k !== t; pProf.hidden = !prof;
@@ -639,7 +640,7 @@ pages.me.addEventListener('click', e => {
   else if (d.rate) { setRate(+d.rate); $$('[data-rate]', pages.me).forEach(x => x.setAttribute('aria-checked', +x.dataset.rate === st.set.rate)); }
   else if (d.acc) openProf(d.acc); else if (d.fol) { setFollow(d.fol, true); } else if (d.a === 'reset') askReset(); else if (d.a === 'credits') openCredits();
 });
-const DRAW = {explore: drawExplore, saved: drawSaved, me: drawMe};
+const DRAW = {learn: () => window.LEARN && LEARN.draw(pages.learn), explore: drawExplore, saved: drawSaved, me: drawMe};
 
 /* ----------------------------------------------------------------- dialogs */
 const dlg = {sheet: $('#sheet'), cards: $('#cards'), ask: $('#ask')};

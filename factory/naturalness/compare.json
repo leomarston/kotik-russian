@@ -1,0 +1,44 @@
+{
+ "App (current)": {
+  "sentences": 22470,
+  "avg words": 6.7,
+  "length spread (sd)": 2.7,
+  "% ending \"!\"": 20.4,
+  "% with \"?!\"": 2.4,
+  "% with dash —": 8.0,
+  "% with … / ...": 3.5,
+  "% with «quotes»": 14.9,
+  "% starting А/Но/И": 13.8,
+  "% with talk particles (ну, же, вот, ведь…)": 10.3,
+  "% with commas": 30.4,
+  "% under 4 words": 14.7
+ },
+ "Tatoeba (human, 2021)": {
+  "sentences": 39801,
+  "avg words": 5.4,
+  "length spread (sd)": 2.2,
+  "% ending \"!\"": 1.6,
+  "% with \"?!\"": 0.0,
+  "% with dash —": 2.3,
+  "% with … / ...": 0.0,
+  "% with «quotes»": 0.2,
+  "% starting А/Но/И": 0.2,
+  "% with talk particles (ну, же, вот, ведь…)": 4.5,
+  "% with commas": 27.6,
+  "% under 4 words": 18.1
+ },
+ "Social media (human, Taiga)": {
+  "sentences": 12608,
+  "avg words": 7.3,
+  "length spread (sd)": 4.4,
+  "% ending \"!\"": 8.8,
+  "% with \"?!\"": 0.1,
+  "% with dash —": 4.5,
+  "% with … / ...": 4.1,
+  "% with «quotes»": 0.5,
+  "% starting А/Но/И": 6.3,
+  "% with talk particles (ну, же, вот, ведь…)": 10.9,
+  "% with commas": 40.1,
+  "% under 4 words": 21.0
+ }
+}

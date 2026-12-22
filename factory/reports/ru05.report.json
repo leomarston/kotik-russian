@@ -8,7 +8,19 @@
  {
   "at": "w03/word",
   "want": "без.",
-  "heard": "Bus.",
+  "heard": "B S.",
+  "err": 1.0
+ },
+ {
+  "at": "w04/2",
+  "want": "Где?",
+  "heard": "Gdzie?",
+  "err": 1.67
+ },
+ {
+  "at": "w05/word",
+  "want": "тут.",
+  "heard": "Tut.",
   "err": 1.0
  },
  {
@@ -20,19 +32,31 @@
  {
   "at": "w08/word",
   "want": "нос.",
-  "heard": "Noss.",
-  "err": 1.33
+  "heard": "Nós.",
+  "err": 1.0
+ },
+ {
+  "at": "e2/7",
+  "want": "И еду́ у ры́бы — то́же я.",
+  "heard": "І їду у риби тоже я.",
+  "err": 0.29
  },
  {
   "at": "e2/answer",
   "want": "Еду́ у ры́бы.",
-  "heard": "Я до у риби.",
-  "err": 0.5
+  "heard": "Jedu ryby.",
+  "err": 1.0
+ },
+ {
+  "at": "e3/6",
+  "want": "Ты бои́шься?",
+  "heard": "Ти боишся.",
+  "err": 0.22
  },
  {
   "at": "w16/word",
   "want": "шаг.",
-  "heard": "Shark.",
+  "heard": "Shock.",
   "err": 1.67
  },
  {
@@ -62,7 +86,7 @@
  {
   "at": "w20/word",
   "want": "ой.",
-  "heard": "Oi!",
+  "heard": "Oi.",
   "err": 1.0
  },
  {
@@ -72,15 +96,9 @@
   "err": 1.0
  },
  {
-  "at": "w22/3",
-  "want": "«И́мя». Так.",
-  "heard": "i mi jak.",
-  "err": 1.0
- },
- {
   "at": "w22/word",
   "want": "и́мя.",
-  "heard": "Imea.",
+  "heard": "E mia.",
   "err": 1.33
  },
  {
@@ -102,16 +120,16 @@
   "err": 1.0
  },
  {
-  "at": "w27/3",
-  "want": "Он тут пе́рвый.",
-  "heard": "On тут первый.",
-  "err": 0.18
- },
- {
   "at": "e6/answer",
   "want": "Еда́.",
-  "heard": "Yeah.",
+  "heard": "He da.",
   "err": 1.33
+ },
+ {
+  "at": "w32/3",
+  "want": "К кому́?",
+  "heard": "К тому?",
+  "err": 0.2
  },
  {
   "at": "w32/word",
@@ -120,22 +138,22 @@
   "err": 2.0
  },
  {
+  "at": "e7/3",
+  "want": "Почему́?",
+  "heard": "Почому?",
+  "err": 0.17
+ },
+ {
   "at": "e7/7",
   "want": "Кхм, кхм.",
-  "heard": "Кхам.",
-  "err": 0.5
+  "heard": "Ham.",
+  "err": 1.0
  },
  {
   "at": "e7/8",
   "want": "Кхм… Кхм.",
-  "heard": "Khum qum",
+  "heard": "Khom, kum.",
   "err": 1.17
- },
- {
-  "at": "w36/word",
-  "want": "сон.",
-  "heard": "Son.",
-  "err": 1.0
  },
  {
   "at": "w36/more1",

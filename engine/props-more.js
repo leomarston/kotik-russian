@@ -13,6 +13,13 @@ const paint=(id,c,d)=>{PROPS['c_'+id]={w:330,h:330,d(){const p=[];for(let i=0;i<
 [['red',C.tom],['blue','#3F78C4'],['green','#58A646'],['yellow',C.yel],['white','#FFFDF6'],['black','#2B2F3F'],['grey','#9DA3AD'],['brown','#8A5433'],['pink','#F49DB6'],['orange','#F28A2E'],['sky','#7CC4EA'],['purple','#8D5FB0']].forEach(([i,c],k)=>paint(i,c,300+k*31));
 })();
 
+/* a wig, the parrot's feather, a puddle */
+(()=>{
+PROPS.toupee={w:240,h:120,grip:[0,-50],d(){const P=blob([[-112,-8],[-104,-54],[-62,-96],[0,-108],[64,-98],[106,-56],[114,-8],[84,-20],[52,-4],[18,-22],[-20,-6],[-56,-22],[-88,-4]],700,.8);shape(P,'#2A3352',6);speck(P,.14);for(let i=0;i<5;i++)ink(curve([[-84+i*40,-30],[-66+i*38,-66],[-26+i*30,-92]],701+i,.4),4,'#4E5B86');ink(curve([[70,-34],[86,-22],[102,-22]],720,.3),5,'#9AA3B5')}};
+PROPS.greenfeather={w:120,h:220,grip:[0,-20],d(){G(()=>{ctx.rotate(.16);const P=blob([[0,-14],[-30,-60],[-38,-120],[-18,-184],[10,-212],[30,-170],[34,-110],[22,-54]],730,.6);shape(P,'#5DB44E',6);speck(P,.12);fill(blob([[2,-150],[-16,-176],[10,-208],[26,-168]],731,.4),C.yel);ink(curve([[0,0],[2,-70],[4,-140],[8,-196]],732,.4),5);for(const y of[-70,-100,-130])for(const s of[-1,1])ink(curve([[2,y],[s*22,y-22]],733+y+s,.2),3.5)})}};
+PROPS.puddle={w:300,h:60,d(){const P=blob([[-142,-16],[-96,-38],[-30,-34],[34,-48],[104,-36],[146,-18],[112,0],[40,6],[-24,-2],[-98,8]],740,.6);shape(P,'#7CC4EA',5);fill(ell(-50,-22,34,6,741,.3),'#D8F0FA');fill(ell(46,-28,18,4,742,.3),'#D8F0FA');for(const[x,y,r]of[[-168,-8,9],[172,-24,7],[156,2,5]])shape(ell(x,y,r,r*.7,743+x,.2),'#7CC4EA',4)}};
+})();
+
 /* props-people.js — people and body parts as vocabulary pictures (28). Origin = bottom centre. One small figure rig in the manner of the cast, dressed anew for every word. */
 (()=>{
 const LF='#2F8F62',WHT='#FFFAEE',STEEL='#E9EEF0',SK='#F3BC93',SKD='#D98F6A',SA='#F6C6A2',SB='#FBD2B4',SCc='#D2976B',SD='#8F5A3A',BRN='#6E3A22',BLK='#2B2740',GOLD='#F0A62A',MUD='#4A2A2C',PINKD='#C9607A';
@@ -863,7 +870,7 @@ PROPS['marketstall']={w:480,h:440,d(){
  awning(-236,236,-432,88,9,LF,WHT,.86,6)}};
 
 /* ===================== BUILDINGS ===================== */
-const euro=(x,y,r)=>{S2(dots([[x,y,r]]),C.yel,6);ink(dots([[x,y,r*.78]]),4,C.wall2);const P=new Path2D();P.arc(x+r*.08,y,r*.42,.85,-.85);ink(P,r*.2);ink(segs([[x-r*.58,y-r*.13,x+r*.12,y-r*.13],[x-r*.58,y+r*.13,x+r*.06,y+r*.13]]),r*.13);ink(cs([[[x-r*.62,y-r*.62],[x-r*.4,y-r*.78]]],871,.2),5,WHT)};
+const euro=(x,y,r)=>{S2(dots([[x,y,r]]),C.yel,6);ink(dots([[x,y,r*.78]]),4,C.wall2);if(RU())ink(rubP(x+r*.06,y,r*.5),r*.15);else{const P=new Path2D();P.arc(x+r*.08,y,r*.42,.85,-.85);ink(P,r*.2);ink(segs([[x-r*.58,y-r*.13,x+r*.12,y-r*.13],[x-r*.58,y+r*.13,x+r*.06,y+r*.13]]),r*.13)}ink(cs([[[x-r*.62,y-r*.62],[x-r*.4,y-r*.78]]],871,.2),5,WHT)};
 PROPS['bank']={w:492,h:442,d(){
  shape(box(-196,-290,196,-40,872),C.blue,6);
  /* door like a safe */
@@ -1380,7 +1387,7 @@ const S2=(P,c,w=5)=>shape(P,c,w,3,-2);
 const dela=(s,x,y,px,c=C.ink,max=1e4)=>{ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillStyle=c;ctx.font=`400 ${px}px Dela`;const w=ctx.measureText(s).width;if(w>max){px*=max/w;y-=(1-max/w)*px*.36;ctx.font=`400 ${px}px Dela`}ctx.fillText(s,x,y)};
 const at=(x,y,r,f,s=1)=>G(()=>{ctx.translate(x,y);if(r)ctx.rotate(r);if(s!==1)ctx.scale(s,s);f()});
 const row=(n,f)=>Array.from({length:n},(_,i)=>f(i));
-const euroP=(x,y,s)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
+const euroP=(x,y,s)=>{if(RU())return rubP(x,y,s);const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
 const heartP=(x,y,s,id=1)=>B([[0,-14],[-14,-26],[-29,-15],[-25,6],[0,28],[25,6],[29,-15],[14,-26]].map(([a,b])=>[x+a*s,y+b*s]),id,.4);
 const star5=(x,y,R,q=.46,r=0)=>row(10,i=>{const u=-Math.PI/2+i*Math.PI/5+r,k=i%2?R*q:R;return[x+Math.cos(u)*k,y+Math.sin(u)*k]});
 const tick=(x,y,s)=>zig([[x-s*.62,y-s*.02],[x-s*.14,y+s*.5],[x+s*.86,y-s*.82]]);
@@ -1716,7 +1723,7 @@ const stars=(l,R)=>{const P=new Path2D();for(const [x,y] of l)star(x,y,R).forEac
 const spark=(x,y,r,c=wht)=>{const P=new Path2D();P.moveTo(x,y-r);P.quadraticCurveTo(x,y,x+r*.8,y);P.quadraticCurveTo(x,y,x,y+r);P.quadraticCurveTo(x,y,x-r*.8,y);P.quadraticCurveTo(x,y,x,y-r);P.closePath();G(()=>{ctx.translate(1.5,-1);ink(P,9)});fill(P,c)}; // glint
 const cyl=(x,y0,y1,rx,ry,rb=rx)=>{const P=new Path2D();P.moveTo(x-rx,y0);P.lineTo(x-rb,y1);P.ellipse(x,y1,rb,ry*rb/rx,0,Math.PI,0,true);P.lineTo(x+rx,y0);P.ellipse(x,y0,rx,ry,0,0,Math.PI,true);P.closePath();return P};
 const heart=(x,y,s,id=1)=>{const P=new Path2D();P.moveTo(x,y+s*.9);P.bezierCurveTo(x-s*1.5,y-s*.1,x-s*.9,y-s*1.15,x,y-s*.4);P.bezierCurveTo(x+s*.9,y-s*1.15,x+s*1.5,y-s*.1,x,y+s*.9);P.closePath();return P};
-const eur=(x,y,s,c,w)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,-.85,.85,true);P.moveTo(x-s*1,y-s*.24);P.lineTo(x+s*.3,y-s*.24);P.moveTo(x-s*1,y+s*.24);P.lineTo(x+s*.2,y+s*.24);ink(P,w,c)};
+const eur=(x,y,s,c,w)=>{if(RU()){ink(rubP(x,y,s),w,c);return}const P=new Path2D();P.arc(x+s*.18,y,s*.82,-.85,.85,true);P.moveTo(x-s*1,y-s*.24);P.lineTo(x+s*.3,y-s*.24);P.moveTo(x-s*1,y+s*.24);P.lineTo(x+s*.2,y+s*.24);ink(P,w,c)};
 const gear=(R,n,a,q=.78)=>{const p=[],d=6.2832/n;for(let i=0;i<n;i++)for(const [k,r] of[[-.32,q],[-.2,1],[.2,1],[.32,q]])p.push([Math.cos(a+(i+k)*d)*R*r,Math.sin(a+(i+k)*d)*R*r]);return rp(p,4,1,0)};
 
 // ================= LAW, UNIFORMS, OLD TIMES =================
@@ -2367,7 +2374,7 @@ const row=(n,f)=>Array.from({length:n},(_,i)=>f(i));
 const mir=a=>[...a,...a.slice().reverse().filter(q=>q[0]).map(([x,y])=>[-x,y])];
 const star5=(x,y,R,q=.46,r=0,n=5)=>row(n*2,i=>{const u=-Math.PI/2+i*Math.PI/n+r,k=i%2?R*q:R;return[x+Math.cos(u)*k,y+Math.sin(u)*k]});
 const arch=(x,y,w,h)=>{const P=new Path2D();P.moveTo(x-w/2,y);P.lineTo(x-w/2,y-h+w/2);P.arc(x,y-h+w/2,w/2,Math.PI,0);P.lineTo(x+w/2,y);P.closePath();return P};
-const euroP=(x,y,s)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
+const euroP=(x,y,s)=>{if(RU())return rubP(x,y,s);const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
 const gleam=(l,c=WHT)=>{const P=new Path2D();for(const [x,y,r,k=0] of l){const s=r*(.78+.22*Math.sin(T*3+k*2.1+1.2)),q=s*.16;P.moveTo(x,y-s);P.quadraticCurveTo(x+q,y-q,x+s,y);P.quadraticCurveTo(x+q,y+q,x,y+s);P.quadraticCurveTo(x-q,y+q,x-s,y);P.quadraticCurveTo(x-q,y-q,x,y-s);P.closePath()}ink(P,8);fill(P,c)};
 const steam=(xs,y,h=40,w=6,c=C.ink)=>{const p=new Path2D();xs.forEach((x,i)=>{const s=Math.sin(T*4+i*.6)*8;p.addPath(K([[x,y],[x+s,y-h*.5],[x-s,y-h]],700+i,.4))});ink(p,w,c)};
 /* ribbon that gets narrower: p = [x,y,width] */

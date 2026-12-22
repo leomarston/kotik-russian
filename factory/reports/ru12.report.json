@@ -1,0 +1,74 @@
+[
+ {
+  "at": "w04/2",
+  "want": "Но…",
+  "heard": "No.",
+  "err": 1.0
+ },
+ {
+  "at": "w10/word",
+  "want": "ли.",
+  "heard": "Le.",
+  "err": 1.0
+ },
+ {
+  "at": "e2/5",
+  "want": "Стол.",
+  "heard": "Stall.",
+  "err": 1.25
+ },
+ {
+  "at": "e2/answer",
+  "want": "А́ня.",
+  "heard": "Anja.",
+  "err": 1.33
+ },
+ {
+  "at": "w14/word",
+  "want": "ни.",
+  "heard": "Nee.",
+  "err": 1.5
+ },
+ {
+  "at": "w22/2",
+  "want": "Дли́нное?",
+  "heard": "Длинная.",
+  "err": 0.29
+ },
+ {
+  "at": "w23/2",
+  "want": "Мой нос!",
+  "heard": "Moin us.",
+  "err": 1.0
+ },
+ {
+  "at": "e5/answer",
+  "want": "Ма́ма.",
+  "heard": "Mama.",
+  "err": 1.0
+ },
+ {
+  "at": "w29/word",
+  "want": "чем.",
+  "heard": "Chim.",
+  "err": 1.33
+ },
+ {
+  "at": "w30/2",
+  "want": "Уве́рен.",
+  "heard": "Uwiram.",
+  "err": 1.0
+ },
+ {
+  "at": "w30/word",
+  "want": "уве́рен.",
+  "heard": "ovieren.",
+  "err": 1.17
+ },
+ {
+  "at": "w39/2",
+  "want": "О́ба.",
+  "heard": "Oba.",
+  "err": 1.0
+ }
+]

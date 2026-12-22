@@ -12,28 +12,34 @@
   "err": 4.0
  },
  {
+  "at": "w05/1",
+  "want": "Да? Да? Да?",
+  "heard": "Да, да.",
+  "err": 0.33
+ },
+ {
+  "at": "w05/word",
+  "want": "да.",
+  "heard": "Da.",
+  "err": 1.0
+ },
+ {
   "at": "e1/3",
   "want": "Я… я А́ня.",
-  "heard": "Я Яня.",
+  "heard": "Я, Яня.",
   "err": 0.2
- },
- {
-  "at": "w06/1",
-  "want": "Ты.",
-  "heard": "P.",
-  "err": 1.0
- },
- {
-  "at": "w06/3",
-  "want": "Ты.",
-  "heard": "T.",
-  "err": 1.0
  },
  {
   "at": "w06/word",
   "want": "ты.",
-  "heard": "Uh T.",
-  "err": 1.5
+  "heard": "See.",
+  "err": 1.0
+ },
+ {
+  "at": "w07/1",
+  "want": "Ма́ма…",
+  "heard": "Mama",
+  "err": 1.0
  },
  {
   "at": "w07/word",
@@ -50,26 +56,20 @@
  {
   "at": "w08/3",
   "want": "Кот.",
-  "heard": "Code.",
-  "err": 1.33
+  "heard": "Court.",
+  "err": 1.67
  },
  {
   "at": "w08/word",
   "want": "кот.",
-  "heard": "Quote.",
-  "err": 1.67
+  "heard": "Code.",
+  "err": 1.33
  },
  {
   "at": "w09/word",
   "want": "а.",
   "heard": "Uh.",
   "err": 2.0
- },
- {
-  "at": "e2/answer",
-  "want": "Бори́с.",
-  "heard": "Boris.",
-  "err": 1.0
  },
  {
   "at": "w12/3",
@@ -80,7 +80,7 @@
  {
   "at": "w12/word",
   "want": "мой.",
-  "heard": "Moi.",
+  "heard": "Moi!",
   "err": 1.0
  },
  {
@@ -98,14 +98,14 @@
  {
   "at": "e3/5",
   "want": "Мой!",
-  "heard": "Moi.",
+  "heard": "Moi!",
   "err": 1.0
  },
  {
   "at": "w18/word",
   "want": "она́.",
-  "heard": "Anna.",
-  "err": 1.33
+  "heard": "I na",
+  "err": 1.0
  },
  {
   "at": "w19/1",
@@ -116,7 +116,7 @@
  {
   "at": "w19/2",
   "want": "Там.",
-  "heard": "Dam.",
+  "heard": "Tam.",
   "err": 1.0
  },
  {
@@ -132,12 +132,6 @@
   "err": 0.17
  },
  {
-  "at": "w22/1",
-  "want": "Он твой?",
-  "heard": "On toi.",
-  "err": 1.0
- },
- {
   "at": "w22/3",
   "want": "Мой…",
   "heard": "Moi.",
@@ -146,13 +140,13 @@
  {
   "at": "w22/word",
   "want": "он.",
-  "heard": "On",
+  "heard": "On.",
   "err": 1.0
  },
  {
   "at": "w23/1",
   "want": "Ну?",
-  "heard": "No?",
+  "heard": "No.",
   "err": 1.0
  },
  {
@@ -164,19 +158,13 @@
  {
   "at": "w28/1",
   "want": "Ты где, а?",
-  "heard": "Ty gdzie?",
-  "err": 1.17
- },
- {
-  "at": "w28/word",
-  "want": "вы.",
-  "heard": "We",
-  "err": 1.0
+  "heard": "Ты где?",
+  "err": 0.17
  },
  {
   "at": "w29/word",
   "want": "у.",
-  "heard": "Oh.",
+  "heard": "Um",
   "err": 2.0
  },
  {
@@ -186,34 +174,34 @@
   "err": 1.0
  },
  {
-  "at": "e7/answer",
-  "want": "Молоко́.",
-  "heard": "Малоко.",
-  "err": 0.17
- },
- {
   "at": "w36/word",
   "want": "и.",
-  "heard": "Um",
-  "err": 2.0
+  "heard": "Y",
+  "err": 1.0
  },
  {
   "at": "w36/more2",
   "want": "Ты и она́?",
-  "heard": "Ти она.",
-  "err": 0.17
- },
- {
-  "at": "w36/more3",
-  "want": "И ты, и я.",
-  "heard": "І ти, і я.",
-  "err": 0.6
+  "heard": "Dna",
+  "err": 1.0
  },
  {
   "at": "w37/2",
   "want": "Я.",
   "heard": "Yeah.",
   "err": 4.0
+ },
+ {
+  "at": "w37/word",
+  "want": "мы.",
+  "heard": "Muy.",
+  "err": 1.5
+ },
+ {
+  "at": "w38/more3",
+  "want": "Наш дом — твой дом.",
+  "heard": "Наш дом<unk> твой дом.",
+  "err": 0.23
  },
  {
   "at": "letter А",
@@ -224,13 +212,13 @@
  {
   "at": "letter Е",
   "want": "ель.",
-  "heard": "Yell.",
+  "heard": "Piel.",
   "err": 1.33
  },
  {
   "at": "letter Н",
   "want": "нос.",
-  "heard": "Noss.",
-  "err": 1.33
+  "heard": "Nós.",
+  "err": 1.0
  }
 ]

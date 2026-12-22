@@ -88,11 +88,11 @@ bg(o){R(X0,Y0,XW,1400,'#F3DBB9');for(let i=0;i<70;i++){const x=X0+hash(i,1)*XW,y
  for(let i=7;i>=0;i--){box(-150-i*56,FL-60*(i+1),58,60*(i+1),i%2?'#DCC7A2':'#E6D3B0',5,i);R(-150-i*56,FL-60*(i+1),58,10,'#B79C72')}for(let i=0;i<7;i++)ln(-122-i*56,FL-60*(i+1),-122-i*56,FL-60*(i+1)-150,6,C.tealD,i);cv([[-96,FL-196],[-460,FL-586]],16,C.ink,4,.3);cv([[-96,FL-196],[-460,FL-586]],9,C.tom,4,.3);shape(ell(-92,FL-192,14,14,2,.4),C.yel,5);ln(-92,FL-180,-92,FL,9,C.tealD);
  win(...g,o,{view:'roofs',v:[.5],h:[],H:330});
  // 7: relaxed, a cat flap and somebody still asleep
- door(84,236,190,'#B5622F','#8A4523','7');fill(ell(202,338,13,13,1,.3),C.ink);fill(ell(202,338,8,8,1,.3),C.yel);shape(ell(292,640,13,13,3,.3),C.yel,5);ln(292,640,264,644,9);
+ const DN=window.PACK&&PACK.doors||['7','8'],cx=window.PACK&&PACK.catdoor?676:0;door(84,236,190,'#B5622F','#8A4523',DN[0]);fill(ell(202,338,13,13,1,.3),C.ink);fill(ell(202,338,8,8,1,.3),C.yel);shape(ell(292,640,13,13,3,.3),C.yel,5);ln(292,640,264,644,9);
  at(292,646,()=>{shape(poly([[-20,6],[20,6],[24,104],[-24,104]],4,.6),C.cream,4,2,-2);fill(ell(0,20,9,9,1,0),'#B5622F');for(const[a,b,k]of[[-10,92,9],[0,74,12],[10,52,15]]){const P=new Path2D();P.moveTo(a-k*.5,b-k);P.lineTo(a+k*.5,b-k);P.lineTo(a-k*.5,b);P.lineTo(a+k*.5,b);ink(P,4,C.blueD)}});
- {const P=new Path2D();P.moveTo(106,1030);P.lineTo(106,966);P.quadraticCurveTo(138,926,170,966);P.lineTo(170,1030);P.closePath();shape(P,'#8A4523',5,2,-2);paw(138,1000,1,C.yel)}
+ const flap=x=>G(()=>{ctx.translate(x,0);const P=new Path2D();P.moveTo(106,1030);P.lineTo(106,966);P.quadraticCurveTo(138,926,170,966);P.lineTo(170,1030);P.closePath();shape(P,x?'#466390':'#8A4523',5,2,-2);paw(138,1000,1,C.yel)});if(!cx)flap(0);
  // 8: five locks, a chain and a peephole that is never alone
- door(760,236,190,'#5C7CA6','#466390','8');shape(ell(878,338,24,24,1,.4),C.yel,5);dot(878,338,15,C.ink);[[430,C.yel],[500,C.cream],[570,C.yel],[640,C.crust],[716,C.cream]].forEach(([y,c],i)=>{shape(rr(776,y,34,44,i%2?17:5),c,4,2,-2);fill(rr(790,y+14,6,17,3),C.ink)});for(let i=0;i<5;i++)ink(ell(818+i*13,598+Math.sin(i/4*3.14)*16,8,5,i,.2),4,'#E9EEF2');
+ door(760,236,190,'#5C7CA6','#466390',DN[1]);if(cx)flap(cx);shape(ell(878,338,24,24,1,.4),C.yel,5);dot(878,338,15,C.ink);[[430,C.yel],[500,C.cream],[570,C.yel],[640,C.crust],[716,C.cream]].forEach(([y,c],i)=>{shape(rr(776,y,34,44,i%2?17:5),c,4,2,-2);fill(rr(790,y+14,6,17,3),C.ink)});for(let i=0;i<5;i++)ink(ell(818+i*13,598+Math.sin(i/4*3.14)*16,8,5,i,.2),4,'#E9EEF2');
  // bells with loose wires
  for(const[x,k]of[[354,1],[724,-1]]){cv([[x,560],[x+4,440],[x-6*k,300],[x+2,40],[x,-300]],4,'#8A6B4A',x);shape(rr(x-17,556,34,50,8),C.cream,5);dot(x,581,8,C.tom)}
  // no football here, and a good reason why

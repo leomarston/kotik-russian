@@ -1,0 +1,20 @@
+[
+ {
+  "at": "e3/3",
+  "want": "На, ешь.",
+  "heard": "Na yes.",
+  "err": 1.0
+ },
+ {
+  "at": "e3/5",
+  "want": "Он ест.",
+  "heard": "On yes.",
+  "err": 1.0
+ },
+ {
+  "at": "e7/answer",
+  "want": "«Да».",
+  "heard": "Da.",
+  "err": 1.0
+ }
+]

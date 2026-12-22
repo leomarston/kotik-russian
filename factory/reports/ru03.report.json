@@ -1,27 +1,15 @@
 [
  {
-  "at": "w03/2",
-  "want": "Ну я.",
-  "heard": "Nu ja.",
-  "err": 1.33
- },
- {
-  "at": "w07/1",
-  "want": "О, вода́!",
-  "heard": "Повода.",
-  "err": 0.2
- },
- {
   "at": "w13/1",
   "want": "Вы врач?",
   "heard": "Ви врач.",
   "err": 0.17
  },
  {
-  "at": "w23/2",
-  "want": "Ма́ло.",
-  "heard": "Мала.",
-  "err": 0.25
+  "at": "w17/3",
+  "want": "Го́ша!",
+  "heard": "Gosha.",
+  "err": 1.25
  },
  {
   "at": "w26/word",
@@ -44,12 +32,12 @@
  {
   "at": "w33/2",
   "want": "Гав, гав, гав, гав!",
-  "heard": "Gough gaff gaff got.",
-  "err": 1.33
+  "heard": "Gov Gov Gov Gov",
+  "err": 1.0
  },
  {
-  "at": "w34/word",
-  "want": "пять.",
+  "at": "w35/2",
+  "want": "Пять.",
   "heard": "Pять.",
   "err": 0.25
  },
@@ -60,16 +48,16 @@
   "err": 0.2
  },
  {
-  "at": "letter Ж",
-  "want": "ёж.",
-  "heard": "Josh.",
-  "err": 2.0
+  "at": "e7/7",
+  "want": "Ско́ро.",
+  "heard": "Скора.",
+  "err": 0.2
  },
  {
-  "at": "letter Ю",
-  "want": "ю́бка.",
-  "heard": "Yupka.",
-  "err": 1.25
+  "at": "letter Ж",
+  "want": "ёж.",
+  "heard": "Joż.",
+  "err": 1.5
  },
  {
   "at": "letter Ё",

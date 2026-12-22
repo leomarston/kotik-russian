@@ -1,0 +1,80 @@
+[
+ {
+  "at": "w05/word",
+  "want": "то.",
+  "heard": "To.",
+  "err": 1.0
+ },
+ {
+  "at": "w06/2",
+  "want": "А я?",
+  "heard": "Aya.",
+  "err": 1.5
+ },
+ {
+  "at": "w09/2",
+  "want": "Три!",
+  "heard": "Three.",
+  "err": 1.67
+ },
+ {
+  "at": "w14/word",
+  "want": "вид.",
+  "heard": "Vat.",
+  "err": 1.0
+ },
+ {
+  "at": "w16/word",
+  "want": "под.",
+  "heard": "Bot.",
+  "err": 1.0
+ },
+ {
+  "at": "e4/answer",
+  "want": "Ди́му.",
+  "heard": "Дімо.",
+  "err": 0.5
+ },
+ {
+  "at": "w21/word",
+  "want": "ряд.",
+  "heard": "Rat.",
+  "err": 1.0
+ },
+ {
+  "at": "w23/word",
+  "want": "пе́ред.",
+  "heard": "Pierot.",
+  "err": 1.2
+ },
+ {
+  "at": "w24/3",
+  "want": "Сел.",
+  "heard": "Cell",
+  "err": 1.33
+ },
+ {
+  "at": "w27/word",
+  "want": "вме́сто.",
+  "heard": "В места.",
+  "err": 0.17
+ },
+ {
+  "at": "w31/word",
+  "want": "петь.",
+  "heard": "Pять.",
+  "err": 0.5
+ },
+ {
+  "at": "w33/word",
+  "want": "му́зыка.",
+  "heard": "Музика.",
+  "err": 0.17
+ },
+ {
+  "at": "w35/3",
+  "want": "…Гав.",
+  "heard": "Gaf",
+  "err": 1.0
+ }
+]

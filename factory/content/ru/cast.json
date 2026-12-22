@@ -1,0 +1,208 @@
+{
+ "narrator": {
+  "voice": 3
+ },
+ "cast": {
+  "boris": {
+   "name": "Борис",
+   "voice": 5,
+   "speed": 0.95,
+   "pitch": -1,
+   "who": "The cat of flat 8. Fat, grey-blue, certain that the flat is his.",
+   "traits": "Vain, lazy, bossy. FLAW: would rather start a war than admit he doesn't know something. Announces decisions nobody asked for; caught sleeping, he says «Я думаю». SECRET: he can't read (viewers learn it on day 10, Anya on day 21). Second secret: his best friend is a mouse. Talks like a minister, folds like a child when someone is kind to him. Loves milk, his sofa and being right.",
+   "forms": [
+    "Бориса",
+    "Борису",
+    "Борисом",
+    "Борисе"
+   ]
+  },
+  "ryba": {
+   "name": "Рыба",
+   "voice": 4,
+   "speed": 0.95,
+   "pitch": 0,
+   "who": "The goldfish. Rolls around in a bowl on wheels, with a tiny house in it. Real owner of the flat, which nobody believes until day 30.",
+   "traits": "Dry, short sentences, never raises her voice. FLAW: too proud to say a thing twice in a row; tells the truth once, is ignored, and enjoys being proved right far too much («Я говорила»). Knows nearly everything from day 1 because sound carries well in water. Hates being called «что» instead of «кто».",
+   "forms": [
+    "Рыбы",
+    "Рыбе",
+    "Рыбу",
+    "Рыбой"
+   ]
+  },
+  "anya": {
+   "name": "Аня",
+   "voice": 1,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "24, red hair, glasses. Grandpa's and Grandma's granddaughter; comes to the city for a job and moves into flat 8.",
+   "traits": "Quick, warm, stubborn, a plan and a list for everything. FLAW: says «Всё хорошо» precisely when it isn't, and then has to keep the lie alive. Hides from mum that the firm that hired her does not exist and that she sells bread downstairs. Bad at being helped.",
+   "forms": [
+    "Ани",
+    "Ане",
+    "Аню",
+    "Аней",
+    "Анин",
+    "Анина",
+    "Анино",
+    "Анины"
+   ]
+  },
+  "misha": {
+   "name": "Миша",
+   "voice": 9,
+   "speed": 0.9,
+   "pitch": -2,
+   "who": "The bear next door, flat 9. Big, soft, always in a scarf. Hides Grandpa and a half-built boat in his flat.",
+   "traits": "Shy, kind, sleepy. FLAW: can neither say no nor tell a lie, so under pressure he says something true and absurd («Это хлеб» about a two-metre plank). Falls asleep in the middle of sentences when nervous. Buys two loaves a day. Afraid of ghosts.",
+   "forms": [
+    "Миши",
+    "Мише",
+    "Мишу",
+    "Мишей"
+   ]
+  },
+  "baba": {
+   "name": "Бабушка",
+   "voice": 2,
+   "speed": 0.95,
+   "pitch": -2,
+   "who": "Grandma, about 70, headscarf and apron. Runs the building from the bench outside. Real name Надежда (Надя): nobody ever asked, and nobody in the series may say it before day 23.",
+   "traits": "Sharp, bossy, funny, sees everything. Investigates by the methods of her TV detective, Captain Orlov. FLAW: never admits she minds: «Мне всё равно» is as far as she goes, yet every evening she sets one plate too many, for Grandpa. Has a weakness for actors.",
+   "forms": [
+    "Надя",
+    "Надю",
+    "Наде",
+    "Нади"
+   ]
+  },
+  "dima": {
+   "name": "Дима",
+   "voice": 8,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "26, neighbour from upstairs, orange hoodie, glasses. An actor who has only ever played corpses.",
+   "traits": "Shy, helpful, talks too much when nervous. FLAW: makes up small lies to look better and then has to live in them (tells Anya he is a doctor; the stethoscope is a film prop). Keeps ringing the bell to borrow things he doesn't need. Buys bread every day because Anya sells it; he doesn't eat bread.",
+   "forms": [
+    "Димы",
+    "Диме",
+    "Диму",
+    "Димой"
+   ]
+  },
+  "sharik": {
+   "name": "Шарик",
+   "voice": 7,
+   "speed": 1.08,
+   "pitch": 3,
+   "who": "The family dog, brown and white, red collar with a tag that turns out to matter.",
+   "traits": "Loves everyone and everything at full volume. FLAW: always tells the truth at the worst possible moment, so nobody listens; and he forgets where he put things. Has known since day 3 where Grandpa is: he can smell him. Wants, once, to be believed.",
+   "forms": [
+    "Шарика",
+    "Шарику",
+    "Шариком",
+    "Шарике"
+   ]
+  },
+  "gosha": {
+   "name": "Гоша",
+   "voice": 6,
+   "speed": 1.08,
+   "pitch": 3,
+   "who": "Grandma's parrot. Repeats what he hears, in the voice he heard it in, mostly behind closed doors.",
+   "traits": "Show-off, gossip without understanding a word of it. FLAW: cannot keep anything to himself. Never answers a question; the answer comes an hour later, in front of the wrong person. Believes he can sing.",
+   "forms": [
+    "Гоши",
+    "Гоше",
+    "Гошу",
+    "Гошей"
+   ]
+  },
+  "ded": {
+   "name": "Дедушка",
+   "voice": 6,
+   "speed": 0.92,
+   "pitch": -1,
+   "who": "Grandpa, about 72, white beard, flat cap, sailor shirt, tool vest. Went out for bread two days before Anya arrived, and stays out until day 28. Lives next door at Misha's, building a boat for Grandma's birthday. In the city he is known as Ваня.",
+   "traits": "Dreamer, handy, cheerful, a terrible liar on the phone: always «в очереди», with hammering behind him. FLAW: starts huge things and never measures the door. Would rather hide for a month than spoil a surprise. Sneaks home at night for soup and to look at his wife asleep.",
+   "forms": [
+    "Ваня",
+    "Вани",
+    "Ване",
+    "Ваню",
+    "Ваней"
+   ]
+  },
+  "mama": {
+   "name": "Мама",
+   "voice": 0,
+   "speed": 1.0,
+   "pitch": -1,
+   "who": "Anya's mum, about 45, red dress, hair in a bun; Grandma's daughter. A voice on the phone until day 16, then she arrives.",
+   "traits": "Efficient, loving, exhausting; wipes tables that are clean. FLAW: hears every lie except her own: she says «Всё хорошо» in exactly Anya's tone, because she lost her own office job and drives a taxi. Secretly sings in the car.",
+   "forms": []
+  },
+  "papa": {
+   "name": "Папа",
+   "voice": 7,
+   "speed": 0.95,
+   "pitch": -1,
+   "who": "Guest. Anya's dad, about 50, moustache, checked shirt. Phones mum to ask where things are in his own kitchen.",
+   "traits": "Gentle, vague, never finds anything, even when it is in his hand. On day 26 he finds the one thing everybody has been looking for, without noticing.",
+   "forms": [],
+   "guest": true
+  },
+  "prodavets": {
+   "name": "Лена",
+   "voice": 3,
+   "speed": 1.0,
+   "pitch": -2,
+   "who": "Guest. Runs the shop on the ground floor; Anya's boss, Grandma's gossip partner. RUNNING GAG: she turns up in every other job in town as well (waitress, bank, newspaper, metro, the recorded voice on the phone): «Вы и здесь?» «И здесь.» On day 30 she is the State.",
+   "traits": "Deadpan, tired, sees who buys what and draws conclusions. Everything has a price and she knows it by heart.",
+   "forms": [
+    "Лены",
+    "Лене",
+    "Лену",
+    "Леной"
+   ],
+   "guest": true
+  },
+  "vrach": {
+   "name": "Врач",
+   "voice": 9,
+   "speed": 1.0,
+   "pitch": 1,
+   "who": "Guest. The real doctor from the clinic across the road.",
+   "traits": "Calm, literal, tells everybody to give up sugar and buys three cakes a week. Treats a cat who sees ghosts exactly like any other patient.",
+   "forms": [],
+   "guest": true
+  },
+  "mysh": {
+   "name": "Мышь",
+   "voice": 0,
+   "speed": 1.05,
+   "pitch": 3,
+   "who": "Guest. A tiny mouse who lives behind the skirting board in the kitchen. Boris's secret best friend.",
+   "traits": "Small, unimpressed, a tough negotiator. Uses the missing corner of the flat's document as a blanket.",
+   "forms": [
+    "Мыши",
+    "Мышью"
+   ],
+   "guest": true
+  }
+ },
+ "names": [
+  "Орлов",
+  "Орлова",
+  "Сочи",
+  "Москва",
+  "Волга",
+  "Надеж",
+  "Р",
+  "Ы",
+  "Б",
+  "Хо",
+  "Д"
+ ]
+}

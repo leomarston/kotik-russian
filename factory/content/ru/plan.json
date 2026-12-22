@@ -1,0 +1,5569 @@
+{
+ "lang": "ru",
+ "title": {
+  "t": "Это мой дом",
+  "en": "This is my house"
+ },
+ "logline": "Anya moves into her grandparents' flat with one suitcase and a job that doesn't exist. A cat says the flat is his, a goldfish says it's hers, the bear next door buys two loaves a day, and Grandpa, who only went out for bread, has been gone since the day before yesterday. Thirty days until the first day of summer, when somebody has to prove whose home this is.",
+ "notes": [
+  "Set 'paper' is always Misha's flat 9. All bedrooms in the building look alike, so 'bedroom' is also Dima's flat (days 22 and 26).",
+  "Figures can hold a prop but cannot wear one, and nobody can be shown from behind: hats, crowns, stethoscopes are held or stand next to them.",
+  "The note of day 1 is word:Хлеб, the ship's name is word:НАДЕЖ, the missing letters are word:ДА. The ship is the prop boat*2.5 to *3; nobody but Grandpa calls it a ship without a pause.",
+  "Who knows what: the fish knows everything from day 1 and says each thing once. Viewers see Grandpa at Misha's on day 7, that Boris can't read on day 10, the ship on day 21. Before day 21 the big thing in flat 9 stays outside the picture or behind other props.",
+  "The name Надежда (Надя) must not be said before day 23. What is written on the mouse's scrap must not be given away before day 30.",
+  "Running gags: «Я говорила» (the fish), «Я думаю» (Boris asleep), «за хлебом» and «в очереди» (Grandpa), one plate too many (Grandma), «Вы и здесь?» «И здесь.» (Lena in yet another job), «Всё хорошо» (all three women), «Нашёл» (Dad). At most one of them per episode.",
+  "Quoted Russian in a beat is a suggestion and uses only words known at that point; anything else in a beat is description, not dialogue."
+ ],
+ "grammar": [
+  {
+   "day": 1,
+   "focus": "Who and what: nominative and «это»",
+   "allowed": [
+    "Это кот; Кто это? Что это?",
+    "я/ты/он/она/мы/вы with no verb \"to be\": Я Аня. Дедушка там.",
+    "мой/моя/моё, твой/твоя/твоё, наш/наша with the noun",
+    "у меня есть, у тебя есть, у вас есть + thing (set phrases)",
+    "present: хочу, хочешь, хочет; сплю, спит",
+    "хочу/можно/нельзя + чай, хлеб, молоко, спать",
+    "не before the word; а = contrast, и = and"
+   ]
+  },
+  {
+   "day": 2,
+   "focus": "At, in and on",
+   "allowed": [
+    "в/на + place, only: в магазине, на столе, на полу, в комнате, в окне, дома",
+    "меня зовут, тебя зовут, как вас зовут",
+    "present: говорю, говоришь, говорит; люблю, любишь, любит",
+    "plural они and у них; один/одна, два/две with nouns in set phrases (два окна)",
+    "short past-free answers: И вчера. И ночь.",
+    "adjectives большой/маленький in the nominative, m/f/n"
+   ]
+  },
+  {
+   "day": 3,
+   "focus": "What you want and where you go",
+   "allowed": [
+    "accusative of things: воду, рыбу, маму, работу",
+    "куда? в/на + accusative (в магазин); домой",
+    "present of all taught verbs, all persons",
+    "надо, можно, нельзя, хочу + infinitive",
+    "commands as set forms: смотри, слушай, иди, стой, говори",
+    "люди; сколько нас / их; мне, тебе only in мне надо, тебе надо"
+   ]
+  },
+  {
+   "day": 4,
+   "focus": "My day, your day",
+   "allowed": [
+    "accusative of animates: кота, друга, Мишу, меня, тебя, его, её",
+    "genitive only in нет + pronoun/name: его нет, директора нет",
+    "готов/готова, сам/сама",
+    "чей-forms мой/твой/наш in the accusative",
+    "самый + adjective",
+    "day parts as adverbs: утром, днём, ночью"
+   ]
+  },
+  {
+   "day": 5,
+   "focus": "There is none: the genitive",
+   "allowed": [
+    "нет хлеба, нет денег, без молока",
+    "у + any person: у Бориса, у мамы, у бабушки",
+    "из, к + dative only in к вам, к нам, к Мише",
+    "потому что; кто-то, что-то",
+    "command forms of taught verbs: открой, возьми, пиши, читай, бойся (не бойся)",
+    "похож/похожа на + accusative"
+   ]
+  },
+  {
+   "day": 6,
+   "focus": "Yesterday: the past",
+   "allowed": [
+    "past tense of all taught verbs: был, была, было, были; спал, ела, видели",
+    "должен/должна/должны + infinitive",
+    "о + prepositional: о себе, о рыбе, о чём; про + accusative",
+    "за + instrumental only in set phrases: за хлебом, за стеной",
+    "два/три/четыре часа, пять/шесть часов",
+    "никто не, никогда не, ничего не"
+   ]
+  },
+  {
+   "day": 7,
+   "focus": "How many, for whom",
+   "allowed": [
+    "genitive after numbers, много, мало, немного: два хлеба, пять минут",
+    "для + genitive; после + genitive; по улице",
+    "если + present",
+    "perfective commands: дай, дайте, скажи, покажи, закрой",
+    "давай(те) + infinitive; пошли!",
+    "больше, лучше, меньше as fixed words"
+   ]
+  },
+  {
+   "day": 8,
+   "focus": "From, until, by whom",
+   "allowed": [
+    "genitive with от, из, до, без, около",
+    "мне/тебе/ему/ей/нам/вам: мне нравится, мне холодно, мне надо",
+    "тот/та/то; такой/такая/такое",
+    "свой; же for emphasis",
+    "short adjectives: виноват, открыт(а), рад, прав"
+   ]
+  },
+  {
+   "day": 9,
+   "focus": "Tomorrow: the future",
+   "allowed": [
+    "future of быть: буду, будешь, будет + infinitive or place",
+    "perfective future of taught verbs: сделаю, куплю, скажу, вернусь, приду",
+    "dative of people: маме, Борису, бабушке",
+    "через час, через неделю",
+    "пусть + 3rd person",
+    "с + instrumental only in set phrases: с хлебом, со мной"
+   ]
+  },
+  {
+   "day": 10,
+   "focus": "With what, with whom: the instrumental",
+   "allowed": [
+    "instrumental singular: с хлебом, под столом, за дверью, перед домом, между нами",
+    "мной, тобой, им, ей, нами, вами",
+    "чтобы + infinitive",
+    "мне кажется, что…",
+    "reflexive verbs in the present and past: учусь, боялся",
+    "кто-нибудь / что-нибудь in questions"
+   ]
+  },
+  {
+   "day": 11,
+   "focus": "Who, which: relative clauses",
+   "allowed": [
+    "который in the nominative and accusative",
+    "бы in set phrases: я бы хотел, я бы сказала",
+    "чей/чья/чьё/чьи",
+    "walk regularly: хожу, ходит; go away: ухожу, уходи",
+    "из-за + genitive; над + instrumental; против + genitive"
+   ]
+  },
+  {
+   "day": 12,
+   "focus": "Better than yesterday",
+   "allowed": [
+    "comparatives: лучше, хуже, больше, меньше, раньше, быстрее + чем",
+    "ли in indirect questions: не знаю, дома ли он",
+    "ни… ни; ни слова",
+    "genitive plural of common nouns: людей, денег, минут, дней, друзей",
+    "согласен/согласна, уверен/уверена"
+   ]
+  },
+  {
+   "day": 13,
+   "focus": "Beginning, going on, finishing",
+   "allowed": [
+    "both partners of taught verb pairs: рассказывать/рассказать, убивать only later",
+    "бы + past: если бы, хотел бы",
+    "кроме + genitive",
+    "начать, смочь + infinitive",
+    "commands with не + imperfective: не двигайся, не плачь"
+   ]
+  },
+  {
+   "day": 14,
+   "focus": "Doing it right",
+   "allowed": [
+    "full declension of singular nouns with taught prepositions",
+    "кое-что, кое-кто",
+    "adjectives in all singular cases, simple ones",
+    "прав/права/правы",
+    "participle-like adjectives as words only: открытый, закрытый"
+   ]
+  },
+  {
+   "day": 15,
+   "focus": "On the road",
+   "allowed": [
+    "поехать, ехать, приехать; идти, пойти, прийти",
+    "по + dative: по дороге, по лесу",
+    "любой, каждый, остальной",
+    "plural nouns in в/на/с: в горах, с друзьями",
+    "возможно, невозможно"
+   ]
+  },
+  {
+   "day": 16,
+   "focus": "Family matters",
+   "allowed": [
+    "dative and accusative of all pronouns",
+    "вообще, абсолютно, постоянно as fillers",
+    "ordering people about: не ставь, согласись",
+    "устроить, упасть, занять: perfective past and future",
+    "comparison of people: старше, младше left out, старший"
+   ]
+  },
+  {
+   "day": 17,
+   "focus": "At the office",
+   "allowed": [
+    "являться + instrumental, only as a joke about office language",
+    "instrumental of jobs: работаю директором, был врачом",
+    "numbers with people: пять человек, двое",
+    "себе in мне/себе phrases: представь себе",
+    "for the sake of: ради + genitive"
+   ]
+  },
+  {
+   "day": 18,
+   "focus": "Money",
+   "allowed": [
+    "genitive after million, thousand: миллион долларов",
+    "мне хочется, мне понравилось, мне удалось",
+    "насчёт + genitive; по-русски",
+    "perfective/imperfective choice in buying and selling",
+    "хотя + clause"
+   ]
+  },
+  {
+   "day": 19,
+   "focus": "High politics",
+   "allowed": [
+    "genitive plural of all taught nouns and adjectives",
+    "passive meaning with -ся: называется, закрывается",
+    "настолько, что…",
+    "давай + future: давай поговорим",
+    "который in all cases"
+   ]
+  },
+  {
+   "day": 20,
+   "focus": "War and peace",
+   "allowed": [
+    "как будто / будто + clause",
+    "both aspects in the future: буду говорить / скажу",
+    "чем ближе, тем лучше only as set phrase",
+    "plural instrumental: с друзьями, руками",
+    "the emphatic -то and же"
+   ]
+  },
+  {
+   "day": 21,
+   "focus": "Looking for someone",
+   "allowed": [
+    "indirect speech with что, где, куда, откуда",
+    "не хватает + genitive",
+    "тебе показалось; у меня получилось",
+    "genitive of negation: не вижу рыбы",
+    "adjectives in all cases, singular and plural"
+   ]
+  },
+  {
+   "day": 22,
+   "focus": "Learning",
+   "allowed": [
+    "imperfective for habits, perfective for results, freely",
+    "некоторые, многие, всякий",
+    "чуть-чуть, вполне, полностью",
+    "all prepositions taught so far with their cases",
+    "one short participle at a time: сделано, написано, закрыто"
+   ]
+  },
+  {
+   "day": 23,
+   "focus": "Feelings",
+   "allowed": [
+    "все forms of любить, верить, желать + case",
+    "зовут / называется",
+    "passive short forms: занято, продано, убит",
+    "direct speech inside a line",
+    "adverbs of degree"
+   ]
+  },
+  {
+   "day": 24,
+   "focus": "What if",
+   "allowed": [
+    "conditional with бы, freely",
+    "несмотря на + accusative; благодаря + dative",
+    "motion with в-, вы-, при-, у-: войти, выйти, прийти, уйти",
+    "чтобы + past: хочу, чтобы ты пришёл",
+    "становиться + instrumental or adverb"
+   ]
+  },
+  {
+   "day": 25,
+   "focus": "Putting it all together",
+   "allowed": [
+    "мне пришлось / придётся + infinitive",
+    "при + prepositional",
+    "numbers in dates and times in all taught forms",
+    "everything from days 1–24"
+   ]
+  },
+  {
+   "day": 26,
+   "focus": "No new grammar",
+   "allowed": [
+    "everything so far; still short spoken sentences"
+   ]
+  },
+  {
+   "day": 27,
+   "focus": "No new grammar",
+   "allowed": [
+    "everything so far; quotations and retelling"
+   ]
+  },
+  {
+   "day": 28,
+   "focus": "No new grammar",
+   "allowed": [
+    "everything so far; quick commands and orders"
+   ]
+  },
+  {
+   "day": 29,
+   "focus": "No new grammar",
+   "allowed": [
+    "everything so far; feelings with few words"
+   ]
+  },
+  {
+   "day": 30,
+   "focus": "No new grammar",
+   "allowed": [
+    "everything so far; echoes of day 1 sentences"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": {
+    "t": "Это мой дом",
+    "en": "This is my house"
+   },
+   "arc": "Anya, 24, arrives with one suitcase to live at her grandparents' flat and start a job in the city. Nobody is home except a cat who says the flat is his and a goldfish who says the same thing, once, and is not taken seriously. Where is Grandpa? The only clue is a note with a single word on it: хлеб.",
+   "blocks": [
+    {
+     "words": [
+      "привет",
+      "я",
+      "кто",
+      "это",
+      "да"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто это?",
+       "en": "Who's that?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "boris"
+      ],
+      "beat": "Anya comes in with her suitcase and says «Привет!» to a flat she thinks is empty. From the sofa a voice asks «Кто это?», as if she were the burglar. They trade names; Boris does not get up, and holds out a paw to be kissed."
+     }
+    },
+    {
+     "words": [
+      "ты",
+      "не",
+      "кот",
+      "а",
+      "нет"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты кот?",
+       "en": "Are you a cat?"
+      },
+      "set": "bathroom",
+      "cast": [
+       "anya",
+       "boris"
+      ],
+      "beat": "Anya says the obvious: he is a cat. Boris is offended: «Нет. Я не кот. Я Борис.» She turns him to the bathroom mirror; he looks at himself for a very long time. «…Да. Кот.»"
+     }
+    },
+    {
+     "words": [
+      "дом",
+      "мой",
+      "твой",
+      "где",
+      "здесь"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мой дом",
+       "en": "My house"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Anya says this is her home now, Boris says it is his, they get louder: «Мой!» «Нет, мой!» The goldfish says quietly «Это мой дом.» Both look at the toy house in her bowl and nod kindly: «Да, да. Твой.» She looks into the camera."
+     }
+    },
+    {
+     "words": [
+      "что",
+      "рыба",
+      "она",
+      "там",
+      "тоже"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не что, а кто",
+       "en": "Not \"what\" but \"who\""
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Anya points at the bowl: «Что это?» Boris explains, like a guide in a museum, that that is a fish. The fish is icy: «Не «что». Я — кто.» Then she looks at Boris and asks him, about Anya: «А что это там?»"
+     }
+    },
+    {
+     "words": [
+      "дедушка",
+      "он",
+      "вот",
+      "хлеб",
+      "ну"
+     ],
+     "ep": {
+      "title": {
+       "t": "Дедушка — хлеб?",
+       "en": "Grandpa is bread?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "boris"
+      ],
+      "beat": "Anya wants to know where her grandfather is. Boris points at a note (word:Хлеб) and is satisfied that this settles it. «Дедушка — хлеб?» — «Ну да. Вот. Хлеб.» She turns the note over: nothing on the back."
+     }
+    },
+    {
+     "words": [
+      "здравствуйте",
+      "сосед",
+      "вы",
+      "у",
+      "есть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Здравствуйте, сосед",
+       "en": "Hello, neighbour"
+      },
+      "set": "stairwell",
+      "cast": [
+       "anya",
+       "misha",
+       "boris"
+      ],
+      "beat": "The doorbell: an enormous bear in a scarf, sweating. It is Misha, the neighbour, and he wants one thing: «У вас есть хлеб?» At the word «хлеб» Anya and Boris slowly look at the note, then at him. He takes the loaf and is gone before they can ask."
+     }
+    },
+    {
+     "words": [
+      "хотеть",
+      "чай",
+      "молоко",
+      "можно",
+      "нельзя"
+     ],
+     "ep": {
+      "title": {
+       "t": "Молоко можно",
+       "en": "Milk is allowed"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Anya has made tea. Boris wants it because it is hers: «Можно?» «Нельзя.» «А чай?» «Нельзя.» «А молоко?» «Молоко можно.» He gets his milk, takes one sip, looks at her cup: «Хочу чай.»"
+     }
+    },
+    {
+     "words": [
+      "и",
+      "мы",
+      "наш",
+      "ночь",
+      "спать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Тук-тук",
+       "en": "Knock knock"
+      },
+      "set": "bedroom",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Night. Both lie on the same bed and argue in a whisper: «Мой дом.» «Мой.» Until Anya gives in: «Наш.» Then a hammer behind the wall: тук-тук. «Кто это там?» — «Дедушка», says the goldfish. «Рыба, ночь. Спать!» Nobody asks her how she knows."
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": {
+    "t": "Бабушка дома",
+    "en": "Grandma's home"
+   },
+   "arc": "Grandma comes back from two weeks at the dacha with a dog, a parrot and a bag of rules, and finds her granddaughter in the flat and her husband not in it. The note says he is at the shop. By evening she has worked out that he must have been at the shop for days.",
+   "blocks": [
+    {
+     "words": [
+      "мама",
+      "как",
+      "дело",
+      "хорошо",
+      "очень"
+     ],
+     "ep": {
+      "title": {
+       "t": "Как дела?",
+       "en": "How are things?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "mama",
+       "boris"
+      ],
+      "beat": "Mum phones: «Как дела?» «Хорошо, мама!» says Anya, while behind her Boris climbs the table and the milk goes over. «Очень хорошо!» Splash. «А дедушка где?» Pause. «Он… здесь.»"
+     }
+    },
+    {
+     "words": [
+      "бабушка",
+      "дверь",
+      "звать",
+      "или",
+      "но"
+     ],
+     "ep": {
+      "title": {
+       "t": "Как тебя зовут?",
+       "en": "What's your name?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "Grandma is standing in front of her own door and Anya, inside, will not open to strangers. They question each other through the wood: «Кто там?» «Бабушка!» «Как вас зовут?» «Бабушка! А тебя?» The door opens, they hug, and Grandma walks past her: «А где мой кот?»"
+     }
+    },
+    {
+     "words": [
+      "говорить",
+      "только",
+      "ещё",
+      "всё",
+      "один"
+     ],
+     "ep": {
+      "title": {
+       "t": "Гоша говорит",
+       "en": "Gosha talks"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "gosha",
+       "ryba"
+      ],
+      "beat": "Grandma has brought her parrot home. Boris orders him to say «Борис». «Гоша!» «Нет. Борис.» «Гоша! Ещё Гоша!» «Он говорит только одно», says Boris, and leaves in disgust. As soon as he's gone the parrot says, in the voice of an old man and quite clearly: «Ещё чай, Миша?» Only the fish has heard it. She rolls a little closer."
+     }
+    },
+    {
+     "words": [
+      "собака",
+      "друг",
+      "любить",
+      "большой",
+      "маленький"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мой большой друг",
+       "en": "My big friend"
+      },
+      "set": "street",
+      "cast": [
+       "sharik",
+       "boris"
+      ],
+      "beat": "Sharik meets Boris in the yard and loves him at once: «Друг!» Boris: «Я не друг. Я кот.» Sharik lists what he loves: tea, bread, the night, this house, this door. «А кот?» «Кот маленький, но я люблю!» Boris, who is anything but small, takes a moment to choose his insult and finds none."
+     }
+    },
+    {
+     "words": [
+      "в",
+      "магазин",
+      "сегодня",
+      "вчера",
+      "когда"
+     ],
+     "ep": {
+      "title": {
+       "t": "В магазине",
+       "en": "At the shop"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "Where is Grandpa? «В магазине», says Anya, reading the note. «Сегодня?» «Сегодня.» «А вчера?» «И вчера.» «А ночь?» Grandma sits down very slowly, looks at the door and says «Хлеб…» in the tone of a detective."
+     }
+    },
+    {
+     "words": [
+      "на",
+      "стол",
+      "пол",
+      "еда",
+      "так"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кот на столе",
+       "en": "Cat on the table"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Grandma has a rule: no cats on the table where the food is. She puts Boris on the floor. He thinks about it, and pushes the sausage off the table: now the food is on the floor too. «Так можно?» Grandma has no answer, only a look."
+     }
+    },
+    {
+     "words": [
+      "извините",
+      "опять",
+      "пожалуйста",
+      "спасибо",
+      "почему"
+     ],
+     "ep": {
+      "title": {
+       "t": "Опять вы?",
+       "en": "You again?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "misha",
+       "anya",
+       "baba"
+      ],
+      "beat": "Misha at the door for the second time today: «Извините… у вас есть хлеб? Пожалуйста.» «Опять?» He takes a whole loaf. Grandma asks «Почему ещё?» and he says the only true thing he can think of: «Спасибо!» and flees."
+     }
+    },
+    {
+     "words": [
+      "окно",
+      "комната",
+      "свет",
+      "они",
+      "два"
+     ],
+     "ep": {
+      "title": {
+       "t": "Их два",
+       "en": "There are two of them"
+      },
+      "set": "balcony",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "Night on the balcony. In Misha's window there is light and Grandma counts shadows: one big, one small. «Миша один?» «Один.» «А там — два.» The light goes out at that very second. «Они там спят», says Anya. Grandma does not blink."
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": {
+    "t": "Новый сосед",
+    "en": "The new neighbour"
+   },
+   "arc": "A shy young man from upstairs comes to borrow water and stays all day; he says he is a doctor, and Grandma is sure she has seen his face before. Grandpa phones: he is still in the queue. Sharik has found out exactly where that queue is, but he is a dog and nobody asks him.",
+   "blocks": [
+    {
+     "words": [
+      "знать",
+      "человек",
+      "хороший",
+      "старый",
+      "этот"
+     ],
+     "ep": {
+      "title": {
+       "t": "Этот человек",
+       "en": "This man"
+      },
+      "set": "shop",
+      "cast": [
+       "anya",
+       "prodavets"
+      ],
+      "beat": "Anya shows the shopkeeper a photo: does she know this man? Lena knows him: old, good, bread. When was he here? «Сегодня.» «Сегодня?!» Lena already serves the next customer. Anya looks at the empty shop: there is nobody behind her."
+     }
+    },
+    {
+     "words": [
+      "новый",
+      "вода",
+      "жить",
+      "какой",
+      "до свидания"
+     ],
+     "ep": {
+      "title": {
+       "t": "До свидания!",
+       "en": "Goodbye!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Dima introduces himself: new neighbour, lives here too, is there any water at his place? No. Is there at yours? She gives him a glass. «Спасибо. До свидания.» He says goodbye three times and is still standing there; behind his back, his own bottle of water."
+     }
+    },
+    {
+     "words": [
+      "работать",
+      "работа",
+      "врач",
+      "правда",
+      "смотреть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вы врач?",
+       "en": "Are you a doctor?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "dima",
+       "anya"
+      ],
+      "beat": "Grandma questions the boy: where does he work? He looks at Anya, then at the stethoscope he happens to be holding: «Я… врач.» «Правда?» «Правда.» Grandma walks round him once, slowly: «Я вас знаю.» He turns pale and leaves backwards. The stethoscope has a price tag on it."
+     }
+    },
+    {
+     "words": [
+      "телефон",
+      "звонить",
+      "очередь",
+      "скоро",
+      "пока"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я в очереди",
+       "en": "I'm in the queue"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "ded",
+       "boris"
+      ],
+      "beat": "The phone: it's Grandpa! «Где ты?!» «Я в очереди. Скоро. Пока!» Behind his voice, clearly: тук-тук. Grandma holds the receiver away and listens: the same тук-тук is coming out of the wall. She decides it is a bad line."
+     }
+    },
+    {
+     "words": [
+      "думать",
+      "много",
+      "мало",
+      "сейчас",
+      "сидеть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я думаю",
+       "en": "I'm thinking"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Anya finds Boris asleep on the sofa: «Ты спишь?» «Я думаю.» On the table: «Думаю.» Sitting up in the armchair, snoring: «Много думаю.» The fish, dry: «Мало спишь, Борис.» He agrees with his whole heart."
+     }
+    },
+    {
+     "words": [
+      "идти",
+      "куда",
+      "стоять",
+      "надо",
+      "домой"
+     ],
+     "ep": {
+      "title": {
+       "t": "Шарик, домой!",
+       "en": "Sharik, home!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "sharik",
+       "anya",
+       "misha"
+      ],
+      "beat": "Sharik stands at the door of flat 9 and will not move: «Дедушка здесь! Дедушка!» Anya pulls: «Куда ты? Надо домой!» The door opens a crack: Misha with two cups of tea. «Два?» «Я… хочу чай. Много.» Door shut. Sharik, dragged off: «Но дедушка…»"
+     }
+    },
+    {
+     "words": [
+      "раз",
+      "три",
+      "четыре",
+      "пять",
+      "сколько"
+     ],
+     "ep": {
+      "title": {
+       "t": "Раз, два, три",
+       "en": "One, two, three"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "anya",
+       "boris"
+      ],
+      "beat": "Grandma lays the table and counts: раз, два, три, четыре. «Сколько нас? Ты, я, Борис… три.» She has put out one plate too many. Anya reaches for it. «Стоять. Это его.» They eat; nobody mentions the fourth plate again. Boris looks at it, and for once does not ask."
+     }
+    },
+    {
+     "words": [
+      "слышать",
+      "слушать",
+      "что-то",
+      "никто",
+      "рядом"
+     ],
+     "ep": {
+      "title": {
+       "t": "Никто не слушает",
+       "en": "Nobody's listening"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "anya",
+       "boris"
+      ],
+      "beat": "Late. The goldfish has something to say: «Слушайте. Я знаю, где дедушка.» Anya is asleep sitting up; Boris is «thinking». «Он рядом.» Тук-тук from the wall. Boris, without opening his eyes: «Я что-то слышу.» «Да», says the fish. «Меня.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": {
+    "t": "Первый день",
+    "en": "The first day"
+   },
+   "arc": "Anya's first day at the firm that hired her by letter. The office is there, the desk is there, the firm is not. She comes home and says that everything is excellent, and now she has to go there again tomorrow.",
+   "blocks": [
+    {
+     "words": [
+      "утро",
+      "уже",
+      "готовый",
+      "красивый",
+      "самый"
+     ],
+     "ep": {
+      "title": {
+       "t": "Самый красивый",
+       "en": "The most beautiful"
+      },
+      "set": "bathroom",
+      "cast": [
+       "anya",
+       "boris"
+      ],
+      "beat": "Seven in the morning, one mirror. Anya is not ready, Boris has been ready since birth. She asks how she looks: «Я красивая?» He looks at her, then past her into the mirror: «Очень. Я самый красивый.» She takes the mirror with her."
+     }
+    },
+    {
+     "words": [
+      "время",
+      "ждать",
+      "минута",
+      "долго",
+      "ехать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вы долго ждёте?",
+       "en": "Have you been waiting long?"
+      },
+      "set": "busstopset",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Dima «happens» to be at the bus stop. Where is he going? «На работу.» Now? «Уже… да.» Her bus comes, she gets on, he waves and doesn't move. Cut wide: he has a cup of tea in his hand, he only came down to stand next to her."
+     }
+    },
+    {
+     "words": [
+      "первый",
+      "фирма",
+      "кабинет",
+      "директор",
+      "пустой"
+     ],
+     "ep": {
+      "title": {
+       "t": "Пустой кабинет",
+       "en": "An empty office"
+      },
+      "set": "office",
+      "cast": [
+       "anya",
+       "prodavets"
+      ],
+      "beat": "Anya alone in an empty office: one desk, one ringing phone. «Здравствуйте, я Аня, я первый день!» she tells the lamp. The phone rings on; she picks up; a tired woman's voice asks for the director. Anya looks round, sits down in the director's chair: «…Его нет. Да. Я тоже жду.»"
+     }
+    },
+    {
+     "words": [
+      "хозяин",
+      "главный",
+      "мочь",
+      "сам",
+      "открыть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто здесь главный",
+       "en": "Who's in charge here"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris explains to the fish that he is the master of the house and does everything himself. «Сам?» «Сам!» He stands in front of the fridge. He cannot open it. He pulls, hangs, falls. «Хозяин не хочет есть», he announces. The fish opens it with one fin and closes it again."
+     }
+    },
+    {
+     "words": [
+      "видеть",
+      "мужчина",
+      "делать",
+      "вон",
+      "длинный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Длинный хлеб",
+       "en": "A long loaf"
+      },
+      "set": "street",
+      "cast": [
+       "baba",
+       "sharik",
+       "misha"
+      ],
+      "beat": "Grandma on her bench sees everything: a man goes there, a woman goes here. And over there Misha tries to tiptoe past with a ladder on his shoulder. «Миша! Что ты делаешь? Что это?» He looks at the ladder. «…Хлеб.» «Длинный», says Grandma."
+     }
+    },
+    {
+     "words": [
+      "кофе",
+      "деньги",
+      "стоить",
+      "дорогой",
+      "тогда"
+     ],
+     "ep": {
+      "title": {
+       "t": "Тогда вода",
+       "en": "Water, then"
+      },
+      "set": "cafe",
+      "cast": [
+       "anya",
+       "prodavets"
+      ],
+      "beat": "Anya counts her coins in a café. The waitress is Lena from the shop: «Вы и здесь?» «И здесь.» Coffee? How much? Expensive. Tea? Expensive. «А вода?» Water costs nothing. «Тогда вода.» Lena puts down the glass, and next to it a biscuit, and looks out of the window: «Это не я.»"
+     }
+    },
+    {
+     "words": [
+      "понимать",
+      "важный",
+      "интересный",
+      "отлично",
+      "ничего"
+     ],
+     "ep": {
+      "title": {
+       "t": "Как работа?",
+       "en": "How's work?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "baba",
+       "gosha"
+      ],
+      "beat": "Supper; Grandma wants to hear about the firm. «Отлично! Очень важная работа. Интересная.» And the director? «Понимаю его… очень хорошо.» Then Gosha, who has heard her practising in the bathroom: «Кабинет пустой! Кабинет пустой!» «Что он говорит?» «Ничего!»"
+     }
+    },
+    {
+     "words": [
+      "плохо",
+      "день",
+      "завтра",
+      "молчать",
+      "ладно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я молчу",
+       "en": "I'm not saying a word"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "ryba"
+      ],
+      "beat": "Night. Anya tells the only one who will not pass it on: «Всё плохо. Директора нет… фирма — пустой кабинет.» «Завтра тоже день», says the fish. «Ты молчишь?» The fish looks at herself, at her bowl, at Anya: «Я рыба.» They both nearly smile. Alarm clock set for seven."
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": {
+    "t": "Кто взял хлеб?",
+    "en": "Who took the bread?"
+   },
+   "arc": "Somebody takes bread from the kitchen at night. Grandma suspects the cat, the cat suspects the dog, and the dog knows. In the end it is Boris, of all people, who meets the thief face to face, and decides it was a dream.",
+   "blocks": [
+    {
+     "words": [
+      "последний",
+      "взять",
+      "без",
+      "кто-то",
+      "тут"
+     ],
+     "ep": {
+      "title": {
+       "t": "Без хлеба",
+       "en": "Without bread"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "anya",
+       "boris"
+      ],
+      "beat": "Breakfast. There was one last piece of bread and now there is none. «Кто взял?» Everybody looks at Boris. He is insulted: «Без молока я хлеб не ем!» That sounds true. «Тогда кто-то тут есть», says Grandma, and all three look under the table."
+     }
+    },
+    {
+     "words": [
+      "глаз",
+      "рот",
+      "нос",
+      "лицо",
+      "честно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Открой рот",
+       "en": "Open your mouth"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Interrogation with a lamp: «Глаза! Нос! Открой рот!» Boris has crumbs round his mouth. He breaks down and confesses: he took the sausage, the cheese, the fish food. «А хлеб?» «Хлеб — нет. Честно!» Grandma believes him, and writes down the rest."
+     }
+    },
+    {
+     "words": [
+      "бояться",
+      "тёмный",
+      "весь",
+      "помочь",
+      "потому что"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я не боюсь",
+       "en": "I'm not scared"
+      },
+      "set": "bedroom",
+      "cast": [
+       "boris",
+       "sharik"
+      ],
+      "beat": "Boris and Sharik are to guard the kitchen in the dark. «Я не боюсь. Потому что я хозяин.» He gets into bed: from there he sees the whole flat. «Помочь?» asks Sharik. «Иди. Я тут… всё вижу.» His eyes are shut tight."
+     }
+    },
+    {
+     "words": [
+      "шаг",
+      "нога",
+      "бежать",
+      "быстро",
+      "ой"
+     ],
+     "ep": {
+      "title": {
+       "t": "Шаг, ещё шаг",
+       "en": "A step, and another"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "sharik",
+       "anya"
+      ],
+      "beat": "Dark kitchen. A step. Another step. Boris sees a leg: «Нога!» and runs, into Sharik, who runs, into the table. Light on: it's Anya with a glass of water. Everyone screams again, just to be sure. The bread for tomorrow is already gone."
+     }
+    },
+    {
+     "words": [
+      "ваш",
+      "имя",
+      "рад",
+      "молодой",
+      "девушка"
+     ],
+     "ep": {
+      "title": {
+       "t": "Молодой человек",
+       "en": "Young man"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "anya",
+       "baba"
+      ],
+      "beat": "Dima has prepared a sentence: «Девушка, как ваше имя?» «Аня. Вы знаете.» «Да. Рад. Очень рад.» From above, Grandma's voice: «Молодой человек! А ваше имя?» He forgets it. Anya has to say it for him."
+     }
+    },
+    {
+     "words": [
+      "вещь",
+      "список",
+      "писать",
+      "читать",
+      "нужный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Список",
+       "en": "The list"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Grandma dictates what is missing: bread, sausage, a chair, her husband. «Пиши!» Boris draws something very carefully. «Читай.» Long pause. «У меня… глаза.» She takes the sheet: it's a picture of a sausage. First hint that something is wrong with Boris and letters."
+     }
+    },
+    {
+     "words": [
+      "гость",
+      "к",
+      "прийти",
+      "квартира",
+      "странный"
+     ],
+     "ep": {
+      "title": {
+       "t": "У вас гость?",
+       "en": "Have you got a guest?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "misha"
+      ],
+      "beat": "Grandma pays Misha a visit. «Можно к вам?» «Нельзя! У меня в квартире… гость.» «Какой гость?» Misha cannot lie; he sweats, he looks at his own feet: «…Странный.» From inside, a cough. Misha coughs too, a second too late."
+     }
+    },
+    {
+     "words": [
+      "сон",
+      "голос",
+      "знакомый",
+      "похожий",
+      "тихо"
+     ],
+     "ep": {
+      "title": {
+       "t": "Хороший сон",
+       "en": "A good dream"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "ded"
+      ],
+      "beat": "Boris goes to the fridge at night. Somebody is standing there in the dark, eating bread: boots, a cap, a beard. A familiar voice: «Тихо, Борис. Спи.» «Похож на дедушку…» thinks Boris. He is given a piece of sausage, eats it and goes back to bed: «Хороший сон.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": {
+    "t": "Капитан Орлов",
+    "en": "Captain Orlov"
+   },
+   "arc": "Grandma's favourite series is about Captain Orlov, who always finds everybody by the end of the hour. She starts her own investigation and puts the whole house under the lamp. Everyone tells the truth about the wrong things; the wall behind them keeps knocking.",
+   "blocks": [
+    {
+     "words": [
+      "быть",
+      "фильм",
+      "капитан",
+      "про",
+      "мёртвый"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мёртвый сосед",
+       "en": "The dead neighbour"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "dima",
+       "boris"
+      ],
+      "beat": "Dima drops in for a glass of water while Grandma watches «Капитан Орлов». On the screen (we only hear it) a man lies on the floor. «Этот мёртвый», she explains. She looks at the TV, at Dima, at the TV. «Я вас где… видела?» Dima leaves without the water, sideways, face to the wall."
+     }
+    },
+    {
+     "words": [
+      "вечер",
+      "час",
+      "помнить",
+      "никогда",
+      "должен"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вчера вечером",
+       "en": "Yesterday evening"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "misha"
+      ],
+      "beat": "«Что ты делал вчера вечером?» Misha, one lamp in his face, cannot lie. «Я… был дома.» «Один?» He puts his paw over his own mouth. «Я должен молчать.» «Кто это говорит?» «Никто никогда не говорил!» Grandma writes for a very long time."
+     }
+    },
+    {
+     "words": [
+      "рассказать",
+      "история",
+      "о",
+      "себя",
+      "потом"
+     ],
+     "ep": {
+      "title": {
+       "t": "История о себе",
+       "en": "A story about himself"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris as a witness: «Расскажу всё.» A long story about himself follows: he slept, then he ate, then he slept. Grandma: «А ночью?» «А потом — очень интересная история»: he slept. The fish, from the shelf, asks for the ending."
+     }
+    },
+    {
+     "words": [
+      "вопрос",
+      "ответ",
+      "спросить",
+      "забыть",
+      "наконец"
+     ],
+     "ep": {
+      "title": {
+       "t": "У меня ответ!",
+       "en": "I've got the answer!"
+      },
+      "set": "street",
+      "cast": [
+       "sharik",
+       "baba"
+      ],
+      "beat": "All day long Sharik has wanted to say something; every time it's «Минуту, Шарик». At last Grandma turns round and asks him the only question that matters. He opens his mouth. A ball bounces past. «…Я забыл.» He remembers the second she's gone."
+     }
+    },
+    {
+     "words": [
+      "газета",
+      "искать",
+      "найти",
+      "уметь",
+      "женщина"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ищу работу",
+       "en": "Looking for work"
+      },
+      "set": "shop",
+      "cast": [
+       "anya",
+       "prodavets"
+      ],
+      "beat": "Anya reads job ads out loud from the paper in the queue: «Нужна женщина. Умеет говорить «нет».» Where can you find that? Lena, at the till, points at the floor: here. «Умеете?» «Да.» «Плохо. Ещё раз: умеете?» «…Нет.» «Отлично. Завтра в…» and she hands her an apron. That was the whole interview."
+     }
+    },
+    {
+     "words": [
+      "год",
+      "всегда",
+      "ранний",
+      "семь",
+      "шесть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто был раньше",
+       "en": "Who was here first"
+      },
+      "set": "balcony",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris: «Я здесь живу шесть лет!» The fish: «Семь.» «Семь?» «Семь — это стол. Я — всегда.» He counts on his paws, runs out of paws. He asks who bought the sofa. She did. He laughs for a long time, then stops."
+     }
+    },
+    {
+     "words": [
+      "море",
+      "солнце",
+      "далеко",
+      "пойти",
+      "за"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я на море",
+       "en": "I'm at the seaside"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "ded",
+       "ryba"
+      ],
+      "beat": "Grandpa phones again. He says he went for bread, it was far, and now he's by the sea. «За хлебом — на море?» «Тут солнце!» He makes the waves himself, with his mouth. Тук-тук in the phone; тук-тук in the wall. The fish turns her bowl to face the wall and waits for someone to get it."
+     }
+    },
+    {
+     "words": [
+      "фотография",
+      "стена",
+      "давно",
+      "муж",
+      "жена"
+     ],
+     "ep": {
+      "title": {
+       "t": "Он молодой",
+       "en": "He was young"
+      },
+      "set": "bedroom",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "Grandma pins a photo of the missing man to the wall for her case. It's an old one: a couple, laughing. «Это кто?» «Это я.» «А это?» «Муж. Молодой.» «Давно?» «Давно.» She straightens the photo by a millimetre, twice, and goes to set the table for one more."
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": {
+    "t": "Два хлеба",
+    "en": "Two loaves"
+   },
+   "arc": "Anya now sells bread in the shop downstairs and tells the family she is at the firm. From behind the counter she sees something odd: the bear buys two loaves every day. The day ends with a cut to the other side of the wall, and at last we see who is knocking.",
+   "blocks": [
+    {
+     "words": [
+      "дать",
+      "купить",
+      "десять",
+      "восемь",
+      "девять"
+     ],
+     "ep": {
+      "title": {
+       "t": "Дайте молоко",
+       "en": "Give me some milk"
+      },
+      "set": "shop",
+      "cast": [
+       "anya",
+       "boris"
+      ],
+      "beat": "Anya's first customer is Boris, who has followed the smell of milk. He does not wonder what she is doing there; he wants milk. «Восемь.» «Девять!» he offers, proudly. She explains the wrong way round. He pays ten, and leaves convinced that he has won."
+     }
+    },
+    {
+     "words": [
+      "каждый",
+      "неделя",
+      "месяц",
+      "для",
+      "зачем"
+     ],
+     "ep": {
+      "title": {
+       "t": "Каждый день",
+       "en": "Every day"
+      },
+      "set": "shop",
+      "cast": [
+       "anya",
+       "misha"
+      ],
+      "beat": "«Два хлеба, пожалуйста.» «Каждый день два. Зачем?» «Для меня.» «А ещё один?» He thinks so hard that you can hear it. «…Тоже для меня.» He leaves; comes back; puts a third on the counter. «Для… недели.»"
+     }
+    },
+    {
+     "words": [
+      "дерево",
+      "высокий",
+      "вниз",
+      "просто",
+      "помощь"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я просто сижу",
+       "en": "I'm just sitting here"
+      },
+      "set": "park",
+      "cast": [
+       "boris",
+       "sharik",
+       "misha"
+      ],
+      "beat": "Boris is up a tree. He's not stuck: «Я просто сижу. Высоко. Хорошо.» Does he need help? No. Sharik sits down under the tree to keep him company, for hours. Then Misha comes by, reaches up without a word and puts Boris on the ground. «Я сам!» says Boris."
+     }
+    },
+    {
+     "words": [
+      "сказать",
+      "услышать",
+      "понять",
+      "кричать",
+      "снова"
+     ],
+     "ep": {
+      "title": {
+       "t": "Скажи снова",
+       "en": "Say it again"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "gosha"
+      ],
+      "beat": "Gosha suddenly shouts in Grandpa's voice: «Тихо, Миша! Бабушка!» Grandma freezes with the plate in her hand. «Что ты сказал? Скажи снова.» Gosha thinks, puffs himself up, and barks like Sharik. She stays standing in front of him until the light changes."
+     }
+    },
+    {
+     "words": [
+      "свободный",
+      "если",
+      "после",
+      "разговор",
+      "серьёзный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Если вы свободны",
+       "en": "If you're free"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "sharik",
+       "anya"
+      ],
+      "beat": "Dima practises on the dog: «Аня, если вы свободны после работы…» «Да!» shouts Sharik. «Не ты. Серьёзный разговор.» «Да!!» The lift opens: Anya. She has heard it all. Dima, to the dog: «…Тогда в восемь.» Sharik is very happy."
+     }
+    },
+    {
+     "words": [
+      "показать",
+      "папа",
+      "спина",
+      "посмотреть",
+      "голова"
+     ],
+     "ep": {
+      "title": {
+       "t": "Папа, это ты?",
+       "en": "Dad, is that you?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "mama",
+       "gosha"
+      ],
+      "beat": "Mum video-calls: «Покажи папу!» Anya puts Grandpa's hat on a chair, back turned to the phone, and Gosha behind it: he has the voice. «Папа? Почему ты спиной? Посмотри на меня!» «Голова!» says Gosha, in Grandpa's voice. «Спина! Голова! Тихо, Миша!» «Какой Миша?» The hat falls off the chair. There's no one under it. Anya breaks off the connection."
+     }
+    },
+    {
+     "words": [
+      "улица",
+      "туда",
+      "город",
+      "по",
+      "машина"
+     ],
+     "ep": {
+      "title": {
+       "t": "Туда!",
+       "en": "That way!"
+      },
+      "set": "street",
+      "cast": [
+       "anya",
+       "sharik",
+       "misha"
+      ],
+      "beat": "Anya follows Misha down the street from car to car. He turns round; she studies a wall. Sharik, asked to be inconspicuous, shouts «Миша! Привет! А мы идём за тобой!» All three stand there. Misha politely waits so that they can catch up."
+     }
+    },
+    {
+     "words": [
+      "немного",
+      "закрыть",
+      "больше",
+      "спокойно",
+      "ведь"
+     ],
+     "ep": {
+      "title": {
+       "t": "За стеной",
+       "en": "Behind the wall"
+      },
+      "set": "paper",
+      "cast": [
+       "ded",
+       "misha"
+      ],
+      "beat": "Cut through the wall into flat 9 (set paper, always Misha's flat). Grandpa, alive and well, with tea, tools and the second loaf. «Я больше не могу», says Misha. «Бабушка всё видит.» «Ещё немного. Ты ведь мой друг. Закрой дверь.» They look at something big we don't get to see. Тук-тук."
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": {
+    "t": "Кто хозяин?",
+    "en": "Who's the owner?"
+   },
+   "arc": "An official letter: by the first day of summer the house office wants a document that says who owns flat 8. The document is in Grandpa's study. The study door is shut, the key is missing, and everybody has suddenly become the owner.",
+   "blocks": [
+    {
+     "words": [
+      "письмо",
+      "от",
+      "из",
+      "принести",
+      "адрес"
+     ],
+     "ep": {
+      "title": {
+       "t": "Письмо из города",
+       "en": "A letter from the city"
+      },
+      "set": "street",
+      "cast": [
+       "sharik",
+       "anya",
+       "baba"
+      ],
+      "beat": "Sharik has brought a letter. When? He has had it in his mouth since Monday. «От кого?» «Из города!» Anya holds it by one wet corner. Grandma won't open it: letters from the city are never good. Sharik, helpful, offers to take it back."
+     }
+    },
+    {
+     "words": [
+      "написать",
+      "слово",
+      "смысл",
+      "правильно",
+      "тот"
+     ],
+     "ep": {
+      "title": {
+       "t": "Тут написано",
+       "en": "It says here"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris «reads» the letter aloud to the fish: «Тут написано: Борис — хороший кот.» «Где?» «Вот.» «Это — адрес.» He turns the letter round. «А тут — смысл.» He is holding it upside down, and the fish notices."
+     }
+    },
+    {
+     "words": [
+      "документ",
+      "до",
+      "лето",
+      "срок",
+      "почти"
+     ],
+     "ep": {
+      "title": {
+       "t": "До лета",
+       "en": "Until summer"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "baba",
+       "boris"
+      ],
+      "beat": "Anya reads the letter properly: by the first day of summer they need a document: who is the owner of flat 8? «Почти месяц», says Anya. «Кто хозяин?» All three at the same moment: «Я.» Then they look at each other as if for the first time."
+     }
+    },
+    {
+     "words": [
+      "ключ",
+      "тяжёлый",
+      "сильный",
+      "попробовать",
+      "где-то"
+     ],
+     "ep": {
+      "title": {
+       "t": "Сильный кот",
+       "en": "A strong cat"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "misha",
+       "ryba"
+      ],
+      "beat": "The study door will not open and nobody has the key. Boris pushes; Misha is called in and pushes; the picture falls off the wall. «Она открыта», says the fish. «Рыба, не сейчас!» Boris: «Я сильный. Дверь сильная.» (Payoff on day 14: it opens the other way.)"
+     }
+    },
+    {
+     "words": [
+      "такой",
+      "виноват",
+      "земля",
+      "двор",
+      "сделать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Что ты сделал?",
+       "en": "What have you done?"
+      },
+      "set": "street",
+      "cast": [
+       "sharik",
+       "anya"
+      ],
+      "beat": "«Ключ? Такой маленький?» «Да!» «Красивый?» «Да!!» Sharik looks at his paws. He was so happy with it that he gave it to the ground. «Где?» «Во дворе.» «Где во дворе?» The camera shows the yard. It's a big yard."
+     }
+    },
+    {
+     "words": [
+      "же",
+      "кухня",
+      "семья",
+      "свой",
+      "жизнь"
+     ],
+     "ep": {
+      "title": {
+       "t": "Это же моя кухня",
+       "en": "But it's my kitchen"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Boris explains to Grandma whose home it is: whoever sleeps in it most. Grandma sees it differently: whoever cooks in it. «Это же моя кухня. Моя семья. Вся моя жизнь тут!» «А мой стол?» She puts a plate on it. He eats, and the question of ownership is postponed."
+     }
+    },
+    {
+     "words": [
+      "больница",
+      "пить",
+      "вкусный",
+      "холодный",
+      "нравиться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Очень вкусно",
+       "en": "Delicious"
+      },
+      "set": "cafe",
+      "cast": [
+       "anya",
+       "dima",
+       "prodavets"
+      ],
+      "beat": "First coffee together. Both lie politely: «Как больница?» «Отлично. А фирма?» «Отлично!» The coffee is stone cold and both say how good it is. Lena, clearing the cups: «Аня, завтра в восемь. Хлеб.» Silence. «Это… директор», says Anya."
+     }
+    },
+    {
+     "words": [
+      "верить",
+      "смеяться",
+      "настоящий",
+      "точно",
+      "разве"
+     ],
+     "ep": {
+      "title": {
+       "t": "Настоящая хозяйка",
+       "en": "The real owner"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "boris"
+      ],
+      "beat": "Night. The fish tells Boris straight out: «Хозяйка квартиры — я.» He laughs so hard that he falls off the sofa. «Разве я смеюсь?» He looks at her; she isn't. He starts laughing again, a little less. «Не верю.» «Точно?» He sleeps badly."
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": {
+    "t": "Где ключ?",
+    "en": "Where's the key?"
+   },
+   "arc": "Operation Key. Anya has a plan in three points, Sharik digs up half the yard and finds everything except the key, and Boris is already promising what he will do when he's master of the house. At night someone who has a key of his own comes in without a sound.",
+   "blocks": [
+    {
+     "words": [
+      "план",
+      "идея",
+      "сначала",
+      "второй",
+      "третий"
+     ],
+     "ep": {
+      "title": {
+       "t": "У меня план",
+       "en": "I have a plan"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "boris",
+       "sharik"
+      ],
+      "beat": "Anya presents the plan: «Сначала — двор. Второе — улица. Третье…» She turns round from her drawing: Sharik has left to do point one the moment he heard it, and Boris is asleep on point three. She draws a small cross next to his name."
+     }
+    },
+    {
+     "words": [
+      "глубокий",
+      "камень",
+      "около",
+      "другой",
+      "потерять"
+     ],
+     "ep": {
+      "title": {
+       "t": "Глубоко",
+       "en": "Deep"
+      },
+      "set": "park",
+      "cast": [
+       "sharik",
+       "baba"
+      ],
+      "beat": "Sharik digs; only his tail is still visible. «Нашёл!» A stone. «Нашёл!» Another stone. A boot, a spoon, a bottle. Grandma lines everything up on the bench and recognises, one by one, all the things she blamed Grandpa for losing."
+     }
+    },
+    {
+     "words": [
+      "обещать",
+      "будущее",
+      "стать",
+      "счастливый",
+      "пусть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Когда я буду хозяин",
+       "en": "When I'm the master"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba",
+       "gosha"
+      ],
+      "beat": "Boris holds a speech about the future: he promises milk for everyone, sofas for everyone, no more dogs. «Пусть все будут счастливые!» Gosha repeats only the promises, louder and louder, until it sounds like a threat. The fish: «А кто купит молоко?»"
+     }
+    },
+    {
+     "words": [
+      "самолёт",
+      "небо",
+      "страна",
+      "через",
+      "с"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я в самолёте",
+       "en": "I'm on a plane"
+      },
+      "set": "street",
+      "cast": [
+       "baba",
+       "ded"
+      ],
+      "beat": "Grandpa phones: he can't talk, he's on a plane. «Куда?» «В другую страну… Через час буду дома.» «С хлебом?» «С хлебом!» He does the engine with his mouth. Right then a real plane flies over the yard. Grandma waves at it. Somewhere behind a window next door, somebody waves back."
+     }
+    },
+    {
+     "words": [
+      "доктор",
+      "больной",
+      "боль",
+      "сердце",
+      "язык"
+     ],
+     "ep": {
+      "title": {
+       "t": "Покажите язык",
+       "en": "Show me your tongue"
+      },
+      "set": "kitchen",
+      "cast": [
+       "dima",
+       "baba",
+       "anya"
+      ],
+      "beat": "Grandma has a pain in her heart, or wants to see a doctor at work. Dima, stethoscope the wrong way round, has to examine her. «Покажите язык. Так. Красивый язык.» What does she have? He listens to her elbow. «Вы… не мёртвая», he says with great relief: that he can tell."
+     }
+    },
+    {
+     "words": [
+      "простить",
+      "ошибка",
+      "бывать",
+      "жаль",
+      "хватить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Бывает",
+       "en": "It happens"
+      },
+      "set": "stairwell",
+      "cast": [
+       "sharik",
+       "misha"
+      ],
+      "beat": "Sharik confesses to Misha on the stairs that he has lost the key. Misha, moved, confesses back: «У меня тоже ошибка. Большая. Она дома. Сидит и пьёт чай.» They sit side by side. «Бывает», says Sharik, and tells nobody, because nobody asks."
+     }
+    },
+    {
+     "words": [
+      "подруга",
+      "новость",
+      "узнать",
+      "случиться",
+      "следующий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Следующий!",
+       "en": "Next!"
+      },
+      "set": "shop",
+      "cast": [
+       "baba",
+       "prodavets",
+       "vrach"
+      ],
+      "beat": "Grandma and Lena are exchanging news across the counter: who left whom, who bought what, what happened on the third floor. Behind her the queue grows. «Следующий!» calls Lena, and then: «А муж? Не пришёл?» The doctor, who only wants sugar, learns far more than he wanted."
+     }
+    },
+    {
+     "words": [
+      "увидеть",
+      "уйти",
+      "держать",
+      "оставить",
+      "вернуться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты меня не видела",
+       "en": "You didn't see me"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "ryba"
+      ],
+      "beat": "Night. A key turns; Grandpa tiptoes into his own kitchen. The fish watches. «Рыба, ты меня не видела.» «Я тебя вижу.» He looks at the plate that is laid for him, breaks off a bit of bread and leaves it there. «Когда вернёшься?» «Скоро. Держи дверь.» She can't, and he smiles, and is gone."
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": {
+    "t": "Кто тут был?",
+    "en": "Who was here?"
+   },
+   "arc": "Grandma finds crumbs on the plate that is laid for nobody. She tells no one, but from now on she sets a trap every evening. Boris, meanwhile, has two secrets of his own: his best friend is a mouse, and he can't read.",
+   "blocks": [
+    {
+     "words": [
+      "знак",
+      "надеяться",
+      "кто-нибудь",
+      "казаться",
+      "то"
+     ],
+     "ep": {
+      "title": {
+       "t": "Это знак",
+       "en": "It's a sign"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "ryba"
+      ],
+      "beat": "Morning. On Grandpa's plate: a crust of bread. Grandma looks at it for a long time. «Кто-нибудь ел?» Nobody. «Мне кажется, это знак.» «Это хлеб», says the fish. Grandma covers it with a napkin like a treasure and, for the first time in days, hums."
+     }
+    },
+    {
+     "words": [
+      "враг",
+      "между",
+      "играть",
+      "вместе",
+      "поймать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Враги",
+       "en": "Enemies"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "mysh",
+       "sharik"
+      ],
+      "beat": "Boris chases a mouse through the kitchen, roaring: «Враг! Поймаю!» Sharik cheers. As soon as the dog is gone they both sit down, out of breath. «Хорошо играли.» «Ты быстро бежишь.» «Это между нами.» He gives her his cheese; reputation is everything."
+     }
+    },
+    {
+     "words": [
+      "книга",
+      "учиться",
+      "школа",
+      "вид",
+      "умный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Умный вид",
+       "en": "Looking clever"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Night; Boris sits over a book, very serious. «Что читаешь?» «Умная книга.» «Она стоит на голове.» He doesn't turn a page. «Ты не умеешь читать, Борис.» Silence. «Я учился в школе жизни.» And then, small: «Ты скажешь?» «Я рыба», says the fish."
+     }
+    },
+    {
+     "words": [
+      "под",
+      "поставить",
+      "попасть",
+      "случай",
+      "объяснить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Под столом",
+       "en": "Under the table"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "dima"
+      ],
+      "beat": "Grandma has set a trap: bread under the table, a basket above it. At midnight it snaps shut. Inside: Dima. «Объясните.» He came for salt, no, for water, no… «Случай.» She lets him sit there and brings him soup under the basket: he looks thin, and she still can't remember where she's seen him."
+     }
+    },
+    {
+     "words": [
+      "ряд",
+      "место",
+      "перед",
+      "сесть",
+      "огромный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Сядьте!",
+       "en": "Sit down!"
+      },
+      "set": "cinema",
+      "cast": [
+       "anya",
+       "dima",
+       "misha"
+      ],
+      "beat": "A cinema date, last row. In front of them sits something enormous. «Извините! Сядьте, пожалуйста!» It turns round: Misha. «Я сижу.» They see half a film: the left half. Dima asks how she likes it. She has to laugh, and Misha laughs too, and now they can't see anything at all."
+     }
+    },
+    {
+     "words": [
+      "клиент",
+      "вместо",
+      "обычно",
+      "часто",
+      "чтобы"
+     ],
+     "ep": {
+      "title": {
+       "t": "Для больного",
+       "en": "For a patient"
+      },
+      "set": "shop",
+      "cast": [
+       "vrach",
+       "anya"
+      ],
+      "beat": "The doctor buys three cakes. «Обычно вы говорите: это — нельзя!» «Это для больного.» «Для какого?» «Он… очень часто болеет.» He orders vegetables on top, so that it looks better. Outside the window we see him eat the first cake; the vegetables stay on the bench."
+     }
+    },
+    {
+     "words": [
+      "петь",
+      "песня",
+      "музыка",
+      "любимый",
+      "прекратить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не пой!",
+       "en": "Don't sing!"
+      },
+      "set": "bathroom",
+      "cast": [
+       "gosha",
+       "boris"
+      ],
+      "beat": "Gosha has discovered that the bathroom echoes. He sings his favourite song: one word, «Хлеб», on all notes. On the wall hangs the sign НЕ ПЕТЬ. Boris points at the sign. «Прекрати! Там написано!» «Что?» He goes closer, looks at it, and for a second we see that he has no idea. «…Не пой!»"
+     }
+    },
+    {
+     "words": [
+      "устать",
+      "лежать",
+      "плечо",
+      "чувствовать",
+      "пора"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я просто лежу",
+       "en": "I'm just lying down"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "ded"
+      ],
+      "beat": "Grandma waits on the sofa for the thief: «Я не сплю. Я просто лежу.» She falls asleep. A shadow with a cap: Grandpa stops, takes off his coat and lays it over her shoulders. Almost no words. In the morning she wakes up warm and sniffs at the sleeve. «Пора спать», she says to nobody, at eight in the morning."
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": {
+    "t": "Дух",
+    "en": "The ghost"
+   },
+   "arc": "Boris is certain that a ghost lives in the flat: an old man in white who walks at night and eats bread. The whole house has an opinion about it. Grandma finds a boot print, knows the size, and wipes it away before anyone else can see it.",
+   "blocks": [
+    {
+     "words": [
+      "дух",
+      "страшный",
+      "белый",
+      "ходить",
+      "который"
+     ],
+     "ep": {
+      "title": {
+       "t": "Белый и страшный",
+       "en": "White and scary"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "sharik",
+       "anya"
+      ],
+      "beat": "At breakfast Boris reports: at night there was a ghost! White! Scary! «Который ходит и ест хлеб.» «Белый?» asks Anya. «Весь?» «Лицо — белое, до пола!» (a beard). Sharik, delighted: «Это же дедушка!» «Шарик», say both, tired."
+     }
+    },
+    {
+     "words": [
+      "чёрт",
+      "бог",
+      "страх",
+      "сразу",
+      "чёрный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Чёрт!",
+       "en": "Damn!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "gosha"
+      ],
+      "beat": "Boris crosses the black living room in the middle of the night. Out of the dark, Grandpa's voice: «Борис!» «Чёрт! Бог! Не надо!» He faints at once. Light: it's Gosha, very pleased with his new number, who bows and then says in Boris's voice: «Не надо!»"
+     }
+    },
+    {
+     "words": [
+      "церковь",
+      "святой",
+      "вера",
+      "теперь",
+      "против"
+     ],
+     "ep": {
+      "title": {
+       "t": "Святая рыба",
+       "en": "A holy fish"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris has been to church and brought holy water against the ghost. He sprinkles the sofa, the door, himself, and tips the rest into the fish's bowl. «Теперь ты против него.» She looks at the water, at herself. «Теперь я святая.» From now on she wants to be greeted."
+     }
+    },
+    {
+     "words": [
+      "мозг",
+      "кровь",
+      "анализ",
+      "нормальный",
+      "проверить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кровь нормальная",
+       "en": "The blood's normal"
+      },
+      "set": "doctor",
+      "cast": [
+       "vrach",
+       "boris"
+      ],
+      "beat": "Boris at the doctor's: he sees ghosts. The doctor checks him as he would anyone. «Кровь нормальная. Сердце нормальное.» «А мозг?» The doctor looks at the picture, turns it round, holds it up to the light. «Мозг… проверим ещё раз.» Boris takes that as a compliment."
+     }
+    },
+    {
+     "words": [
+      "след",
+      "размер",
+      "бы",
+      "ага",
+      "чей"
+     ],
+     "ep": {
+      "title": {
+       "t": "Чей размер?",
+       "en": "Whose size?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "sharik"
+      ],
+      "beat": "Flour on the kitchen floor, and in the flour a boot print. Sharik is beside himself: «След! Чей? Я знаю чей!» «Я бы сказала — Борис», says Grandma, who has bought these boots every spring for forty years. And she wipes the floor, quickly, on her knees, with a face we haven't seen on her before."
+     }
+    },
+    {
+     "words": [
+      "ребёнок",
+      "живой",
+      "тело",
+      "над",
+      "из-за"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты как ребёнок",
+       "en": "You're like a child"
+      },
+      "set": "stairwell",
+      "cast": [
+       "boris",
+       "misha",
+       "ded"
+      ],
+      "beat": "Boris tells Misha about the ghost, with sound effects. Misha, who knows perfectly well who walks about at night, is terrified anyway: «Живой или мёртвый?» «Ты как ребёнок!» says Boris. Misha goes home, opens the door: something white is standing there. A scream. It's Grandpa with a towel."
+     }
+    },
+    {
+     "words": [
+      "рука",
+      "палец",
+      "касаться",
+      "близкий",
+      "вообще-то"
+     ],
+     "ep": {
+      "title": {
+       "t": "Чья это рука?",
+       "en": "Whose hand is this?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "dima",
+       "boris"
+      ],
+      "beat": "Anya and Dima keep watch for the ghost in the dark. «Аня… это твоя рука?» «Нет. А это — твой палец?» «Нет.» Both go quite still. Light: between them sits Boris, holding both by the hand. «Вообще-то мне было страшно.» They don't let go right away."
+     }
+    },
+    {
+     "words": [
+      "добрый",
+      "иногда",
+      "даже",
+      "оба",
+      "уходить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Добрый дух",
+       "en": "A kind ghost"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "ded"
+      ],
+      "beat": "Boris, alone, armed with a pan, waits for the ghost. It comes. It pours him milk. Boris keeps his eyes shut tight: «Ты добрый?» «Иногда.» «Уходишь?» «Ухожу.» They drink, both, back to back. «До завтра», says Boris; then, louder, so that it's official: «Но не часто!»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": {
+    "t": "Никто ничего не знает",
+    "en": "Nobody knows a thing"
+   },
+   "arc": "Anya's «important firm» is a counter in the shop downstairs, and today everyone she knows needs bread. Grandma finds out, says nothing, and turns her into a spy. In the evening Misha hands over a shopping list, and Anya knows the handwriting.",
+   "blocks": [
+    {
+     "words": [
+      "начальник",
+      "рано",
+      "правило",
+      "никакой",
+      "поздно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Первое правило",
+       "en": "The first rule"
+      },
+      "set": "shop",
+      "cast": [
+       "prodavets",
+       "anya"
+      ],
+      "beat": "Lena explains the shop: rule one, no tea. Rule two, no sitting. Rule three, nobody is ever late. «Начальник — я.» Anya writes it all down. It is seven in the morning, Lena drinks tea, sitting, and has come twenty minutes late. «Это не правило. Это начальник.»"
+     }
+    },
+    {
+     "words": [
+      "достать",
+      "положить",
+      "прямо",
+      "слишком",
+      "ли"
+     ],
+     "ep": {
+      "title": {
+       "t": "Знакомая рука",
+       "en": "A familiar hand"
+      },
+      "set": "shop",
+      "cast": [
+       "baba",
+       "prodavets",
+       "anya"
+      ],
+      "beat": "Grandma comes for bread; Anya dives under the counter. Every time Grandma orders something, a hand comes up from below and puts it on the counter. «Хорошая рука», says Grandma. «Быстрая. Не знаю, чья ли.» She puts a boiled egg into it. The hand says thank you before it can stop itself."
+     }
+    },
+    {
+     "words": [
+      "признать",
+      "пропасть",
+      "поэтому",
+      "ни",
+      "плакать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Фирма пропала",
+       "en": "The firm has gone"
+      },
+      "set": "park",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "On a bench. Grandma eats sunflower seeds and waits. «Ну?» «Ни фирмы, ни директора… Всё пропало.» Anya cries a little, mostly from relief. «Не плачь. Хлеб — тоже работа.» Pause. «Признаю: ты хорошо сидела. Под столом.» She knew all along."
+     }
+    },
+    {
+     "words": [
+      "условие",
+      "согласен",
+      "обязательно",
+      "сообщить",
+      "информация"
+     ],
+     "ep": {
+      "title": {
+       "t": "Моё условие",
+       "en": "My condition"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "anya",
+       "boris"
+      ],
+      "beat": "Grandma will keep quiet, but she has conditions. One: Anya reports who buys what. Two: fresh bread. «Согласна?» «Согласна.» «Обязательно сообщи: Миша. Что, сколько, для кого и какая у него женщина.» Anya salutes. Boris walks in; both start talking about the weather in the sky."
+     }
+    },
+    {
+     "words": [
+      "номер",
+      "сообщение",
+      "послать",
+      "получить",
+      "несколько"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не тот номер",
+       "en": "The wrong number"
+      },
+      "set": "street",
+      "cast": [
+       "anya",
+       "mama"
+      ],
+      "beat": "Anya's first spy message: «Миша взял два хлеба. Идёт домой.» She presses send, and it goes to Mum. Phone, at once: «Какой Миша? Почему два? Он хороший?» Several messages a second. Anya turns the phone face down on the bench; it keeps buzzing and walks off the edge."
+     }
+    },
+    {
+     "words": [
+      "дочь",
+      "поверить",
+      "уровень",
+      "чем",
+      "уверен"
+     ],
+     "ep": {
+      "title": {
+       "t": "Она директор",
+       "en": "She's a director"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "mama",
+       "ryba"
+      ],
+      "beat": "Mum phones Grandma to find out the truth. Grandma, who has never covered for anyone in her life: «Аня? Она… большой начальник.» «Больше, чем был?» «Больше. Директор!» «Я не уверена, мама…» «Поверь дочери!» She hangs up, looks at the fish: «Уровень!» and pours herself something for the nerves (tea)."
+     }
+    },
+    {
+     "words": [
+      "контроль",
+      "качество",
+      "проблема",
+      "что-нибудь",
+      "результат"
+     ],
+     "ep": {
+      "title": {
+       "t": "Контроль качества",
+       "en": "Quality control"
+      },
+      "set": "market",
+      "cast": [
+       "boris",
+       "prodavets"
+      ],
+      "beat": "Boris at Lena's market stall: he is Quality Control. He has to try the sausage. No result yet; he must try the cheese. «Проблема», he says with his mouth full, «есть проблема.» «Какая?» «Мало.» Lena gives him the bill. Quality control needs to go home at once."
+     }
+    },
+    {
+     "words": [
+      "материал",
+      "количество",
+      "совсем",
+      "вариант",
+      "ясно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Его рука",
+       "en": "His handwriting"
+      },
+      "set": "shop",
+      "cast": [
+       "misha",
+       "anya"
+      ],
+      "beat": "Misha with a shopping list: forty metres of rope, a lot of white paint, one lemon. «Это что?» «Материал.» «Для чего?» «Для… чая.» Anya has stopped listening: she is looking at the handwriting. She gets the note from day 1 out of her pocket, хлеб, and lays it next to the list. «Совсем ясно», she says."
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": {
+    "t": "Мёртвый врач",
+    "en": "The dead doctor"
+   },
+   "arc": "Captain Orlov's film crew comes to their street. Anya goes to have a look and finds Dima dead on the pavement; it's his job. The evening is a triumph: all of flat 8 watches his three seconds, and in the background of the picture someone is standing at Misha's window.",
+   "blocks": [
+    {
+     "words": [
+      "камера",
+      "сцена",
+      "снимать",
+      "роль",
+      "начать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Камера, начали!",
+       "en": "Camera, action!"
+      },
+      "set": "street",
+      "cast": [
+       "baba",
+       "sharik",
+       "prodavets"
+      ],
+      "beat": "A film crew in the yard! Grandma has put on lipstick and walks through the picture, on business, for the fourth time. «Бабушка, мы снимаем!» «И я живу!» Lena sells the crew tea. Sharik has the largest part of anyone so far: he has carried off the script."
+     }
+    },
+    {
+     "words": [
+      "умереть",
+      "убить",
+      "жертва",
+      "господи",
+      "встать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Встань!",
+       "en": "Get up!"
+      },
+      "set": "street",
+      "cast": [
+       "anya",
+       "dima"
+      ],
+      "beat": "Anya turns the corner: Dima is lying on the pavement, a stethoscope next to him, a big red stain beside him (c_red). «Господи! Дима!! Кто его убил?!» She shakes him. Without moving his lips: «Аня… я умер.» «Встань!» «Не могу. Я жертва. Снимают.» She looks up into a camera."
+     }
+    },
+    {
+     "words": [
+      "оказаться",
+      "кроме",
+      "офицер",
+      "солдат",
+      "генерал"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кроме живых",
+       "en": "Everyone but the living"
+      },
+      "set": "cafe",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Dima confesses over cold coffee. He isn't a doctor; he plays one, and he plays him dead. He has been a dead officer, a dead soldier, a dead general, twice. «Всех, кроме живых.» «А слова?» «Слов нет. Оказалось, я хорошо лежу.» She laughs till she cries, and he isn't hurt, and that surprises him."
+     }
+    },
+    {
+     "words": [
+      "убийство",
+      "преступление",
+      "автор",
+      "конец",
+      "рассказывать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто убил?",
+       "en": "Who did it?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "dima"
+      ],
+      "beat": "Now Grandma knows where she has seen him: «Ты мёртвый! Первый фильм, второй, третий!» She kisses him and feeds him. Then she leans in: «Кто убил? Рассказывай!» He has sworn not to. She pushes the cake a little further away with every «не могу». He tells her the ending. She's furious: now she knows the ending."
+     }
+    },
+    {
+     "words": [
+      "двигаться",
+      "воздух",
+      "способный",
+      "успех",
+      "прекрасно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не двигайся",
+       "en": "Don't move"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "boris"
+      ],
+      "beat": "Dima gives Boris an acting lesson: how to play dead. «Не двигайся. Никакого воздуха.» Boris is a sensation: not a whisker moves. «Прекрасно! Очень способный!» Five minutes. Ten. «Борис?» He has been asleep since the word «воздух»."
+     }
+    },
+    {
+     "words": [
+      "обычный",
+      "смочь",
+      "выйти",
+      "именно",
+      "момент"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не тот момент",
+       "en": "The wrong moment"
+      },
+      "set": "stairwell",
+      "cast": [
+       "anya",
+       "dima",
+       "misha"
+      ],
+      "beat": "Now it's Anya's turn to confess. «Дима, моя фирма…» The lift opens: Misha with paint. «Именно сейчас…» The lift again: Misha has forgotten the lemon. Third try, and Dima waits so kindly that she can't. «…Отличная фирма.» He nods, a second too long. He buys his bread every day, after all."
+     }
+    },
+    {
+     "words": [
+      "полиция",
+      "вызвать",
+      "оружие",
+      "стрелять",
+      "тюрьма"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вызовите полицию",
+       "en": "Call the police"
+      },
+      "set": "stairwell",
+      "cast": [
+       "misha",
+       "dima"
+      ],
+      "beat": "From his window Misha saw Dima lying dead in the yard; nobody has told him about the film. He is on the phone with the police: «Да, мёртвый! Да, оружие, стреляли!» The doorbell. He opens: the dead man, with a cup, asking for water. Misha falls down in one piece. Dima, to the phone: «…Здравствуйте.»"
+     }
+    },
+    {
+     "words": [
+      "секунда",
+      "программа",
+      "внимание",
+      "слава",
+      "звезда"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ещё раз!",
+       "en": "Play that again!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "dima",
+       "anya",
+       "ded"
+      ],
+      "beat": "Everyone in front of the TV for Dima's scene. «Внимание!» One second, two, three: he's dead. Applause: «Звезда!» Only Grandma isn't clapping. In the picture, behind dead Dima, in Misha's window: a cap, a beard, a cup. «Господи! Ещё раз!» But a TV can't go back."
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": {
+    "t": "Открытая дверь",
+    "en": "The open door"
+   },
+   "arc": "Grandma storms flat 9 and finds modern art. The key to the study turns up where nobody looked: round Sharik's neck. And when the door finally opens, the way the fish has been saying for a week, there is a hole in the document exactly where the owner's name should be.",
+   "blocks": [
+    {
+     "words": [
+      "требовать",
+      "позволить",
+      "повод",
+      "кое-что",
+      "войти"
+     ],
+     "ep": {
+      "title": {
+       "t": "Есть повод",
+       "en": "A good reason"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "misha",
+       "anya"
+      ],
+      "beat": "Grandma demands to be let in: she saw him! On television! Anya holds up the shopping list: Grandpa's handwriting. «Он был тут?» Misha can't lie: «Был.» «А где он?» «Ушёл.» «Куда?!» Misha, truthfully, desperately: «…За хлебом.» «Позвольте войти», says Grandma, already inside."
+     }
+    },
+    {
+     "words": [
+      "искусство",
+      "современный",
+      "картина",
+      "форма",
+      "создать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Современное искусство",
+       "en": "Modern art"
+      },
+      "set": "paper",
+      "cast": [
+       "baba",
+       "misha",
+       "ded"
+      ],
+      "beat": "In the middle of Misha's flat: a machine, a ladder, forty metres of rope and something large behind it. «Что это?!» «Искусство», breathes Misha. «Современное.» Grandma walks round it. «Кто создал?» From inside the art: «Апчхи!» Everyone looks at it. «…Живая форма», says Misha. She leaves a handkerchief on it."
+     }
+    },
+    {
+     "words": [
+      "обнаружить",
+      "носить",
+      "радость",
+      "неужели",
+      "счастье"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты его носил",
+       "en": "You were wearing it"
+      },
+      "set": "street",
+      "cast": [
+       "sharik",
+       "anya",
+       "dima"
+      ],
+      "beat": "After six days and forty holes Anya sits down in the yard, exhausted, and scratches Sharik under the chin. Something clinks. On his collar, next to the tag, hangs the key. «Ты его носил!» «Да!» «Всё время!» «Да!! Какое счастье!» He is prouder than he has ever been."
+     }
+    },
+    {
+     "words": [
+      "сила",
+      "назад",
+      "бить",
+      "попытка",
+      "вперёд"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вперёд!",
+       "en": "Forward!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "misha",
+       "baba"
+      ],
+      "beat": "The key fits, the key turns, the door does not open. So: strength. «Раз, два, вперёд!» Boris commands, Misha pushes. Second attempt: back up, run-up, crash. Grandma beats the door with a pan. The fish opens her mouth, thinks better of it and closes it again."
+     }
+    },
+    {
+     "words": [
+      "открытый",
+      "способ",
+      "решение",
+      "простой",
+      "правый"
+     ],
+     "ep": {
+      "title": {
+       "t": "Рыба была права",
+       "en": "The fish was right"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Everyone has gone to have tea. Boris, alone, tired, leans on the door handle and hangs from it, and the door swings gently open: towards him. The fish: «Я говорила.» «Что?» «Дверь. Она открытая. Простое решение, Борис.» He closes it again and calls the others: «Я нашёл способ!»"
+     }
+    },
+    {
+     "words": [
+      "карта",
+      "корабль",
+      "река",
+      "прошлое",
+      "собираться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Он хотел корабль",
+       "en": "He wanted a ship"
+      },
+      "set": "office",
+      "cast": [
+       "anya",
+       "baba"
+      ],
+      "beat": "Grandpa's study by lamplight: maps, rivers, ships in every size, a captain's hat. Anya: «Он был капитан?» «Он был на кухне», says Grandma. She picks up the hat and doesn't put it down again. On every map there's the same pencil line, from their house down the river to the sea. «Он собирался», she says. «Давно.»"
+     }
+    },
+    {
+     "words": [
+      "бумага",
+      "государственный",
+      "число",
+      "далёкий",
+      "центр"
+     ],
+     "ep": {
+      "title": {
+       "t": "А где имя?",
+       "en": "So where is the name?"
+      },
+      "set": "office",
+      "cast": [
+       "anya",
+       "baba",
+       "boris"
+      ],
+      "beat": "The document! Anya reads aloud, everyone holds their breath: «Государственная бумага… число… Хозяин квартиры номер восемь —» She stops. She puts a finger through the paper. In the centre, where the name was, there's a hole with tiny teeth marks. Boris suddenly has something to do in the kitchen."
+     }
+    },
+    {
+     "words": [
+      "отдать",
+      "половина",
+      "принадлежать",
+      "заставить",
+      "сожаление"
+     ],
+     "ep": {
+      "title": {
+       "t": "Половина моя",
+       "en": "Half of it's mine"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "mysh"
+      ],
+      "beat": "Boris at the mouse hole: «Отдай бумагу.» «Какую?» «Ту, на которой ты спишь.» «Она принадлежит мне.» Who can force a mouse? Not Boris. «Что там написано?» he asks casually. She holds it out to him: read it yourself. He looks at it for a long time. «Тут темно», he says."
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": {
+    "t": "На природе",
+    "en": "Out in nature"
+   },
+   "arc": "Everyone's name turns out to fit the hole in the document perfectly. Grandma drives them all to the dacha to look for a copy, and in the woods they find a place where trees used to stand. With the flat empty at last, Grandpa runs himself a bath, and picks up the phone when it rings.",
+   "blocks": [
+    {
+     "words": [
+      "подходить",
+      "совершенно",
+      "остальной",
+      "мнение",
+      "любой"
+     ],
+     "ep": {
+      "title": {
+       "t": "Моё имя подходит",
+       "en": "My name fits"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "baba",
+       "anya"
+      ],
+      "beat": "The document with the hole lies on the table. Boris writes his name on a scrap and holds it over the gap: «Подходит!» It's too long. He folds it. «Моё тоже», says Grandma. Anya's fits best of all, and she takes it away quickly. Any name fits a hole; that's their problem."
+     }
+    },
+    {
+     "words": [
+      "вдруг",
+      "дорога",
+      "направление",
+      "скорость",
+      "поехать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Поехали!",
+       "en": "Off we go!"
+      },
+      "set": "carinside",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Grandma drives. Boris, in the passenger seat, discovers speed. «Дорога там!» «Я знаю, где дорога!» «А вдруг…» «Вдруг не бывает.» He asks for the direction; she asks for quiet. He has shut his eyes and holds his own tail. «Поехали домой», he says after four minutes."
+     }
+    },
+    {
+     "words": [
+      "природа",
+      "лес",
+      "поле",
+      "животное",
+      "ненавидеть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ненавижу природу",
+       "en": "I hate nature"
+      },
+      "set": "dacha",
+      "cast": [
+       "boris",
+       "sharik"
+      ],
+      "beat": "Sharik: forest! field! animals! Boris stands on the path and lifts one paw after the other out of the grass. «Природа меня ест.» A butterfly sits down on his nose. He holds perfectly still for the entire scene and talks without moving his mouth: «Я ненавижу природу.» The butterfly moves in."
+     }
+    },
+    {
+     "words": [
+      "построить",
+      "известно",
+      "недавно",
+      "участок",
+      "возможный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Тут был лес",
+       "en": "There used to be a forest here"
+      },
+      "set": "forest",
+      "cast": [
+       "anya",
+       "sharik",
+       "misha"
+      ],
+      "beat": "A clearing: five fresh stumps. Anya: «Недавно тут был лес.» Sharik sniffs at the stumps, at Misha, at the stumps. Somebody is building something, it's known what trees are for. Misha stands in front of the biggest stump with his arms spread out: «Возможно… это животные.» He has sawdust in his scarf."
+     }
+    },
+    {
+     "words": [
+      "огонь",
+      "однажды",
+      "познакомиться",
+      "парень",
+      "великий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Однажды в очереди",
+       "en": "One day, in a queue"
+      },
+      "set": "dacha",
+      "cast": [
+       "baba",
+       "anya"
+      ],
+      "beat": "Night, a fire. Grandma tells how she met Grandpa: in a queue for bread. A skinny lad behind her said he was a great captain, and that he'd take her to the sea. «И?» «И всё.» She pokes the fire. «Обещал», she says. «Парень был… так себе.» She looks at the fire far too long."
+     }
+    },
+    {
+     "words": [
+      "ответить",
+      "пользоваться",
+      "отец",
+      "возможность",
+      "хоть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Никого нет дома",
+       "en": "Nobody's home"
+      },
+      "set": "bathroom",
+      "cast": [
+       "ded",
+       "mama",
+       "ryba"
+      ],
+      "beat": "The flat is empty: Grandpa uses the chance, lies in the bath and sings. The fish keeps the time. The phone rings; out of pure habit he answers: «Да?» «Папа?!» It's his daughter. «…Нет», says Grandpa. «Отец! Ты дома?!» He puts the phone under water. The fish: «Отлично. Теперь жди.»"
+     }
+    },
+    {
+     "words": [
+      "круг",
+      "остановиться",
+      "местный",
+      "провести",
+      "гора"
+     ],
+     "ep": {
+      "title": {
+       "t": "Та же гора",
+       "en": "The same mountain"
+      },
+      "set": "carinside",
+      "cast": [
+       "baba",
+       "misha",
+       "boris"
+      ],
+      "beat": "The way home. They pass a mountain. They pass a cow. They pass a mountain. «Местная гора», says Misha. «Та же», says Boris. Third cow. «Остановитесь, спросим!» Grandma: «Я местная.» The cow is asked in the end. Misha gives her his honey sandwich; she looks to the left; they go left."
+     }
+    },
+    {
+     "words": [
+      "приехать",
+      "чистый",
+      "успеть",
+      "порядок",
+      "скорый"
+     ],
+     "ep": {
+      "title": {
+       "t": "Слишком чисто",
+       "en": "Too clean"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "baba",
+       "ryba"
+      ],
+      "beat": "Home. The bathroom is wet, there's a towel on the floor and a grey hair. «Кто тут был?» Then the phone: Mum has bought a ticket, she arrives tomorrow. Anya looks at the room: «Успеем?» «Порядок!» shouts Grandma. In fast motion, everything goes into one wardrobe. The wardrobe gives a groan."
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": {
+    "t": "Мама приехала",
+    "en": "Mum's here"
+   },
+   "arc": "Mum gets off the train with a suitcase bigger than herself and three wishes: to see her father, to see Anya's office, and to see a clean floor. Nobody can offer her any of the three. By midnight Anya has asked half the building for help.",
+   "blocks": [
+    {
+     "words": [
+      "встретить",
+      "встреча",
+      "милый",
+      "волноваться",
+      "волос"
+     ],
+     "ep": {
+      "title": {
+       "t": "Встреча",
+       "en": "The meeting"
+      },
+      "set": "station",
+      "cast": [
+       "mama",
+       "anya",
+       "dima"
+      ],
+      "beat": "Anya and Dima wait for the train. Mum is already standing behind them; the train only comes in after that, and Dima notices. «Ребёнок мой! Что это за волосы?» She kisses, combs, wipes. Then she sees Dima, with flowers: «Милый. Кто это?» «Сосед.» «Я не волнуюсь», says Mum, worried."
+     }
+    },
+    {
+     "words": [
+      "мать",
+      "ставить",
+      "старший",
+      "изменить",
+      "постоянно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Всё не там",
+       "en": "Everything's in the wrong place"
+      },
+      "set": "kitchen",
+      "cast": [
+       "mama",
+       "baba"
+      ],
+      "beat": "Mum has moved the salt. Grandma moves it back. Mum moves the cups. Grandma moves Mum. «Ты тут всё изменила!» «Я ставлю, где надо.» «Кто тут старший?» «Мама!» «Вот именно: я мама.» They end up holding the same pan. Neither lets go; they cook the soup like that."
+     }
+    },
+    {
+     "words": [
+      "занять",
+      "сторона",
+      "собственный",
+      "отказаться",
+      "общий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Моя сторона",
+       "en": "My side"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "mama"
+      ],
+      "beat": "Mum is to sleep on Boris's sofa. He refuses. She draws a line down the middle with tape: her side, his side, one shared cushion. In the night the line moves, a centimetre at a time. In the morning Mum lies on the floor and Boris right across both sides: «Теперь это общее», he explains."
+     }
+    },
+    {
+     "words": [
+      "разговаривать",
+      "ум",
+      "абсолютно",
+      "звонок",
+      "факт"
+     ],
+     "ep": {
+      "title": {
+       "t": "Звонок был",
+       "en": "Someone picked up"
+      },
+      "set": "kitchen",
+      "cast": [
+       "mama",
+       "baba",
+       "boris"
+      ],
+      "beat": "Mum tells them casually: she rang yesterday at seven and her father picked up. Here. «Здесь?!» «Абсолютно.» «Ты в своём уме?» «Это факт, мама. Он пел.» Everyone turns to Boris. «Дух», he says, very pale. Grandma slowly puts down her spoon and looks at the wall."
+     }
+    },
+    {
+     "words": [
+      "устроить",
+      "команда",
+      "участвовать",
+      "ребята",
+      "согласиться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Нужна команда",
+       "en": "We need a team"
+      },
+      "set": "stairwell",
+      "cast": [
+       "anya",
+       "dima",
+       "misha"
+      ],
+      "beat": "Mum wants to see the firm tomorrow. Anya on the stairs, in despair: «Ребята. Фирмы нет. Я работаю в магазине.» «Я знаю», says Dima. «Я каждый день хожу за хлебом.» Oh. «Устроим фирму!» Misha agrees before he has heard what it's about. What will he be? They look at him: big, brown, quiet. A wardrobe, thinks everyone; nobody says it."
+     }
+    },
+    {
+     "words": [
+      "бросить",
+      "вообще",
+      "упасть",
+      "целый",
+      "тысяча"
+     ],
+     "ep": {
+      "title": {
+       "t": "Где молоко?",
+       "en": "Where's the milk?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "papa",
+       "mama"
+      ],
+      "beat": "Dad phones Mum: where is the milk? «На кухне.» «На какой кухне?» «У нас одна кухня!» «На столе вообще ничего нет.» Crash. «Что упало?» «Ничего. Всё целое.» Pause. «Молоко — на полу.» «Нашёл», says Mum. «Тысячу раз говорила: брось телефон и смотри!» We see him: he's holding the milk in his other hand."
+     }
+    },
+    {
+     "words": [
+      "расти",
+      "девочка",
+      "мальчик",
+      "детский",
+      "брат"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мы росли вместе",
+       "en": "We grew up together"
+      },
+      "set": "stairwell",
+      "cast": [
+       "mama",
+       "misha"
+      ],
+      "beat": "Mum rings at flat 9 to complain about the noise, and it's Misha! They were children in this yard: a girl with plaits and a boy already as big as a wardrobe. «Ты мне как брат!» He nearly tells her everything. She pats him: «Ты не умел молчать, а теперь?» He bites into his scarf."
+     }
+    },
+    {
+     "words": [
+      "взгляд",
+      "тихий",
+      "поздний",
+      "легко",
+      "поговорить"
+     ],
+     "ep": {
+      "title": {
+       "t": "У меня всё хорошо",
+       "en": "Everything's fine"
+      },
+      "set": "balcony",
+      "cast": [
+       "baba",
+       "mama",
+       "anya"
+      ],
+      "beat": "Late evening, three women on one balcony. «У меня всё хорошо», says Anya. «У меня тоже», says Mum, in exactly the same voice. «А у меня вообще», says Grandma. All three shrug with the same shoulder. A quiet look in turn; it would be easy to talk now. «Поговорим?» «Поздно.» They stay, though."
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": {
+    "t": "Наша фирма",
+    "en": "Our firm"
+   },
+   "arc": "For one hour the empty office from Anya's first day becomes a thriving company: Boris is the director, Misha is the furniture and Dima plays all the staff. It goes well until a real client walks in. And then it turns out that Anya isn't the only one in the family who has been making up a job.",
+   "blocks": [
+    {
+     "words": [
+      "организация",
+      "отдел",
+      "представить",
+      "служба",
+      "стараться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты — отдел",
+       "en": "You're the department"
+      },
+      "set": "office",
+      "cast": [
+       "dima",
+       "misha",
+       "boris"
+      ],
+      "beat": "Dima hands out parts. «Борис — директор. Миша, ты — отдел.» «Какой?» «Весь.» Misha tries hard to look like a department. «Представь себе: служба, телефоны, люди!» Boris has already found the director's chair and spins in it. He asks when the organisation will bring him lunch."
+     }
+    },
+    {
+     "words": [
+      "господин",
+      "компания",
+      "являться",
+      "развитие",
+      "значение"
+     ],
+     "ep": {
+      "title": {
+       "t": "Господин директор",
+       "en": "Mr Director"
+      },
+      "set": "office",
+      "cast": [
+       "boris",
+       "mama",
+       "anya"
+      ],
+      "beat": "Mum enters. Boris receives her: «Я являюсь директором.» What does the company do? «Развитие.» Of what? «Значения.» Mum nods, deeply impressed; it's just like at every office she knows. Only: why is the director sitting on the keyboard? «Он всегда так работает», says Anya."
+     }
+    },
+    {
+     "words": [
+      "услуга",
+      "предлагать",
+      "выбор",
+      "средство",
+      "бизнес"
+     ],
+     "ep": {
+      "title": {
+       "t": "Есть услуга",
+       "en": "We offer a service"
+      },
+      "set": "office",
+      "cast": [
+       "vrach",
+       "boris"
+      ],
+      "beat": "A real client! The doctor has the wrong floor and asks what they offer here. Boris thinks: what is he good at? «Услуга: сон.» Ten minutes, on the sofa, quiet, with a cat on the stomach. «Какое средство?» «Я.» The doctor gets up a new man and pays. It's the first money this firm has ever made."
+     }
+    },
+    {
+     "words": [
+      "разный",
+      "подобный",
+      "считать",
+      "одежда",
+      "подумать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Одно лицо",
+       "en": "The same face"
+      },
+      "set": "office",
+      "cast": [
+       "mama",
+       "dima"
+      ],
+      "beat": "Dima is the whole staff: he comes in with a laptop, goes out, comes in with a box, then with a broom, then with a letter, each time with another voice. Mum counts: «Пять человек… одно лицо.» «Мы похожи», says Dima, in the wrong voice for that broom. «И одежда одна», says Mum. «Подумать только.» She's enjoying herself."
+     }
+    },
+    {
+     "words": [
+      "назвать",
+      "положение",
+      "тема",
+      "личный",
+      "закончить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Личная тема",
+       "en": "A private matter"
+      },
+      "set": "office",
+      "cast": [
+       "mama",
+       "boris",
+       "misha"
+      ],
+      "beat": "Mum hands the director a sheet: would he read out what her daughter does here? Boris holds the page. Sweat. «Назовите её положение.» «Она… сидит. Хорошо сидит.» «А здесь что написано?» «Это личная тема! Мы закончили!» He walks out with dignity, into the cupboard. Mum looks at the cupboard. It says «Апчхи»: that's Misha."
+     }
+    },
+    {
+     "words": [
+      "бывший",
+      "измениться",
+      "произойти",
+      "автомобиль",
+      "причина"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мой автомобиль",
+       "en": "My car"
+      },
+      "set": "carinside",
+      "cast": [
+       "mama",
+       "anya"
+      ],
+      "beat": "Anya tells the truth in the car. Mum is silent, then switches on the taxi sign on the roof. She isn't a director either, not since January; the train was theatre: she bought a platform ticket. «Это мой автомобиль. Я тут работаю.» «Что произошло?» «Всё изменилось.» They look ahead. Then Mum sings, badly hidden, at the red light."
+     }
+    },
+    {
+     "words": [
+      "оставаться",
+      "власть",
+      "понравиться",
+      "крупный",
+      "решать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я решаю",
+       "en": "I decide"
+      },
+      "set": "office",
+      "cast": [
+       "boris",
+       "dima"
+      ],
+      "beat": "It's over, the lights go out, but Boris won't get out of the chair. «Я остаюсь.» He has signed something with his paw, hired a plant and dismissed a lamp. «Борис, фирмы нет.» «Власть есть.» He liked it. Dima wheels him down the corridor, chair and all, and he waves to his people."
+     }
+    },
+    {
+     "words": [
+      "ради",
+      "остаться",
+      "совет",
+      "многое",
+      "сильно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ради неё",
+       "en": "For her sake"
+      },
+      "set": "paper",
+      "cast": [
+       "ded",
+       "misha"
+      ],
+      "beat": "Grandpa listens at the wall with a glass: next door they're all laughing, his wife loudest. He wants to go in so badly that he already has his cap on. «Мой совет: иди домой», says Misha. «Многое готово. Осталось немного.» He takes the cap off again. «Ради неё», he says and picks up the hammer. He hits his thumb. Quietly."
+     }
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": {
+    "t": "Миллион",
+    "en": "A million"
+   },
+   "arc": "Lena wants to make the shop bigger and offers a million for flat 8. As nobody knows who the owner is, everybody starts selling. Boris sees himself as a king, the fish asks what's to become of her, and in the end he signs a contract he cannot read.",
+   "blocks": [
+    {
+     "words": [
+      "миллион",
+      "предложить",
+      "продать",
+      "предложение",
+      "доллар"
+     ],
+     "ep": {
+      "title": {
+       "t": "Предложение",
+       "en": "The offer"
+      },
+      "set": "stairwell",
+      "cast": [
+       "prodavets",
+       "anya",
+       "boris"
+      ],
+      "beat": "Lena at the door, a contract in her hand: a million for the flat. «Миллион чего?» asks Boris. «Чего хочешь.» «Долларов!» Anya: the flat isn't for sale, and nobody even knows whose it is. The door shuts. From behind the door, through the keyhole, Boris whispers: «Я подумаю.»"
+     }
+    },
+    {
+     "words": [
+      "представлять",
+      "хотеться",
+      "король",
+      "удовольствие",
+      "лёгкий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Король",
+       "en": "The king"
+      },
+      "set": "beach",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Boris on the sofa with closed eyes; cut to the sea: a crown, the sun, a mountain of sausages. «Представляешь? Лёгкая жизнь. Одно удовольствие.» A small cart rolls through his dream: the fish. «А где я живу?» «Это мой сон!» «А море — моё», she says. He wakes up offended."
+     }
+    },
+    {
+     "words": [
+      "задача",
+      "район",
+      "здание",
+      "плохой",
+      "насчёт"
+     ],
+     "ep": {
+      "title": {
+       "t": "А насчёт меня?",
+       "en": "What about me?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "boris"
+      ],
+      "beat": "The fish has one question. «Мы продали. Хорошо. Где мы живём?» «В другом районе.» «В каком здании?» «В хорошем.» «Там есть кухня? Бабушка?» It's a simple task, and Boris hates tasks. «А насчёт меня?» he asks at last. The fish looks at him: at last it's his question too."
+     }
+    },
+    {
+     "words": [
+      "банк",
+      "платить",
+      "долг",
+      "счёт",
+      "серьёзно"
+     ],
+     "ep": {
+      "title": {
+       "t": "В банке",
+       "en": "At the bank"
+      },
+      "set": "office",
+      "cast": [
+       "boris",
+       "prodavets"
+      ],
+      "beat": "Boris goes to the bank to open an account for a million. Behind the desk: Lena. «Вы и здесь?» «И здесь.» How much does he want to pay in? «Миллион. Потом.» And now? He puts down a button. She types for a long time. «У вас долг.» «Серьёзно?» «Молоко. Каждый день.» The button stays with the bank."
+     }
+    },
+    {
+     "words": [
+      "решить",
+      "цена",
+      "поднять",
+      "крайний",
+      "гораздо"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто крайний?",
+       "en": "Who's last in line?"
+      },
+      "set": "shop",
+      "cast": [
+       "baba",
+       "prodavets",
+       "misha"
+      ],
+      "beat": "Grandma buys bread; Lena raises the price for the flat in passing. «Два миллиона.» «Нет. Хлеб есть?» «Три.» «Нет. А почему хлеб дороже?» The queue bids along. Misha, asked who's last, thinks he has bought something. Grandma puts her coins on the counter: «Цена хорошая. Квартира лучше.»"
+     }
+    },
+    {
+     "words": [
+      "пригласить",
+      "означать",
+      "отношение",
+      "хотя",
+      "красный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты красный",
+       "en": "You've gone red"
+      },
+      "set": "restaurant",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Dima has invited Anya to a proper restaurant. If the flat gets sold, she could… there's room at his place… «Что это означает?» He has gone as red as the lobster. «Хотя… у меня одна комната. Две! Нет, одна.» «Дима, это про квартиру или про отношения?» «Да», he says. The bill comes; neither has enough money. They do the washing-up."
+     }
+    },
+    {
+     "words": [
+      "учитель",
+      "класс",
+      "сложный",
+      "журнал",
+      "русский"
+     ],
+     "ep": {
+      "title": {
+       "t": "Первый класс",
+       "en": "First grade"
+      },
+      "set": "classroom",
+      "cast": [
+       "ryba",
+       "boris"
+      ],
+      "beat": "Night, in Boris's dream it's a school: a bench too small, a goldfish at the blackboard. To sell a flat you have to be able to read. The teacher points at the drawing of a cat with a word next to it. «Сложный класс», says Boris. «Кто это тут, с большой головой?» «Ты.» For the first time he likes something that's written down. He asks for a copy, framed."
+     }
+    },
+    {
+     "words": [
+      "забрать",
+      "прежде",
+      "зависеть",
+      "вернуть",
+      "удаться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Хорошая цена",
+       "en": "A good price"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "prodavets",
+       "ryba"
+      ],
+      "beat": "Lena has a contract, Boris has a paw. He pretends to read for a decent while and signs. A thousand on the table; he's proud. «Прежде читай», says the fish. «Что ты продал?» «…Стол?» She reads: «Гошу.» He looks at the door, at the money. «Удалось», he says finally. «Завтра заберут», says the fish."
+     }
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": {
+    "t": "Государство",
+    "en": "The state of Boris"
+   },
+   "arc": "Gosha is returned after one night, and nobody speaks to the cat who sold him. Boris draws a line across the living-room floor and proclaims an independent state: one president, one people, one sofa. The fridge, he realises too late, is abroad.",
+   "blocks": [
+    {
+     "words": [
+      "возвращаться",
+      "попросить",
+      "перестать",
+      "настолько",
+      "закон"
+     ],
+     "ep": {
+      "title": {
+       "t": "Заберите!",
+       "en": "Take him back!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "prodavets",
+       "baba",
+       "gosha"
+      ],
+      "beat": "Seven in the morning: Lena with a cage and no sleep. «Заберите.» All night long: «Хлеб! Чёрт! Ещё раз!» By law it has to be quiet at night, and he won't stop. She asked him nicely; he took it as a request for more. «Он вернулся!» Grandma throws her arms round the parrot. Lena wants her thousand back. Boris has spent it on a crown."
+     }
+    },
+    {
+     "words": [
+      "государство",
+      "граница",
+      "президент",
+      "народ",
+      "территория"
+     ],
+     "ep": {
+      "title": {
+       "t": "Граница",
+       "en": "The border"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "anya",
+       "baba"
+      ],
+      "beat": "Boris, with the crown, lays a rope across the room: «Это граница. Тут — моё государство. Я — президент.» «А где народ?» asks Anya. He looks behind him. «Я — народ.» «Много вас», says Grandma, and hangs her washing on his border."
+     }
+    },
+    {
+     "words": [
+      "проходить",
+      "цель",
+      "специальный",
+      "национальный",
+      "служить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Цель?",
+       "en": "Purpose of visit?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "sharik",
+       "mama"
+      ],
+      "beat": "Sharik serves at the border, and he takes it seriously. Mum wants to get to the balcony. «Цель?» «Там окно.» «Специальный документ? Национальная еда?» She gives him a sausage; he lets her through, her washing too, and salutes. On the way back he asks all over again, hopefully."
+     }
+    },
+    {
+     "words": [
+      "правительство",
+      "ситуация",
+      "необходимый",
+      "состояние",
+      "внутренний"
+     ],
+     "ep": {
+      "title": {
+       "t": "Внутреннее дело",
+       "en": "Internal affairs"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Crisis: the government is hungry and the fridge is abroad. «Ситуация?» «Плохая», says the fish, «ты не взял еду.» «Это внутреннее дело!» His stomach makes a speech of its own. He explains to her that a state in his condition needs only what's essential. «Молоко», he says, very quietly, towards the kitchen."
+     }
+    },
+    {
+     "words": [
+      "политика",
+      "политический",
+      "борьба",
+      "ход",
+      "давать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Хороший ход",
+       "en": "A good move"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Politics, Grandma's way: she fries fish cakes with the kitchen door open. The smell crosses the border without a passport. Boris stands exactly on the line: his nose is already abroad. «Это политическая борьба!» «Это еда.» «Хороший ход», he admits, with his mouth full, back on his own soil."
+     }
+    },
+    {
+     "words": [
+      "армия",
+      "военный",
+      "защита",
+      "безопасность",
+      "держаться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Моя армия",
+       "en": "My army"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "sharik"
+      ],
+      "beat": "Boris inspects his army. It's Sharik. «Армия, стоять!» It sits. «Кто наш враг?» «Все! Нет! Никто!» «Как мы держимся?» «Вместе!» A sausage rolls across the border from the kitchen. The army looks at the president. The army looks at the sausage. Silence. The president holds a bridgehead alone."
+     }
+    },
+    {
+     "words": [
+      "принять",
+      "мера",
+      "речь",
+      "позиция",
+      "общество"
+     ],
+     "ep": {
+      "title": {
+       "t": "Речь президента",
+       "en": "The president's speech"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba",
+       "anya"
+      ],
+      "beat": "Boris, standing on the TV, addresses the nation: he will take measures. Which ones? «Меры!» His position is clear: up here. Society must understand him. Anya, passing through with the vacuum cleaner, switches the TV off under his feet: click. He goes on speaking, but in a whisper. The fish applauds with one fin, once."
+     }
+    },
+    {
+     "words": [
+      "свобода",
+      "единственный",
+      "среди",
+      "достаточно",
+      "впервые"
+     ],
+     "ep": {
+      "title": {
+       "t": "Вот она, свобода",
+       "en": "So this is freedom"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Night. On one side of the rope: light, soup, four people laughing. On the other: a cat with a crown. «Вот она, свобода», he says. «Достаточно свободы?» The fish rolls up to the border. «Цель?» he asks, hoarse. «Спать.» She's the first foreigner he lets in. For the first time he moves over."
+     }
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": {
+    "t": "Война и мир",
+    "en": "War and peace"
+   },
+   "arc": "Tonight there's the new episode of Captain Orlov, and the TV stands in Boris's country. War breaks out at noon, pauses for the series, and ends with an election. The fish wins it by one vote, tries to say something, and is not heard. In the morning her place is empty.",
+   "blocks": [
+    {
+     "words": [
+      "война",
+      "начинать",
+      "право",
+      "пытаться",
+      "взглянуть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Война",
+       "en": "War"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Grandma needs the TV; the TV is in Boris's state. «Дай взглянуть.» «Нет у вас права!» «Это что, война?» «Начинайте!» Shoes fly across the rope, then bread, then, from Boris's side, his own supper by mistake. Grandma looks at her watch: twenty minutes till Orlov."
+     }
+    },
+    {
+     "words": [
+      "мир",
+      "закончиться",
+      "подождать",
+      "продолжать",
+      "игра"
+     ],
+     "ep": {
+      "title": {
+       "t": "После фильма",
+       "en": "After the film"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "boris",
+       "dima"
+      ],
+      "beat": "The first bars of the theme music: ceasefire. «Подождите!» «Продолжать будем после фильма.» «Это не игра», says Boris, moving over to make room. All of them on one sofa, on both sides of the border, with one bowl. The film ends. Everyone sits there. «Мир?» «Мир.» «…А кто был прав?» And they're off again."
+     }
+    },
+    {
+     "words": [
+      "выбрать",
+      "большинство",
+      "победа",
+      "двое",
+      "честь"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто за?",
+       "en": "Who's in favour?"
+      },
+      "set": "street",
+      "cast": [
+       "mama",
+       "misha",
+       "boris"
+      ],
+      "beat": "Mum has had enough: there'll be an election. In the yard: who's for Boris? One paw, his own. Who's for Grandma? She's in the shop and won't run: she's already in power. Someone calls out «Рыба!», and it's a joke, and then it isn't quite one. «Двое», counts Misha: Boris and the fish. «Какая честь», says nobody."
+     }
+    },
+    {
+     "words": [
+      "реальный",
+      "вести",
+      "интерес",
+      "будто",
+      "товарищ"
+     ],
+     "ep": {
+      "title": {
+       "t": "Товарищи!",
+       "en": "Comrades!"
+      },
+      "set": "street",
+      "cast": [
+       "boris",
+       "gosha"
+      ],
+      "beat": "Boris on a bench: «Товарищи! Я веду вас в реальный мир!» The crowd: two pigeons and Lena's window. Gosha repeats every sentence, only better, with feeling, and the pigeons turn to him. «Будто это его речь!» hisses Boris. By the end Gosha has promised Boris's sofa to everybody."
+     }
+    },
+    {
+     "words": [
+      "какой-то",
+      "получаться",
+      "менее",
+      "более",
+      "участие"
+     ],
+     "ep": {
+      "title": {
+       "t": "Один голос за хлеб",
+       "en": "One vote for bread"
+      },
+      "set": "kitchen",
+      "cast": [
+       "misha",
+       "mama",
+       "anya"
+      ],
+      "beat": "Counting the votes. Three for the fish, two for Boris, and on one slip it says «хлеб». «Получается, один голос — за какой-то хлеб.» Everyone looks at Misha: it's his pencil. «Более или менее всё ясно», says Mum. Boris thanks all those who took part and demands a recount of the bread."
+     }
+    },
+    {
+     "words": [
+      "послушать",
+      "собраться",
+      "зал",
+      "полный",
+      "наблюдать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Полный зал",
+       "en": "A full house"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "boris",
+       "baba",
+       "sharik"
+      ],
+      "beat": "The fish has won. A full room, everyone has gathered to hear her. «Спасибо. Послушайте. Я хочу сказать одну важную…» Boris congratulates himself on her victory. Grandma asks who's cooking. Sharik barks for the pigeons. She tries three times. Then she closes her mouth and only watches them all, one by one, as if to remember."
+     }
+    },
+    {
+     "words": [
+      "позвонить",
+      "шанс",
+      "событие",
+      "замечательный",
+      "звучать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Одно слово",
+       "en": "One word"
+      },
+      "set": "balcony",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Night on the balcony. They phoned him: a part! Alive! With a line! «Какая?» «Одно слово.» Which? «Да.» He rehearses: «Да.» «Да?» «Да!» «Как звучит?» Each time a little differently, looking at her more and more. «Замечательно», says Anya. «Ещё раз.» He has to sit down."
+     }
+    },
+    {
+     "words": [
+      "лишь",
+      "отсюда",
+      "поиск",
+      "ничто",
+      "уехать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Её нет",
+       "en": "She's gone"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "anya"
+      ],
+      "beat": "Morning. Where the bowl always stood there's a ring of water, and two wet lines from the wheels, right up to the front door. On the table a sheet of paper. «Она уехала? Сама?» «Отсюда?» Boris picks up the note, looks at it and hands it on to Anya much too fast. «Меня никто не слушает», she reads."
+     }
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": {
+    "t": "Где Рыба?",
+    "en": "Where's Ryba?"
+   },
+   "arc": "The goldfish has moved out in the night. The search shows how little they knew about her: not one of them can say what colour her eyes are. Boris admits the thing he has never admitted to anyone. We find out where she is; and for the first time we see what Grandpa has been building.",
+   "blocks": [
+    {
+     "words": [
+      "цвет",
+      "возраст",
+      "особый",
+      "средний",
+      "выглядеть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Особый цвет",
+       "en": "An unusual colour"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "mama",
+       "boris"
+      ],
+      "beat": "Grandma draws up a description for the search. Colour? «Красная.» «Разве?» Age? «Средний возраст.» What does she look like, anything special? Nobody knows. «Она живёт с нами семь лет!» Boris, very quietly: «У неё один глаз больше.» They all look at him."
+     }
+    },
+    {
+     "words": [
+      "движение",
+      "откуда",
+      "мужик",
+      "сюда",
+      "подойти"
+     ],
+     "ep": {
+      "title": {
+       "t": "Она поехала туда",
+       "en": "She went that way"
+      },
+      "set": "busstopset",
+      "cast": [
+       "sharik",
+       "dima",
+       "vrach"
+      ],
+      "beat": "Sharik follows the wet wheel tracks with his nose on the ground; Dima runs behind. At the bus stop sits the doctor, caught with a cake in his hand: yes, a fish. «Подошла. Посмотрела на меня. Поехала туда.» «Откуда она?» «Отсюда. Мужики, я ничего не ел!» The tracks go once round the block and end at their own front door."
+     }
+    },
+    {
+     "words": [
+      "вина",
+      "просить",
+      "понятно",
+      "человеческий",
+      "многие"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я прошу",
+       "en": "I'm asking you"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "anya"
+      ],
+      "beat": "Boris brings Anya the note again. «Читай ещё раз.» «Ты сам не…?» Long silence. «Я не умею.» It's out. «Никогда?» «Никогда. Это моя вина, что она ушла: она знала, и я…» «Многие не умеют», says Anya, no pity in her voice, and moves over. «Садись. Прошу.» She reads it to him slowly, word by word, with her finger."
+     }
+    },
+    {
+     "words": [
+      "статья",
+      "главное",
+      "источник",
+      "спрашивать",
+      "полагать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Статья",
+       "en": "The article"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "prodavets"
+      ],
+      "beat": "Grandma phones the local paper to put in a notice. The voice at the other end: Lena. «Вы и там?» «И здесь.» Grandma dictates, Lena shortens: price per word. «Пропала рыба, умная, красная, главное — наша…» «Полагаю, хватит: «Рыба. Где?»» The next day the shop is full of people wanting to know if there's fish."
+     }
+    },
+    {
+     "words": [
+      "операция",
+      "приём",
+      "сестра",
+      "находиться",
+      "исследование"
+     ],
+     "ep": {
+      "title": {
+       "t": "Рыба на приёме",
+       "en": "The fish has an appointment"
+      },
+      "set": "doctor",
+      "cast": [
+       "mama",
+       "vrach"
+      ],
+      "beat": "Mum at the hospital: was a fish brought in? «На операцию?» «Нет, она пропала!» «Сестра! У нас есть рыба?» The nurse calls back: only at lunch. The doctor kindly explains where the kitchen is located. Mum explains it again. He notes down: patient, female, looking for fish. «Пейте воду», he advises, and that's the wrong thing to say."
+     }
+    },
+    {
+     "words": [
+      "довольно",
+      "позволять",
+      "выпить",
+      "уж",
+      "труд"
+     ],
+     "ep": {
+      "title": {
+       "t": "Корабль",
+       "en": "The ship"
+      },
+      "set": "paper",
+      "cast": [
+       "ryba",
+       "ded",
+       "misha"
+      ],
+      "beat": "Flat 9: the fish has moved in here. «У вас тихо», she says. «Довольно тихо.» Тук-тук. And now we see it, whole: a real wooden boat, right across the living room (boat*3). «Сколько труда», says the fish. She knows who it's for. Grandpa pours her fresh water: «Ты останешься?» «Пока не скажут «пожалуйста».» «А если не скажут?» «Скажут.»"
+     }
+    },
+    {
+     "words": [
+      "ожидать",
+      "тип",
+      "показаться",
+      "хватать",
+      "вовсе"
+     ],
+     "ep": {
+      "title": {
+       "t": "Тебе показалось",
+       "en": "You imagined it"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "misha",
+       "ryba"
+      ],
+      "beat": "Grandma asks Misha to help with the search. From inside, very dry: «Дверь закрой. Холодно» in the fish's voice. «Это кто?» «Тебе показалось», says Misha: his first lie ever; he has to hold on to the door frame. Grandma looks at him for a long time: «Странный ты тип.» Then, louder, past him: «Нам её не хватает. Вовсе не мне. Борису.»"
+     }
+    },
+    {
+     "words": [
+      "получиться",
+      "попытаться",
+      "вспомнить",
+      "однако",
+      "никак"
+     ],
+     "ep": {
+      "title": {
+       "t": "Получилось",
+       "en": "It worked"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "ryba"
+      ],
+      "beat": "Night. Boris has left the light on where her bowl used to stand. He has a book and one word on a sheet, РЫБА. «Р… ы…» Nothing. Again. Cut to the other side of the wall: the fish, awake, listening. «Р… ы… б… а. Рыба.» He says it to himself, amazed. «Получилось.» Behind the wall she turns her bowl round, towards home."
+     }
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": {
+    "t": "Слушайте Рыбу",
+    "en": "Listen to the fish"
+   },
+   "arc": "Ryba comes back, with conditions. For one whole day the household has to do what it has never done: listen to a goldfish. Boris, whose secret is out, is taught to read by everyone at once. And on either side of the same wall, two old people hold a glass to their ear.",
+   "blocks": [
+    {
+     "words": [
+      "появиться",
+      "обратно",
+      "вокруг",
+      "отвечать",
+      "спокойный"
+     ],
+     "ep": {
+      "title": {
+       "t": "Доброе утро",
+       "en": "Good morning"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ryba",
+       "boris",
+       "anya"
+      ],
+      "beat": "Morning. The fish is back in her place as if nothing had happened. They run round her: where was she? How did she get back? «Почему ты не отвечаешь?» «Я спокойная рыба.» Boris says nothing. He puts his milk down in front of her, the whole bowl, and looks the other way."
+     }
+    },
+    {
+     "words": [
+      "затем",
+      "также",
+      "некоторый",
+      "принимать",
+      "всякий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Условия Рыбы",
+       "en": "The fish's terms"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ryba",
+       "baba",
+       "mama"
+      ],
+      "beat": "The fish reads out her list. One: when she speaks, nobody chews. Two: also, no holy water. Then: some people say please. «Некоторые — это кто?» asks Grandma. «И всякий раз: Рыба — «кто», а не «что».» «Принимаем», says Mum, impressed: this is how she'd have liked to run her office."
+     }
+    },
+    {
+     "words": [
+      "наука",
+      "профессор",
+      "заниматься",
+      "пример",
+      "система"
+     ],
+     "ep": {
+      "title": {
+       "t": "Профессор Гоша",
+       "en": "Professor Gosha"
+      },
+      "set": "livingroom",
+      "cast": [
+       "boris",
+       "mama",
+       "gosha"
+      ],
+      "beat": "Everyone teaches Boris to read, each with their own system. Mum believes in lists; Gosha, holding a pair of glasses, believes in shouting: «Наука! Пример! Борис!» Whatever is on the card, he yells «Хлеб!», and by chance he's right once. Boris takes notes: he draws a parrot, with a cross through it."
+     }
+    },
+    {
+     "words": [
+      "точка",
+      "линия",
+      "угол",
+      "словно",
+      "полностью"
+     ],
+     "ep": {
+      "title": {
+       "t": "Точка",
+       "en": "Full stop"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "anya"
+      ],
+      "beat": "Boris writes his own name for the first time, tongue out. A line, a corner, a round belly: «Словно кот!» He looks at it: the letter sits there just like him. It has taken an hour and the whole sheet. At the end he makes a dot, so hard that the pen breaks. «Точка.»"
+     }
+    },
+    {
+     "words": [
+      "ухо",
+      "звук",
+      "удар",
+      "происходить",
+      "как-то"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ухо к стене",
+       "en": "Ear to the wall"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "ded"
+      ],
+      "beat": "Grandma, alone, a glass to the wall. «Там что-то происходит.» A blow, another blow; a sound she knows from somewhere. Cut to the other side (paper): Grandpa with a glass to the same wall: why is it so quiet over there? For three seconds they stand ear to ear, a wall between them. Somehow neither of them moves."
+     }
+    },
+    {
+     "words": [
+      "клуб",
+      "группа",
+      "пара",
+      "дама",
+      "проводить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Клуб",
+       "en": "The club"
+      },
+      "set": "paper",
+      "cast": [
+       "misha",
+       "baba"
+      ],
+      "beat": "Grandma at Misha's door: what's that banging every night? «У нас… клуб.» «Какой?» «Группа. Мы… ну…» He shows her, stamping: тук-тук. «А где дама?» Misha looks round in despair. So Grandma puts down her bag and takes his paw. They dance, very seriously, without music. Behind the door an old man bites his cap."
+     }
+    },
+    {
+     "words": [
+      "заметить",
+      "зайти",
+      "чуть",
+      "действительно",
+      "получать"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ты любишь хлеб?",
+       "en": "Do you like bread?"
+      },
+      "set": "bedroom",
+      "cast": [
+       "anya",
+       "dima"
+      ],
+      "beat": "Anya drops in at Dima's for the first time. Bread on the shelf, bread on the bed, bread in the wardrobe: thirty loaves. «Ты действительно любишь хлеб?» «Нет.» «Совсем?» «Совсем.» It takes a tiny moment before she notices what that means. She sits down on a sack of it. «Получаешь тут каждый день…» «Да», says Dima."
+     }
+    },
+    {
+     "words": [
+      "погибнуть",
+      "справиться",
+      "вполне",
+      "добро",
+      "душа"
+     ],
+     "ep": {
+      "title": {
+       "t": "Спи, душа моя",
+       "en": "Sleep, my dear"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "boris"
+      ],
+      "beat": "Night, both back in their places. «Почему ты вернулась?» «Без меня вы погибнете.» «Мы бы справились.» «Вполне», says the fish, meaning no. He pushes the sheet with the word РЫБА towards her bowl; she reads it for quite some time. «Одна ошибка.» «Где?!» She lets him look for it. There isn't one. «Добро. Спи, душа моя.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": {
+    "t": "Надежда",
+    "en": "Nadezhda"
+   },
+   "arc": "Gosha comes home with a new line in Grandpa's voice: «Надежда моя, скоро!» By lunchtime the whole building knows that Grandpa has another woman and that her name is Nadezhda. Only Grandma mustn't find out. They protect her so tenderly that she starts to wonder who has died.",
+   "blocks": [
+    {
+     "words": [
+      "надежда",
+      "любовь",
+      "чувство",
+      "ах",
+      "эй"
+     ],
+     "ep": {
+      "title": {
+       "t": "Любовь моя!",
+       "en": "My love!"
+      },
+      "set": "kitchen",
+      "cast": [
+       "gosha",
+       "boris",
+       "anya",
+       "baba"
+      ],
+      "beat": "Gosha at the window, in Grandpa's voice, full of feeling: «Ах, Надежда! Любовь моя!» Boris drops his spoon. «Эй! Скажи снова!» «Надежда! Любовь!» «Какая Надежда?» whispers Anya. Grandma comes in with the pancakes; all three begin to praise the pancakes, loudly."
+     }
+    },
+    {
+     "words": [
+      "роман",
+      "встречаться",
+      "модель",
+      "американский",
+      "примерно"
+     ],
+     "ep": {
+      "title": {
+       "t": "Американская модель",
+       "en": "An American model"
+      },
+      "set": "cafe",
+      "cast": [
+       "dima",
+       "sharik",
+       "prodavets"
+      ],
+      "beat": "Council of war in the café. Who is Nadezhda? Dima: they're having an affair. «Возраст?» «Примерно… молодая.» Lena, wiping the table, has heard of somebody who's dating a model. American. Sharik knows nothing about models but thinks it's bound to be Grandpa. When he says that, for once everybody nods."
+     }
+    },
+    {
+     "words": [
+      "особенно",
+      "помогать",
+      "нести",
+      "прекрасный",
+      "садиться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Кто умер?",
+       "en": "Who died?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "anya",
+       "dima"
+      ],
+      "beat": "Everyone is terribly nice to Grandma. She isn't allowed to carry anything, someone brings a cushion, someone says she looks especially lovely today. «Садитесь! Мы сами!» She looks from one to the other, at the flowers, at the cushion. «Кто умер?» «Никто!» all together, half a second too fast."
+     }
+    },
+    {
+     "words": [
+      "называть",
+      "какой-нибудь",
+      "приходить",
+      "брать",
+      "родитель"
+     ],
+     "ep": {
+      "title": {
+       "t": "Какая Надежда?",
+       "en": "What Nadezhda?"
+      },
+      "set": "carinside",
+      "cast": [
+       "mama",
+       "papa"
+      ],
+      "beat": "Mum in the taxi, furious on Grandma's behalf; the phone: Dad. «Когда ты придёшь домой? Я не могу найти…» «А у тебя какая-нибудь Надежда есть?!» «Надежда? Есть. Маленькая. Что телефон где-то тут.» «Ты на нём говоришь!» Pause. «Нашёл.» She laughs, though she doesn't want to."
+     }
+    },
+    {
+     "words": [
+      "существовать",
+      "создание",
+      "небольшой",
+      "быстрый",
+      "насколько"
+     ],
+     "ep": {
+      "title": {
+       "t": "Большая и тяжёлая",
+       "en": "Big and heavy"
+      },
+      "set": "stairwell",
+      "cast": [
+       "misha",
+       "dima",
+       "anya"
+      ],
+      "beat": "They question Misha. «Надежда существует?» «Да.» «Она… здесь?» «Да.» «Какая она? Небольшая?» «Большая. Тяжёлая. Не быстрая.» Dima swallows. «Насколько вы… давно знакомы?» «Месяц. Ей — месяц.» Anya sits down on the stairs. «Прекрасное создание», Misha adds warmly, wiping paint off his paws."
+     }
+    },
+    {
+     "words": [
+      "грудь",
+      "опасный",
+      "вызывать",
+      "умирать",
+      "смерть"
+     ],
+     "ep": {
+      "title": {
+       "t": "Я не умираю!",
+       "en": "I'm not dying!"
+      },
+      "set": "bedroom",
+      "cast": [
+       "baba",
+       "vrach",
+       "boris"
+      ],
+      "beat": "The family has called the doctor in advance, just in case. Grandma was only having a nap. «Где болит? Грудь?» «Не болит!» «Они всегда так говорят», says Boris. «Опасно?» «Для кого?» asks Grandma, reaching for the slipper. «Я не умираю! А вот он сейчас —» The doctor writes: patient very much alive."
+     }
+    },
+    {
+     "words": [
+      "подарок",
+      "судьба",
+      "желать",
+      "старик",
+      "век"
+     ],
+     "ep": {
+      "title": {
+       "t": "Подарок",
+       "en": "A present"
+      },
+      "set": "shop",
+      "cast": [
+       "baba",
+       "prodavets"
+      ],
+      "beat": "Lena puts a loaf in front of Grandma and doesn't take the money: «Подарок.» Lena! In thirty years she has not given away a paper bag. «Держитесь. Такая судьба. Старики — они…» «Какие старики?!» «Желаю вам сил.» Grandma takes the bread like evidence. «Весь дом что-то знает», she says to it on the way out."
+     }
+    },
+    {
+     "words": [
+      "отпустить",
+      "часть",
+      "столько",
+      "мысль",
+      "родиться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Это я",
+       "en": "That's me"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "gosha"
+      ],
+      "beat": "Night. Grandma and the parrot, one lamp. «Говори.» He holds out for nearly four seconds: «Надежда моя! Любовь! Скоро!» She lets go of him. She sits down. It's his voice. «Столько лет», she says, «и никто не спросил, как меня зовут.» Long look at the wall. «Надежда — это я.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": {
+    "t": "Она знает",
+    "en": "She knows"
+   },
+   "arc": "Grandma knows. Not what is being built next door, but for whom. So she decides to know nothing at all and has the best day in a month: she gives the wall her timetable, torments Misha a little, and believes, for the first time in his life, every word Sharik says.",
+   "blocks": [
+    {
+     "words": [
+      "вроде",
+      "захотеть",
+      "образ",
+      "изменение",
+      "несмотря на"
+     ],
+     "ep": {
+      "title": {
+       "t": "Новый образ",
+       "en": "A new look"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris",
+       "anya"
+      ],
+      "beat": "Grandma comes to breakfast singing, with a big red rose. Everyone stops chewing. «Захотела — и всё.» «Вроде не знает», whispers Anya. «Вроде знает», whispers Boris. In spite of everything she butters bread for all of them, then for Grandpa's plate too, and winks at it."
+     }
+    },
+    {
+     "words": [
+      "выходить",
+      "входить",
+      "путь",
+      "практически",
+      "долгий"
+     ],
+     "ep": {
+      "title": {
+       "t": "Путь свободен",
+       "en": "The coast is clear"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "ded",
+       "misha"
+      ],
+      "beat": "Grandma plants herself in front of the wall and speaks to it as if to a deaf person: «Завтра я выхожу в два! Вхожу в пять! Практически весь день никого нет дома!» Cut to the other side: Grandpa writes the times on a plank. «Хорошо, что у неё такой голос», he says. Misha looks at him for a long time and says nothing."
+     }
+    },
+    {
+     "words": [
+      "проект",
+      "установить",
+      "собрать",
+      "название",
+      "процесс"
+     ],
+     "ep": {
+      "title": {
+       "t": "Название",
+       "en": "The name"
+      },
+      "set": "paper",
+      "cast": [
+       "ded",
+       "misha"
+      ],
+      "beat": "Grandpa paints the ship's name on the side (word:НАДЕЖ), letter by letter, out of love very large. Н, А, Д, Е, Ж, and the ship is over. The process stops. «Собрали, установили, а название…» «Надеж», reads Misha. «Красиво.» They look at it with their heads to one side. «Потом», says Grandpa: his answer to everything."
+     }
+    },
+    {
+     "words": [
+      "доказать",
+      "герой",
+      "благодаря",
+      "память",
+      "следить"
+     ],
+     "ep": {
+      "title": {
+       "t": "Герой",
+       "en": "A hero"
+      },
+      "set": "park",
+      "cast": [
+       "sharik",
+       "baba"
+      ],
+      "beat": "Sharik tries once more, without hope: «Дедушка у Миши. Я могу доказать.» Grandma, on the bench: «Знаю.» Silence. «Ты… веришь?» «Ты сказал в первый же день. Благодаря тебе я и смотрю за Мишей.» He opens his mouth and nothing comes out. Then he howls with joy, runs round the park twice and forgets what he said. «Тихо, герой», she says, a finger to her lips."
+     }
+    },
+    {
+     "words": [
+      "суд",
+      "следовать",
+      "действовать",
+      "поступить",
+      "разобраться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ждите",
+       "en": "Please hold"
+      },
+      "set": "kitchen",
+      "cast": [
+       "mama",
+       "prodavets"
+      ],
+      "beat": "Mum phones the house office about the letter: what should one do, what happens if there's no name? A recorded voice: «Ваш звонок очень важен. Ждите.» It sounds tired and strangely like someone they know. «Как нам поступить?» «Следует действовать.» «Как?!» «Следует разобраться.» Then Mum hears a shop bell ring down the line."
+     }
+    },
+    {
+     "words": [
+      "использовать",
+      "передать",
+      "рынок",
+      "база",
+      "иметь"
+     ],
+     "ep": {
+      "title": {
+       "t": "Рынок есть рынок",
+       "en": "A market's a market"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "mysh"
+      ],
+      "beat": "Boris has come to negotiate about the scrap of paper. «Как ты её используешь?» «Сплю.» «Отдай.» «Что я буду иметь?» Cheese? She has cheese. «Рынок есть рынок.» In the end she says what she wants: to sit at the table once. With everybody. As his friend. He goes very quiet: that's expensive."
+     }
+    },
+    {
+     "words": [
+      "запись",
+      "начаться",
+      "остановить",
+      "встретиться",
+      "опыт"
+     ],
+     "ep": {
+      "title": {
+       "t": "Да или нет?",
+       "en": "One word too few"
+      },
+      "set": "street",
+      "cast": [
+       "dima",
+       "anya"
+      ],
+      "beat": "Filming day. Dima, alive, on his feet, without experience. «Начали!» The captain asks: «Вы видели его?» All he has to say is «Да.» He looks at Anya behind the camera, he smiles, and says loudly and clearly: «Нет.» «Остановите запись!» Everyone turns round. (What they do with it, we see on day 27.)"
+     }
+    },
+    {
+     "words": [
+      "когда-нибудь",
+      "желание",
+      "придумать",
+      "становиться",
+      "рождение"
+     ],
+     "ep": {
+      "title": {
+       "t": "День рождения",
+       "en": "Birthday"
+      },
+      "set": "balcony",
+      "cast": [
+       "baba",
+       "ryba"
+      ],
+      "beat": "Evening. Grandma and the fish on the balcony. «Ты знала?» «Знала.» «И молчала?» «Я говорила. Каждый день.» Fair enough. Next week is Grandma's birthday; it's getting cooler; she puts her cardigan round the bowl. «Какое у тебя желание?» «Когда-нибудь — море», says the fish. «У меня тоже», says Надежда."
+     }
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": {
+    "t": "Где выход?",
+    "en": "Where's the exit?"
+   },
+   "arc": "The ship is finished. It's the finest thing Grandpa has ever built, and the door of flat 9 is half as wide. Five days left until summer, until the birthday and until the visit from the house office. In the evening two people stand on either side of one door, and neither of them knocks.",
+   "blocks": [
+    {
+     "words": [
+      "отличный",
+      "выход",
+      "пройти",
+      "оно",
+      "по-моему"
+     ],
+     "ep": {
+      "title": {
+       "t": "Отличный корабль",
+       "en": "An excellent ship"
+      },
+      "set": "paper",
+      "cast": [
+       "ded",
+       "misha"
+      ],
+      "beat": "Finished! Grandpa walks round his ship, Misha has tears in his scarf. «Отличный корабль!» «Отличный.» Pause. Misha looks at the ship. He looks at the door. He measures the ship with his arms, then goes, arms spread, to the door. «По-моему… оно не пройдёт.» «Что — оно?» «Всё.» «Где выход?» says Grandpa. «Вот. Маленький.»"
+     }
+    },
+    {
+     "words": [
+      "рабочий",
+      "снять",
+      "связать",
+      "дядя",
+      "внутри"
+     ],
+     "ep": {
+      "title": {
+       "t": "Снять дверь",
+       "en": "Take the door off"
+      },
+      "set": "stairwell",
+      "cast": [
+       "misha",
+       "ded",
+       "sharik"
+      ],
+      "beat": "They take the door off its hinges and tie up what sticks out. It still doesn't fit. Misha calls his uncle, a builder; the advice is short: it can stay inside. «Внутри?! Это корабль!» Grandma's steps on the stairs: Misha quickly holds the door in the empty frame, by hand, smiling, and Sharik stands in front of it and wags."
+     }
+    },
+    {
+     "words": [
+      "прислать",
+      "отправить",
+      "связь",
+      "сын",
+      "относиться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Не сын, а муж",
+       "en": "He's not my son"
+      },
+      "set": "kitchen",
+      "cast": [
+       "mama",
+       "papa",
+       "baba"
+      ],
+      "beat": "Dad on the phone: he's coming too. He has sent the suitcase ahead; it has arrived somewhere. «Ты не найдёшь дорогу!» «Связь плохая», says Dad, and that's the kettle. «Он как ребёнок», says Grandma. «Он мне не сын, а муж.» «Как ты к нему относишься?» Mum thinks it over, honestly. «С ним… никогда не знаешь, где молоко.»"
+     }
+    },
+    {
+     "words": [
+      "учёный",
+      "показывать",
+      "поддержка",
+      "начало",
+      "глава"
+     ],
+     "ep": {
+      "title": {
+       "t": "Учёный кот",
+       "en": "A learned cat"
+      },
+      "set": "metro",
+      "cast": [
+       "boris",
+       "anya",
+       "dima"
+      ],
+      "beat": "In the metro Boris stops dead in front of a sign. «Вы… хо… д. Выход.» He has read it. By himself. «Там выход!» He shows it to a stranger; then to everyone. Anya and Dima applaud, the whole platform joins in for support. «Учёный кот!» It's only the beginning, he says modestly, and walks through the wrong door."
+     }
+    },
+    {
+     "words": [
+      "перевод",
+      "при",
+      "иной",
+      "область",
+      "прошлый"
+     ],
+     "ep": {
+      "title": {
+       "t": "Перевод",
+       "en": "Translation"
+      },
+      "set": "livingroom",
+      "cast": [
+       "anya",
+       "baba",
+       "dima"
+      ],
+      "beat": "A second letter, in the language of offices. Anya reads: «При иных условиях… в прошлый срок… по области…» «Перевод?» asks Grandma. Dima, who has learned lines like that lying down, translates sentence by sentence: «Они ждали.» «Они больше не ждут.» «Придут в первый день лета. В девять.» «Утра?» says Boris. That's what really shocks him."
+     }
+    },
+    {
+     "words": [
+      "убивать",
+      "исчезнуть",
+      "известный",
+      "судить",
+      "действие"
+     ],
+     "ep": {
+      "title": {
+       "t": "Первое действие",
+       "en": "Act One"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "misha"
+      ],
+      "beat": "The lift is stuck between two floors: inside, Grandma and Misha. She passes the time by telling him the new Captain Orlov, very slowly: a man disappears. A big, good, well-known neighbour is hiding him. «А потом?» whispers Misha. «Потом его судят.» He's sweating. She looks at the ceiling. «Но никого не убивают», she says finally, kindly. «Это же не тот фильм.»"
+     }
+    },
+    {
+     "words": [
+      "приходиться",
+      "прийтись",
+      "заняться",
+      "течение",
+      "называться"
+     ],
+     "ep": {
+      "title": {
+       "t": "Мой план",
+       "en": "My plan"
+      },
+      "set": "kitchen",
+      "cast": [
+       "anya",
+       "mama",
+       "dima"
+      ],
+      "beat": "Anya has a plan for the birthday, fourteen points. In the course of one day: get Grandma out, get a ship out, get Grandpa in. «Как это называется?» asks Mum. «План.» «Это называется — всем придётся бежать.» Boris is responsible for the milk. Under point fourteen Anya has written: «Всё хорошо.» Mum takes the pen and adds: «Честно.»"
+     }
+    },
+    {
+     "words": [
+      "спасти",
+      "привести",
+      "отправиться",
+      "курс",
+      "почувствовать"
+     ],
+     "ep": {
+      "title": {
+       "t": "У двери",
+       "en": "At the door"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "baba"
+      ],
+      "beat": "Night. Grandpa on the landing, in front of flat 8. He raises his hand to knock. Cut inside: Grandma, her hand on the door handle. Both can feel that someone's there. «Курс — домой», he whispers, and doesn't knock. «Скоро отправимся», she says to the door, very softly, and doesn't open it. The light on the stairs goes out by itself."
+     }
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": {
+    "t": "Она не проходит",
+    "en": "It won't go through"
+   },
+   "arc": "The ship gets stuck in the doorway, and Grandpa is on the wrong side of it. He is found by the one person who has never found anything. By evening the whole family has seen the ship and sworn not to breathe a word to Grandma, who is laying the table for all of them.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Раз, два, взяли",
+       "en": "One, two, heave"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "misha",
+       "sharik"
+      ],
+      "beat": "Five in the morning. The ship sideways, the ship upright, the ship with Sharik in it. Then it sticks: it can't go forwards and it can't go back. Misha is inside, Grandpa is outside on the landing. «Миша, открой!» «Она и есть дверь!» And across the landing a key turns in the lock of flat 8."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Ещё один сосед",
+       "en": "Another neighbour"
+      },
+      "set": "stairwell",
+      "cast": [
+       "baba",
+       "ded"
+      ],
+      "beat": "Grandma comes out with the rubbish. Grandpa holds up a newspaper, upside down; his beard sticks out on both sides. She looks at the boots she bought him. «Доброе утро. Вы к кому?» «Я… новый сосед.» «Рада.» They talk like strangers, and neither gives in: has he got a wife? «Есть.» «Хорошая?» «Самая.» «Ждёт?» «Надеюсь.» «Тогда идите домой, сосед», says she, and takes out the rubbish with a very straight back."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Вы дедушка?",
+       "en": "Are you Grandpa?"
+      },
+      "set": "bedroom",
+      "cast": [
+       "dima",
+       "ded"
+      ],
+      "beat": "Dima, coming home with bread, finds an old man with a newspaper in the lift and hides him at his place, among thirty loaves. «Вы дедушка?» «Нет.» «Я всю жизнь играл мёртвых. Я вижу, когда человек играет.» Grandpa looks round: «Ты не ешь хлеб. Для кого он?» Now it's Dima who lies badly. «Скажи ей», says Grandpa. «Я тоже всё говорю «потом».»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Папа ищет молоко",
+       "en": "Dad looks for the milk"
+      },
+      "set": "paper",
+      "cast": [
+       "papa",
+       "misha",
+       "ded"
+      ],
+      "beat": "Dad arrives from the station, reads the number on the door wrongly, crawls under a ship and stands in Misha's flat. «Здравствуйте, папа», he says to Grandpa, who has just climbed back in through the balcony. «Где у вас молоко?» He drinks it, says thank you, and leaves. It doesn't strike him that anything was odd. Misha and Grandpa don't move for a full minute."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Дедушка? Он там",
+       "en": "Grandpa? He's over there"
+      },
+      "set": "kitchen",
+      "cast": [
+       "papa",
+       "mama",
+       "anya"
+      ],
+      "beat": "Lunch. Dad eats with a good appetite. «А папа почему не с нами?» «Чей папа?» «Твой. Он там, у Миши. Пьёт чай. У них там… большой такой…» A spoon falls. Mum, slowly: «Мы искали его месяц.» «А», says Dad. «А я молоко искал.» He is kissed by everyone at once and has no idea why."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Всем молчать",
+       "en": "Not a word"
+      },
+      "set": "bathroom",
+      "cast": [
+       "mama",
+       "dima",
+       "boris",
+       "baba"
+      ],
+      "beat": "Family council, all of them in the bathtub, so that Grandma won't hear. Everyone swears: not a word to her. She must suspect nothing. Knock at the door: «Что вы там делаете?» «Поём!» They have to sing. She listens outside, leaning on the door frame, eating an apple, and corrects one wrong note."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Где ты был?",
+       "en": "Where have you been?"
+      },
+      "set": "paper",
+      "cast": [
+       "anya",
+       "ded",
+       "mama"
+      ],
+      "beat": "Anya in front of the ship, in front of her grandfather. «Где ты был?» «В магазине», says he, out of habit. Then nobody can speak. Mum hits him with a towel, three times, and then holds on to him with both arms. «Папа. Месяц!» «Очередь», he says into her hair. Anya walks round the ship with one hand on the wood and reads the side: «Надеж…»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Все там",
+       "en": "They're all over there"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris"
+      ],
+      "beat": "Grandma alone in the kitchen, laying the table for eleven. Through the wall: laughter, all her people, and his. She stops, a plate in her hand, and listens and smiles. Only Boris has stayed with her. He's bursting with it: «Бабушка… я кое-что…» «Ешь, Борис.» «Но я должен…» «Я знаю. Ешь.» He looks at her for a long time. Then he moves his chair up close to hers."
+     }
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": {
+    "t": "Одно слово",
+    "en": "One word"
+   },
+   "arc": "If not through the door, then through the window: Lena knows a man with a crane, and she knows everything else as well. In the evening the whole house watches Dima speak his one word on television. It's the wrong word, and it's perfect.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Через окно",
+       "en": "Through the window"
+      },
+      "set": "paper",
+      "cast": [
+       "boris",
+       "ded",
+       "misha"
+      ],
+      "beat": "Boris takes over the technical side. He measures the window with himself: he fits. «Кот проходит — корабль пройдёт!» Grandpa counts on a plank: the cat is one, the ship is six. «Но окно больше двери», says Misha. Everybody looks at the window. It's the third floor. «Вниз — это легко», says Boris with authority. «Я был на дереве.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Лена всё знает",
+       "en": "Lena knows it all"
+      },
+      "set": "shop",
+      "cast": [
+       "prodavets",
+       "anya",
+       "misha"
+      ],
+      "beat": "Anya and Misha need a crane, discreetly. Lena doesn't look up from the till: «Для корабля?» «…Откуда вы знаете?» Two loaves a day, forty metres of rope, white paint, one lemon. «Я считаю. Это моя работа.» Her cousin has a crane. Her price: a place on the ship, and no more «Хлеб!» at night. «Согласны», says Misha before Anya has even opened her mouth."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Гоша, молчи!",
+       "en": "Gosha, hush!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "gosha",
+       "sharik",
+       "baba"
+      ],
+      "beat": "Gosha knows too much, so Sharik has to keep him quiet until tomorrow. Bread in the beak helps for a minute. Then he swells up and bursts, and out comes the whole series in everybody's voices: «Кто это? — Я в очереди! — Ни слова! — Он мёртвый! — Надежда моя! — Не пройдёт!» Grandma, knitting: «Хорошо поёт.» Sharik lies down flat on the floor."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Миша — жена",
+       "en": "Misha plays the wife"
+      },
+      "set": "paper",
+      "cast": [
+       "ded",
+       "misha"
+      ],
+      "beat": "Grandpa rehearses what he'll say to his wife tomorrow. Misha has to play her, with a broom. «Где ты был?!» he roars, too well. Grandpa forgets every word. Second attempt: «Я построил тебе…» «А хлеб?» asks Misha, in her voice. Grandpa goes pale: the bread! He went out for bread, and he can't come home without it."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Я не смотрю",
+       "en": "I'm not watching"
+      },
+      "set": "bathroom",
+      "cast": [
+       "dima",
+       "boris"
+      ],
+      "beat": "Ten minutes to go. Dima has locked himself in the bathroom: he said the wrong word, he'll have been cut out, he'll never play a living man again. Boris sits on the edge of the bath: «Я прочитал одно слово: «выход». Знаешь, сколько я ждал?» «Сколько?» «Всю жизнь. И пошёл не туда.» They sit. From the living room everyone shouts: «Дима!!»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Все смотрят",
+       "en": "Everyone's watching"
+      },
+      "set": "livingroom",
+      "cast": [
+       "baba",
+       "anya",
+       "dima"
+      ],
+      "beat": "Everyone in front of the TV. We only see their faces. The captain's voice: «Вы видели его?» The pause goes on for ever. And then Dima's voice, quiet, with a smile that hides something: «Нет.» Nobody breathes. Grandma leans forward: «Он видел! Он всё знает! Вот это роль…» She has looked at everyone in the room in turn while saying it."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Да",
+       "en": "Yes"
+      },
+      "set": "balcony",
+      "cast": [
+       "anya",
+       "dima"
+      ],
+      "beat": "On the balcony afterwards. The phone keeps buzzing, he doesn't look at it. «Дима, у тебя дома много хлеба.» «Да.» «Ты хочешь мне что-то сказать?» «Да.» «Это долго?» «Нет. То есть да.» «Тогда я спрошу, а ты…» «Да», says Dima, before she has asked. This time it's the right word. Behind the glass seven faces duck at once."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Мышь слушает",
+       "en": "Bedtime for a mouse"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "mysh"
+      ],
+      "beat": "Night. Boris reads the mouse a bedtime story, a whole page: slowly, with one finger, with mistakes that improve it. She's lying under her piece of paper. «И они жили… долго…» She pulls the paper up to her chin. «Там, на бумаге», he asks, «какое слово?» «Маленькое.» She thinks about it. «Приду, когда надо. И сяду за стол.» «Сядешь», says Boris."
+     }
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": {
+    "t": "Вот хлеб",
+    "en": "Here's the bread"
+   },
+   "arc": "The plan, all fourteen points of it: Mum gets Grandma out of the house, the ship goes out of the window, Grandpa comes in through the door. The ship hangs in the air over the taxi, and Grandma admires her fingernails. But Grandpa is not where he should be; he's standing in a queue. A real one.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Поехали, мама",
+       "en": "Let's go, Mum"
+      },
+      "set": "carinside",
+      "cast": [
+       "mama",
+       "baba"
+      ],
+      "beat": "Mum has to keep Grandma away until five and is terribly casual about it. «Просто так. Небо… Солнце.» «Хорошо», says Grandma. «Долго?» «До пяти.» «А почему до пяти?» «Просто!» Grandma settles back and fastens her seat belt. «Тогда вот туда!» She directs her daughter round the town like a taxi, and for once she enjoys the traffic jams."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Вниз!",
+       "en": "Down!"
+      },
+      "set": "street",
+      "cast": [
+       "boris",
+       "misha",
+       "sharik"
+      ],
+      "beat": "Below in the yard: Boris with a whistle. Up above: a ship half out of a window. «Вниз! Не так вниз!» Misha holds the rope, Misha dozes off, the ship drops a storey, Misha wakes up. Sharik barks when it's going well and when it isn't. Boris shouts orders until he notices that he's standing exactly underneath."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Мне нужно домой",
+       "en": "I need to go home"
+      },
+      "set": "carinside",
+      "cast": [
+       "baba",
+       "mama"
+      ],
+      "beat": "Half past three. Grandma wants to go home: she has forgotten her glasses. They're on her nose. She has forgotten the soup. There's no soup. «Мама, ещё рано!» «Для чего рано?» Mum steers in a panic through the same street for the fourth time. «Дочь», says Grandma gently, «я тоже так делала. С твоим отцом.» Mum turns off the engine. «…Ты знаешь?» «Что знаю?» says Grandma."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Не смотри!",
+       "en": "Don't look up"
+      },
+      "set": "street",
+      "cast": [
+       "baba",
+       "anya",
+       "mama"
+      ],
+      "beat": "The taxi turns into the yard; right above it, on a rope, sways a ship. Anya throws herself in front of the windscreen: «Бабушка! Посмотри вниз! Какая… земля!» Everyone points somewhere else. A shadow in the shape of a boat passes slowly over Grandma's face. She studies her fingernails. «Да», she says. «Красивая сегодня земля.» A drop of paint lands on her sleeve; she covers it with her hand."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "А где дедушка?",
+       "en": "And where's Grandpa?"
+      },
+      "set": "street",
+      "cast": [
+       "misha",
+       "anya",
+       "dima"
+      ],
+      "beat": "The ship is on the ground! It's standing on Lena's flower bed, but it's standing. They hug. «Теперь дедушка: в пять, дверь, подарок.» Silence. «Миша. Где дедушка?» Misha turns to the side, turns round, looks into the ship. He remembers: «Он пошёл… за хлебом.» All three close their eyes."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Кто последний?",
+       "en": "Who's last?"
+      },
+      "set": "shop",
+      "cast": [
+       "ded",
+       "vrach",
+       "prodavets"
+      ],
+      "beat": "A real queue, the longest of the year: the ship has drawn the whole district. Grandpa at the very end, in his best shirt, five to five. «Мне только хлеб!» «Всем только хлеб», says the doctor with three cakes. «Я уже месяц стою в этой очереди!» That's the first time he has told the truth, and nobody lets him through. Lena, over all their heads, throws him a loaf."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Кто там?",
+       "en": "Who's there?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "baba"
+      ],
+      "beat": "Five o'clock and a bit. He rings. «Кто там?» «Я.» «Кто — я?» «Я, Надя.» The door stays shut for a breath. Then it opens. His cap in one hand, the loaf in the other; everything he rehearsed is gone. «Вот», says Grandpa. «Хлеб.» She takes it, presses the crust, listens to it. «Ну, входи», she says."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Очередь",
+       "en": "The queue"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "baba"
+      ],
+      "beat": "She puts the soup in front of him, on the plate that's been waiting there for a month. He eats. She watches him eat. «Долго», she says. «Очередь.» «Большая?» «Очень.» She nods. She takes his hand, turns it over: paint, splinters, a blue thumb. She says nothing and doesn't let go of it. On the other side of the wall nine ears against nine glasses; Boris is crying into his."
+     }
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": {
+    "t": "Корабль «Надежда»",
+    "en": "The good ship Nadezhda"
+   },
+   "arc": "Grandma's birthday, the last day of spring. She has to look surprised, and she's a terrible actress. The ship travels by metro, floats, and then doesn't quite; and it turns out that there's only one born captain in the family. When they come home at night, happy and soaked, there's a sheet of paper stuck to the door.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Она ничего не знает",
+       "en": "She has no idea"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris",
+       "anya",
+       "ryba"
+      ],
+      "beat": "Grandma practises her surprised face in the back of a spoon: too much; too little. Then they all come in on tiptoe, with ribbons behind their backs, and nobody says anything. «Идём во двор», says Anya. «Просто так.» «Зачем? Что там? Я ничего не знаю!» says Grandma, far too quickly. Boris studies her: «Она плохо играет», he tells the fish. «Хуже, чем Дима мёртвый.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Кто такая Надеж?",
+       "en": "Who's Nadezh?"
+      },
+      "set": "street",
+      "cast": [
+       "baba",
+       "ded",
+       "misha"
+      ],
+      "beat": "Eyes closed, three steps, eyes open: a ship, with ribbons, in the middle of the yard. All that practice was unnecessary; she forgets to act. She walks along it to the end of the name. «А кто такая Надеж?» «Корабль закончился», says Grandpa. Two letters are missing, and there's no more ship. So she paints them on what stands next to it: on Misha (word:ДА). НАДЕЖ-ДА. «Теперь правильно.» For the rest of the day the bear walks around as one big YES."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "С кораблём нельзя",
+       "en": "No ships allowed"
+      },
+      "set": "metro",
+      "cast": [
+       "misha",
+       "ded",
+       "prodavets"
+      ],
+      "beat": "How do you get a ship to the river? By metro. At the barrier, in uniform: Lena. «Вы и тут?» «И тут. С кораблём нельзя.» «А с котом?» «С котом можно.» «А кот — внутри корабля?» Lena looks through her rules, for a long time and with respect. There's nothing about that. She stamps one ticket: «Кот. Большой.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Кто капитан?",
+       "en": "Who's the captain?"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "boris",
+       "papa",
+       "ryba"
+      ],
+      "beat": "On the riverbank (set beach). One captain's hat, three heads. Grandpa built the ship. Boris has experience of government. Dad has only picked the hat up to look underneath it for his phone. They argue over who commands; the hat gets wet; and nobody notices that the ship has already set off a little by itself, with the fish on board."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Вода внутри",
+       "en": "Water inside"
+      },
+      "set": "beach",
+      "cast": [
+       "ryba",
+       "boris",
+       "misha"
+      ],
+      "beat": "It floats! Everyone's in, last of all Misha. Now it floats less. «Внутри вода», reports Boris. «Много?» «Мои ноги её уже знают.» General panic, cups, pans, cries. One voice, not loud at all: «Спокойно.» They fall silent. They're listening to her. «Воду я знаю», says the fish. «Миша — в центр. Борис — молчать.» Boris hands her the captain's hat, without being asked."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Это море",
+       "en": "This is the sea"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "baba"
+      ],
+      "beat": "Evening. They have come as far as the next bend and run aground on the sand. The two of them, feet in the water, bread in their hands. «Я обещал тебе море», says Grandpa. «Это река.» She looks out for a long time; the sun sits on the water. «Это море», she decides. He starts to say something. «Молчи, капитан», says Надежда. He is silent. It's the best thing he has said all month."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Мама поёт",
+       "en": "Mum sings"
+      },
+      "set": "beach",
+      "cast": [
+       "mama",
+       "papa",
+       "anya"
+      ],
+      "beat": "Night, a fire on the bank. Someone says: a song would be nice now. Nobody can. Then Mum begins, quite softly, the one from the taxi; and she can. Gosha opens his beak, and for the first time in his life closes it again. Dad looks at her the whole time. «Нашёл», he says at the end. «Телефон?» «Нет.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Завтра в девять",
+       "en": "Tomorrow at nine"
+      },
+      "set": "stairwell",
+      "cast": [
+       "boris",
+       "anya",
+       "sharik"
+      ],
+      "beat": "They come up the stairs tired, wet and singing. On the door of flat 8 there's a sheet of paper. Anya already puts out her hand to read it; Boris is quicker. He reads it himself, aloud, without his finger: «Завтра. В девять. Хозяин квартиры — где?» Nobody claps this time. The light on the stairs goes out."
+     }
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": {
+    "t": "Это мой дом",
+    "en": "This is my house"
+   },
+   "arc": "The first day of summer, nine o'clock: the state is coming, and it wants the name of the owner. Everyone is ready to be it, until they hear why. Then the mouse comes to the table, Boris reads a word aloud, and what somebody said quite calmly on the first day turns out to be true.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Хозяин — я",
+       "en": "The owner is me"
+      },
+      "set": "kitchen",
+      "cast": [
+       "baba",
+       "boris",
+       "mama"
+      ],
+      "beat": "Half past eight. Everyone has dressed up as the owner. Grandma has the photo from forty years ago, Mum the marks on the door frame, Boris the crown and a chair with his hair on it. They practise on each other: «Это мой дом.» «Нет, мой!» The fish: «Это мой дом.» «Да, да, Рыба, твой», they say, all of them, in passing. She looks into the camera, exactly as on day 1."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Вы и здесь?",
+       "en": "You're here too?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "prodavets",
+       "anya",
+       "baba"
+      ],
+      "beat": "Nine o'clock sharp. The state is standing at the door, with a folder and a very straight back: Lena. «Вы и здесь?!» «И здесь. Утром магазин, вечером банк. А в первый день месяца я — государство.» She doesn't know anyone here; she's on duty. «Кто хозяин квартиры?» «Я!» say five voices. She writes down: five."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Кто платит?",
+       "en": "Who's paying?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "prodavets",
+       "boris",
+       "ded",
+       "baba",
+       "mama"
+      ],
+      "beat": "«Отлично», says Lena. «Хозяин платит за воду. За много лет.» She unrolls the bill; it reaches to the kitchen. Very quiet. «Это же… твой дом», says Grandpa to Grandma. «Мой? Я тут просто живу!» «Я вообще гость», says Mum. Boris, putting the crown under the sofa: «Я кот. Какой дом? Я кот!» «А имя в документе?» asks Lena. Everyone looks at the hole."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Мой друг",
+       "en": "My friend"
+      },
+      "set": "kitchen",
+      "cast": [
+       "mysh",
+       "boris",
+       "baba",
+       "sharik"
+      ],
+      "beat": "A tiny procession across the floor: the mouse, dragging a scrap of paper behind her. Sharik gets up. Grandma reaches for the broom. And Boris stands in front of her, with his whole big belly: «Стойте. Это… мой друг.» «Мышь?!» «Давно. Много лет. Да, мы играли. Да, враги — это для вас.» He pulls out his own chair. «Садись», he says. She sits at the table, with everybody."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Борис читает",
+       "en": "Boris reads"
+      },
+      "set": "kitchen",
+      "cast": [
+       "boris",
+       "ryba",
+       "prodavets",
+       "anya"
+      ],
+      "beat": "The scrap fits the hole. Anya wants to read it. «Нет», says Boris. «Я сам.» He takes the page. No finger. «Хозяин… хозяйка квартиры номер восемь…» He stops. He looks at the word that he wrote a hundred times, one night, next to an empty place on the shelf. He looks up. «Рыба», he reads. For a very long time nobody says anything. «Я говорила», says the fish."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Почему Рыба",
+       "en": "Why the fish"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ded",
+       "ryba",
+       "prodavets"
+      ],
+      "beat": "Grandpa remembers now: the office wanted someone who is always at home, reads what she signs and never shouts. «Кто у нас такой? Только она.» And the bill? The fish asks for a cup. From the bottom of her bowl she brings up coin after coin: for twenty years everyone has been throwing one in and making a wish. Lena counts; it comes out exactly. «До свидания», says the state. «Хлеб с восьми», says Lena, and goes to work."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "А я?",
+       "en": "And me?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ryba",
+       "boris",
+       "anya"
+      ],
+      "beat": "It's her flat now, officially. One after another they come up to the bowl and ask, terribly politely: «Можно?» «Можно.» «Можно?» «Ноги чистые? Можно.» Suitcases are pushed back under the beds. Last of all Boris, with his cushion under his arm, without looking at her: «А… я?» She takes her time: thirty days of it. «Ты кот.» He looks into the side of the bowl, at himself. «…Да», he says. «Кот. Твой.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Тук-тук",
+       "en": "Knock knock"
+      },
+      "set": "bedroom",
+      "cast": [
+       "anya",
+       "boris",
+       "ryba"
+      ],
+      "beat": "Night. Anya and Boris on the same bed, the fish next to them, as on the first night. «Наш дом», says Anya. «Наш», says Boris. The fish lets it pass. Everyone's here: Grandpa is asleep in his own bed, Misha on the floor, the ship's in the river. Then, behind the wall: тук-тук. They look at each other. They count: all here. «Кто это там?» Slowly, both turn to the fish; and this time they wait for what she'll say. She looks into the camera. «Спать.» Тук-тук."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+"0": {
+"gender": "woman",
+"f0": 187,
+"spread": 69,
+"sec": 24.0
+},
+"1": {
+"gender": "woman",
+"f0": 204,
+"spread": 121,
+"sec": 22.6
+},
+"2": {
+"gender": "woman",
+"f0": 178,
+"spread": 86,
+"sec": 24.7
+},
+"3": {
+"gender": "woman",
+"f0": 195,
+"spread": 64,
+"sec": 21.0
+},
+"4": {
+"gender": "woman",
+"f0": 164,
+"spread": 45,
+"sec": 23.2
+},
+"5": {
+"gender": "man",
+"f0": 129,
+"spread": 70,
+"sec": 24.0
+},
+"6": {
+"gender": "man",
+"f0": 92,
+"spread": 37,
+"sec": 23.4
+},
+"7": {
+"gender": "man",
+"f0": 103,
+"spread": 40,
+"sec": 20.6
+},
+"8": {
+"gender": "man",
+"f0": 124,
+"spread": 37,
+"sec": 22.5
+},
+"9": {
+"gender": "man",
+"f0": 88,
+"spread": 32,
+"sec": 23.9
+}
+}

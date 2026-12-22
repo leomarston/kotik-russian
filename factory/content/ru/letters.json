@@ -1,0 +1,272 @@
+{
+ "1": [
+  {
+   "up": "А",
+   "lo": "а",
+   "snd": "a, like in “father”",
+   "w": "бана́н",
+   "en": "banana",
+   "pic": "banana"
+  },
+  {
+   "up": "М",
+   "lo": "м",
+   "snd": "m, like in “mum”",
+   "w": "мост",
+   "en": "bridge",
+   "pic": "bridge"
+  },
+  {
+   "up": "К",
+   "lo": "к",
+   "snd": "k, like in “key”",
+   "w": "ко́фе",
+   "en": "coffee",
+   "pic": "coffee"
+  },
+  {
+   "up": "Т",
+   "lo": "т",
+   "snd": "t, like in “tea”",
+   "w": "торт",
+   "en": "cake",
+   "pic": "cake"
+  },
+  {
+   "up": "О",
+   "lo": "о",
+   "snd": "o, like in “more”",
+   "w": "дом",
+   "en": "house",
+   "pic": "house"
+  },
+  {
+   "up": "Е",
+   "lo": "е",
+   "snd": "ye, like in “yes”",
+   "w": "ель",
+   "en": "fir tree",
+   "pic": "fir"
+  },
+  {
+   "up": "С",
+   "lo": "с",
+   "snd": "s, not k",
+   "w": "сок",
+   "en": "juice",
+   "pic": "juice"
+  },
+  {
+   "up": "Р",
+   "lo": "р",
+   "snd": "a rolled r, not p",
+   "w": "рука́",
+   "en": "hand",
+   "pic": "hand"
+  },
+  {
+   "up": "Н",
+   "lo": "н",
+   "snd": "n, not h",
+   "w": "нос",
+   "en": "nose",
+   "pic": "nose"
+  },
+  {
+   "up": "В",
+   "lo": "в",
+   "snd": "v, not b",
+   "w": "вода́",
+   "en": "water",
+   "pic": "water"
+  },
+  {
+   "up": "У",
+   "lo": "у",
+   "snd": "oo, like in “moon”",
+   "w": "у́тка",
+   "en": "duck",
+   "pic": "duck"
+  },
+  {
+   "up": "Х",
+   "lo": "х",
+   "snd": "a rough h, like in “loch”",
+   "w": "хлеб",
+   "en": "bread",
+   "pic": "bread"
+  }
+ ],
+ "2": [
+  {
+   "up": "Б",
+   "lo": "б",
+   "snd": "b, like in “bed”",
+   "w": "буты́лка",
+   "en": "bottle",
+   "pic": "bottle"
+  },
+  {
+   "up": "Г",
+   "lo": "г",
+   "snd": "g, like in “go”",
+   "w": "гриб",
+   "en": "mushroom",
+   "pic": "mushroom"
+  },
+  {
+   "up": "Д",
+   "lo": "д",
+   "snd": "d, like in “day”",
+   "w": "дверь",
+   "en": "door",
+   "pic": "door"
+  },
+  {
+   "up": "З",
+   "lo": "з",
+   "snd": "z, like in “zoo”",
+   "w": "зонт",
+   "en": "umbrella",
+   "pic": "umbrella"
+  },
+  {
+   "up": "И",
+   "lo": "и",
+   "snd": "ee, like in “see”",
+   "w": "кни́га",
+   "en": "book",
+   "pic": "book"
+  },
+  {
+   "up": "Й",
+   "lo": "й",
+   "snd": "a short y, like in “boy”",
+   "w": "чай",
+   "en": "tea",
+   "pic": "tea"
+  },
+  {
+   "up": "Л",
+   "lo": "л",
+   "snd": "l, like in “lamp”",
+   "w": "ла́мпа",
+   "en": "lamp",
+   "pic": "lamp"
+  },
+  {
+   "up": "П",
+   "lo": "п",
+   "snd": "p, like in “pen”",
+   "w": "пи́цца",
+   "en": "pizza",
+   "pic": "pizza"
+  },
+  {
+   "up": "Ф",
+   "lo": "ф",
+   "snd": "f, like in “fox”",
+   "w": "шарф",
+   "en": "scarf",
+   "pic": "scarf"
+  },
+  {
+   "up": "Э",
+   "lo": "э",
+   "snd": "e, like in “met”",
+   "w": "э́то",
+   "en": "this is",
+   "pic": null
+  },
+  {
+   "up": "Я",
+   "lo": "я",
+   "snd": "ya, like in “yard”",
+   "w": "я́блоко",
+   "en": "apple",
+   "pic": "apple"
+  }
+ ],
+ "3": [
+  {
+   "up": "Ж",
+   "lo": "ж",
+   "snd": "zh, like the s in “pleasure”",
+   "w": "ёж",
+   "en": "hedgehog",
+   "pic": "hedgehog"
+  },
+  {
+   "up": "Ц",
+   "lo": "ц",
+   "snd": "ts, like in “cats”",
+   "w": "цвето́к",
+   "en": "flower",
+   "pic": "flower"
+  },
+  {
+   "up": "Ч",
+   "lo": "ч",
+   "snd": "ch, like in “cheese”",
+   "w": "часы́",
+   "en": "clock",
+   "pic": "clock"
+  },
+  {
+   "up": "Ш",
+   "lo": "ш",
+   "snd": "sh, like in “shop”",
+   "w": "ша́пка",
+   "en": "hat",
+   "pic": "hat"
+  },
+  {
+   "up": "Щ",
+   "lo": "щ",
+   "snd": "a long soft sh",
+   "w": "борщ",
+   "en": "borscht",
+   "pic": "borscht"
+  },
+  {
+   "up": "Ы",
+   "lo": "ы",
+   "snd": "i, said far back in the mouth",
+   "w": "сыр",
+   "en": "cheese",
+   "pic": "cheese"
+  },
+  {
+   "up": "Ю",
+   "lo": "ю",
+   "snd": "yu, like in “you”",
+   "w": "ю́бка",
+   "en": "skirt",
+   "pic": "skirt"
+  },
+  {
+   "up": "Ё",
+   "lo": "ё",
+   "snd": "yo, like in “yoga”, always stressed",
+   "w": "мёд",
+   "en": "honey",
+   "pic": "honey"
+  },
+  {
+   "up": "Ь",
+   "lo": "ь",
+   "snd": "no sound: makes the letter before it soft",
+   "w": "соль",
+   "en": "salt",
+   "pic": "salt"
+  },
+  {
+   "up": "Ъ",
+   "lo": "ъ",
+   "snd": "no sound: a tiny pause",
+   "w": "подъе́зд",
+   "en": "entrance to a building",
+   "pic": null
+  }
+ ]
+}

@@ -1,8 +1,0 @@
-Миша: Привет, вы дома?	Hi, are you guys home?
-Лёша: Мы дома. А ты где?	We're home. Where are you?
-Миша: Я у вас. Ну, не в доме, у дома.	I'm at yours. Well, not inside, outside the house.
-Лёша: Как это у нас?	What do you mean, at ours?
-Миша: Да так. Мне идти или нет?	Just am. Should I come in or not?
-Лёша: Да, но мама с папой тоже дома.	Yeah, but Mom and Dad are home too.
-Миша: Ну и что, я их знаю.	So what, I know them.
-Лёша: Они тебя тоже знают. Ну, иди.	They know you too. Well, come on in.

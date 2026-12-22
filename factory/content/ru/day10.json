@@ -1,0 +1,4016 @@
+{
+ "n": 10,
+ "blocks": [
+  {
+   "words": [
+    {
+     "id": "знак",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "boris": "L",
+       "sharik": "R"
+      },
+      "props": [
+       "danger@C*1.2"
+      ],
+      "say": [
+       {
+        "who": "boris",
+        "t": "Стой. Тут знак.",
+        "en": "Stop. There's a sign.",
+        "do": [
+         "look boris danger",
+         "gest boris point",
+         "mood boris scared",
+         "mood sharik happy"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "Красивый!",
+        "en": "It's pretty!",
+        "do": [
+         "look sharik danger",
+         "mood sharik love"
+        ],
+        "after": [
+         "exit sharik right",
+         "sfx crash",
+         "jump boris",
+         "mood boris scared",
+         "look boris right"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Это хороший знак.",
+       "That's a good sign."
+      ],
+      [
+       "Он сделал мне знак молчать.",
+       "He signalled to me to keep quiet."
+      ],
+      [
+       "Это знак, что пора́ домой.",
+       "It's a sign that it's time to go home."
+      ]
+     ]
+    },
+    {
+     "id": "надеяться",
+     "clip": {
+      "set": "forest",
+      "time": "evening",
+      "cast": {
+       "anya": "L",
+       "dima": "R"
+      },
+      "say": [
+       {
+        "who": "anya",
+        "t": "Вы знаете, где мы?",
+        "en": "Do you know where we are?",
+        "do": [
+         "hold dima map",
+         "mood dima thinking",
+         "look dima down",
+         "mood anya scared",
+         "look anya dima"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "Надеюсь.",
+        "en": "I hope so.",
+        "do": [
+         "cam dima mid",
+         "look dima cam",
+         "mood dima scared",
+         "fx sweat dima"
+        ],
+        "after": [
+         "look dima down"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Надеюсь, это не очень далеко.",
+       "I hope it's not too far."
+      ],
+      [
+       "Я тоже надеюсь найти работу.",
+       "I'm hoping to find a job too."
+      ],
+      [
+       "Надеюсь, завтра будет солнце.",
+       "I hope it'll be sunny tomorrow."
+      ]
+     ]
+    },
+    {
+     "id": "кто-нибудь",
+     "clip": {
+      "set": "livingroom",
+      "time": "day",
+      "cast": {
+       "baba": "L",
+       "boris": "C",
+       "sharik": "R"
+      },
+      "say": [
+       {
+        "who": "baba",
+        "t": "Кто-нибудь мне поможет?",
+        "en": "Is anyone going to help me?",
+        "do": [
+         "hold baba broom",
+         "look boris baba",
+         "look sharik baba",
+         "mood baba neutral"
+        ],
+        "after": [
+         "exit sharik right",
+         "mood boris sleepy",
+         "sleep boris",
+         "fx zzz boris"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Я сплю.",
+        "en": "I'm asleep.",
+        "do": [
+         "cam wide",
+         "mood baba angry",
+         "look baba boris"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Кто-нибудь знает, где ключ?",
+       "Does anyone know where the key is?"
+      ],
+      [
+       "А кто-нибудь другой может?",
+       "Can't someone else do it?"
+      ],
+      [
+       "Вы кого́-нибудь ждёте?",
+       "Are you waiting for anyone?"
+      ]
+     ]
+    },
+    {
+     "id": "казаться",
+     "clip": {
+      "set": "park",
+      "time": "night",
+      "cast": {
+       "boris": "C",
+       "misha": "R"
+      },
+      "say": [
+       {
+        "who": "misha",
+        "t": "Мне кажется, за на́ми кто-то идёт.",
+        "en": "I think someone's following us.",
+        "do": [
+         "mood misha scared",
+         "look misha left",
+         "fx sweat misha",
+         "mood boris smug"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Тебе кажется.",
+        "en": "You're imagining it.",
+        "do": [
+         "look boris misha",
+         "mood boris smug"
+        ],
+        "after": [
+         "prop d=duck@L*.9 slide",
+         "look misha d",
+         "look boris d",
+         "jump boris",
+         "jump misha",
+         "mood boris scared",
+         "fx exclaim boris"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Мне кажется, он где-то рядом.",
+       "I think he's somewhere near."
+      ],
+      [
+       "Кажется, я потерял деньги.",
+       "I think I've lost my money."
+      ],
+      [
+       "Кажется, море там.",
+       "I think the sea's that way."
+      ]
+     ]
+    },
+    {
+     "id": "то",
+     "clip": {
+      "set": "shop",
+      "time": "day",
+      "cast": {
+       "baba": "L",
+       "prodavets": "R"
+      },
+      "say": [
+       {
+        "who": "baba",
+        "t": "Не то.",
+        "en": "That's not it.",
+        "do": [
+         "hold prodavets hat",
+         "mood baba thinking",
+         "look baba prodavets",
+         "mood prodavets neutral",
+         "no baba"
+        ],
+        "after": [
+         "hold prodavets emptypan",
+         "sfx pop"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Опять не то.",
+        "en": "That's not it either.",
+        "do": [
+         "no baba",
+         "mood baba angry",
+         "mood prodavets sleepy"
+        ],
+        "after": [
+         "hold prodavets basket",
+         "sfx pop"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Вот! То, что надо.",
+        "en": "There! That's just what I need.",
+        "do": [
+         "mood baba love",
+         "gest baba clap",
+         "cam wide"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Это то, что я искала.",
+       "That's what I was looking for."
+      ],
+      [
+       "Что случится, то случится.",
+       "What happens, happens."
+      ],
+      [
+       "Если не сейчас, то когда?",
+       "If not now, then when?"
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Это знак",
+     "en": "It's a sign"
+    },
+    "set": "kitchen",
+    "time": "morning",
+    "cast": {
+     "ryba": "R",
+     "baba": "OFFL",
+     "boris": "OFFL"
+    },
+    "props": [
+     "t=table@C*1.1",
+     "p=plate@C*.8 on:t",
+     "h=bread@C*.45 on:p"
+    ],
+    "say": [
+     {
+      "do": [
+       "mood ryba neutral",
+       "hold baba teapot",
+       "enter baba L",
+       "mood baba neutral",
+       "look ryba h",
+       "look baba h"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "baba",
+      "t": "Кто-нибудь тут ел?",
+      "en": "Did anyone eat here?",
+      "do": [
+       "cam h close",
+       "look baba h",
+       "mood baba thinking"
+      ]
+     },
+     {
+      "do": [
+       "cam ryba close",
+       "look ryba up"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "baba",
+      "t": "Вчера вечером тут было пусто.",
+      "en": "Last night there was nothing here.",
+      "do": [
+       "cam baba mid",
+       "hold baba none",
+       "look baba h"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Мне кажется, это знак.",
+      "en": "I think it's a sign.",
+      "do": [
+       "cam baba close",
+       "mood baba love",
+       "look baba h"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "Это хлеб.",
+      "en": "It's bread.",
+      "do": [
+       "cam ryba close",
+       "mood ryba neutral",
+       "look ryba cam"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "О, хлеб! Надеюсь, это мне?",
+      "en": "Oh, bread! For me, I hope?",
+      "do": [
+       "cam wide",
+       "enter boris C pop",
+       "sfx pop",
+       "mood boris love",
+       "look boris h",
+       "mood baba surprised"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Нельзя. Это дедушке.",
+      "en": "Hands off. That's for Grandpa.",
+      "do": [
+       "cam baba mid",
+       "mood baba angry",
+       "look baba boris",
+       "mood boris surprised"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Но его же нет. А я есть.",
+      "en": "But he isn't here. And I am.",
+      "do": [
+       "cam boris close",
+       "gest boris chest",
+       "mood boris angry"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "То дедушка, а то ты.",
+      "en": "That's Grandpa, and that's you.",
+      "do": [
+       "cam wide",
+       "look baba h",
+       "mood baba love",
+       "unprop h",
+       "prop tw=towel@C*.6 on:p drop"
+      ]
+     },
+     {
+      "do": [
+       "cam baba mid",
+       "fx notes baba",
+       "sfx music",
+       "mood baba love",
+       "look baba up"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "boris",
+      "t": "Что это с ней?",
+      "en": "What's up with her?",
+      "do": [
+       "cam wide",
+       "exit baba left",
+       "move boris CL",
+       "look boris left",
+       "mood boris confused"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "А вот это — знак.",
+      "en": "Now that is a sign.",
+      "do": [
+       "cam ryba close",
+       "look ryba cam",
+       "mood ryba smug"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Для кого этот хлеб?",
+     "en": "Who is this bread for?",
+     "a": [
+      "Для дедушки",
+      "For Grandpa"
+     ],
+     "no": [
+      [
+       "Для Бори́са",
+       "For Boris"
+      ],
+      [
+       "Для рыбы",
+       "For the fish"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "враг",
+     "clip": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": {
+       "anya": "L",
+       "boris": "R"
+      },
+      "props": [
+       "ch=chair@C*1.1",
+       "cl=clock@C*.9 on:ch"
+      ],
+      "say": [
+       {
+        "who": "anya",
+        "t": "Это мой враг.",
+        "en": "This is my enemy.",
+        "do": [
+         "sfx ring",
+         "mood anya angry",
+         "look anya cl",
+         "gest anya point",
+         "mood boris sleepy",
+         "look boris cl"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "А я?",
+        "en": "What about me?",
+        "do": [
+         "look boris anya",
+         "mood boris sad"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Ты второ́й.",
+        "en": "You're number two.",
+        "do": [
+         "look anya boris",
+         "mood anya sleepy"
+        ],
+        "after": [
+         "mood boris smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я тебе не враг.",
+       "I'm not your enemy."
+      ],
+      [
+       "У меня нет врагов.",
+       "I haven't got any enemies."
+      ],
+      [
+       "Этот телефон — мой враг.",
+       "This phone is my enemy."
+      ]
+     ]
+    },
+    {
+     "id": "между",
+     "clip": {
+      "set": "park",
+      "time": "evening",
+      "cast": {
+       "dima": "L",
+       "anya": "R",
+       "sharik": "OFFR"
+      },
+      "props": [
+       "b=bench@C*1.5"
+      ],
+      "say": [
+       {
+        "who": "dima",
+        "t": "Между на́ми что-то есть.",
+        "en": "There's something between us.",
+        "do": [
+         "look dima anya",
+         "mood dima love",
+         "mood anya surprised",
+         "look anya dima"
+        ],
+        "after": [
+         "enter sharik C pop",
+         "sfx boing",
+         "mood sharik happy"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "Это я!",
+        "en": "It's me!",
+        "do": [
+         "mood sharik happy",
+         "look sharik cam",
+         "mood dima surprised",
+         "mood anya happy"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Между на́ми, я не врач.",
+       "Between you and me, I'm not a doctor."
+      ],
+      [
+       "Между на́ми только стена́.",
+       "There's only a wall between us."
+      ],
+      [
+       "Магазин между школой и больницей.",
+       "The shop's between the school and the hospital."
+      ]
+     ]
+    },
+    {
+     "id": "играть",
+     "clip": {
+      "set": "doctor",
+      "time": "day",
+      "cast": {
+       "vrach": "L",
+       "misha": "OFFR"
+      },
+      "say": [
+       {
+        "do": [
+         "hold vrach ball",
+         "mood vrach happy",
+         "jump vrach",
+         "sfx boing",
+         "cam vrach mid"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "misha",
+        "t": "Вы… играете?",
+        "en": "Are you… playing?",
+        "do": [
+         "cam wide",
+         "enter misha R",
+         "mood misha surprised",
+         "look misha vrach",
+         "sfx door"
+        ],
+        "after": [
+         "hold vrach none",
+         "mood vrach neutral",
+         "look vrach misha"
+        ]
+       },
+       {
+        "who": "vrach",
+        "t": "Работаю.",
+        "en": "Working.",
+        "do": [
+         "cam vrach mid",
+         "look vrach cam",
+         "mood vrach neutral"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я тоже хочу играть.",
+       "I want to play too."
+      ],
+      [
+       "Играйте во дворе, пожалуйста.",
+       "Play in the yard, please."
+      ],
+      [
+       "Пусть играет, он ещё маленький.",
+       "Let him play, he's still little."
+      ]
+     ]
+    },
+    {
+     "id": "вместе",
+     "clip": {
+      "set": "beach",
+      "time": "day",
+      "cast": {
+       "papa": "L",
+       "mama": "CR"
+      },
+      "say": [
+       {
+        "who": "papa",
+        "t": "Давай вместе. Раз, два…",
+        "en": "Let's go in together. One, two…",
+        "do": [
+         "mood papa happy",
+         "mood mama happy",
+         "look papa mama",
+         "look mama papa"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "Три!",
+        "en": "Three!",
+        "do": [
+         "jump mama"
+        ],
+        "after": [
+         "exit mama right",
+         "sfx splash",
+         "look papa right"
+        ]
+       },
+       {
+        "who": "papa",
+        "t": "Ну как вода́?",
+        "en": "So how's the water?",
+        "do": [
+         "mood papa smug",
+         "look papa right",
+         "cam papa mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Мы давно вместе.",
+       "We've been together for ages."
+      ],
+      [
+       "Давай сделаем это вместе.",
+       "Let's do it together."
+      ],
+      [
+       "Мы вместе смотрим на не́бо.",
+       "We're looking at the sky together."
+      ]
+     ]
+    },
+    {
+     "id": "поймать",
+     "clip": {
+      "set": "dacha",
+      "time": "day",
+      "cast": {
+       "boris": "R",
+       "ryba": "OFFL"
+      },
+      "props": [
+       "lk=lake@C*1.2"
+      ],
+      "say": [
+       {
+        "who": "ryba",
+        "t": "Поймал кого́-нибудь?",
+        "en": "Caught anyone?",
+        "do": [
+         "hold boris fishrod",
+         "enter ryba L slide",
+         "mood boris thinking",
+         "look boris lk",
+         "look ryba boris"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Нет.",
+        "en": "No.",
+        "do": [
+         "look boris ryba",
+         "mood boris surprised"
+        ]
+       },
+       {
+        "who": "ryba",
+        "t": "Очень жаль.",
+        "en": "What a shame.",
+        "do": [
+         "mood ryba smug",
+         "look ryba cam",
+         "cam ryba mid",
+         "mood boris angry"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "А если нас поймают?",
+       "And what if they catch us?"
+      ],
+      [
+       "Я его почти поймал.",
+       "I almost caught him."
+      ],
+      [
+       "Скоро мы его поймаем.",
+       "We'll catch him soon."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Враги",
+     "en": "Enemies"
+    },
+    "set": "kitchen",
+    "time": "day",
+    "cast": {
+     "sharik": "R",
+     "boris": "OFFL",
+     "mysh": "OFFL"
+    },
+    "say": [
+     {
+      "do": [
+       "mood sharik happy",
+       "enter mysh CR hop",
+       "sfx whoosh",
+       "look sharik mysh"
+      ],
+      "wait": 0.9
+     },
+     {
+      "who": "boris",
+      "t": "Стой, враг! Поймаю!",
+      "en": "Stop, enemy! I'll catch you!",
+      "do": [
+       "enter boris L",
+       "mood boris angry",
+       "mood mysh scared",
+       "look boris mysh"
+      ]
+     },
+     {
+      "who": "sharik",
+      "t": "Вон он! Давай вместе!",
+      "en": "There he is! Let's do it together!",
+      "do": [
+       "cam sharik mid",
+       "jump sharik",
+       "sfx bark",
+       "look sharik mysh"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Я сам. А ты — к две́ри. Быстро.",
+      "en": "I'll do it myself. You, to the door. Quick.",
+      "do": [
+       "cam wide",
+       "move mysh C",
+       "gest boris point",
+       "look boris sharik"
+      ]
+     },
+     {
+      "do": [
+       "exit sharik right",
+       "sfx steps",
+       "look boris right",
+       "look mysh right"
+      ],
+      "wait": 1.0
+     },
+     {
+      "do": [
+       "cam wide",
+       "fall boris",
+       "fx sweat boris",
+       "mood boris sleepy",
+       "mood mysh neutral",
+       "fx sweat mysh"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "boris",
+      "t": "Ох… Хорошо сегодня играли.",
+      "en": "Phew… Good game today.",
+      "do": [
+       "cam boris mid",
+       "mood boris happy",
+       "look boris mysh"
+      ]
+     },
+     {
+      "who": "mysh",
+      "t": "Вчера было лучше.",
+      "en": "Yesterday was better.",
+      "do": [
+       "cam mysh close",
+       "mood mysh neutral",
+       "gest mysh hips",
+       "look mysh boris"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Только это между на́ми, ладно?",
+      "en": "But this stays between us, OK?",
+      "do": [
+       "cam wide",
+       "look boris right",
+       "mood boris scared",
+       "hold boris cheese"
+      ],
+      "after": [
+       "hold boris none",
+       "hold mysh cheese",
+       "sfx pop"
+      ]
+     },
+     {
+      "who": "mysh",
+      "t": "Между на́ми — это ещё один.",
+      "en": "\"Between us\" costs one more.",
+      "do": [
+       "cam mysh close",
+       "look mysh cam",
+       "mood mysh smug"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "mood boris sad",
+       "look boris down",
+       "hold boris cheese",
+       "prop c2=cheese@C*.5 pop",
+       "sfx pop",
+       "hold boris none"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "sharik",
+      "t": "Ну что? Поймал?",
+      "en": "Well? Did you catch him?",
+      "do": [
+       "cam wide",
+       "unprop c2",
+       "exit mysh poof",
+       "enter sharik R",
+       "mood sharik happy",
+       "mood boris scared"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Почти.",
+      "en": "Almost.",
+      "do": [
+       "cam boris close",
+       "look boris cam",
+       "mood boris smug"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Кто мышь для Бори́са? Честно.",
+     "en": "What is the mouse to Boris? Honestly.",
+     "a": [
+      "Друг",
+      "A friend"
+     ],
+     "no": [
+      [
+       "Враг",
+       "An enemy"
+      ],
+      [
+       "Новый сосед",
+       "A new neighbour"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "книга",
+     "clip": {
+      "set": "airport",
+      "time": "day",
+      "cast": {
+       "vrach": "L",
+       "baba": "R"
+      },
+      "props": [
+       "bx=overflowing@C*1.5"
+      ],
+      "say": [
+       {
+        "who": "vrach",
+        "t": "Про что книга?",
+        "en": "What's the book about?",
+        "do": [
+         "hold baba book",
+         "mood baba thinking",
+         "look baba bx",
+         "look vrach baba"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Не знаю. Тяжёлая.",
+        "en": "No idea. It's heavy.",
+        "do": [
+         "look baba vrach",
+         "mood baba neutral"
+        ],
+        "after": [
+         "hold baba none",
+         "swap bx boxclosed",
+         "prop bk=book@C*.9 on:bx drop",
+         "sfx crash",
+         "mood baba smug",
+         "mood vrach surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я читаю очень старую книгу.",
+       "I'm reading a very old book."
+      ],
+      [
+       "Где моя книга?",
+       "Where's my book?"
+      ],
+      [
+       "Поставь книгу на место.",
+       "Put the book back."
+      ]
+     ]
+    },
+    {
+     "id": "учиться",
+     "clip": {
+      "set": "balcony",
+      "time": "evening",
+      "cast": {
+       "baba": "L",
+       "dima": "R"
+      },
+      "say": [
+       {
+        "who": "dima",
+        "t": "Я ещё учусь.",
+        "en": "I'm still learning.",
+        "do": [
+         "hold dima guitar",
+         "fx notes dima",
+         "sfx crash",
+         "mood baba angry",
+         "mood dima happy",
+         "look dima baba"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Давно?",
+        "en": "Been at it long?",
+        "do": [
+         "look baba dima",
+         "cam baba mid"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "Семь лет.",
+        "en": "Seven years.",
+        "do": [
+         "cam dima mid",
+         "mood dima smug",
+         "fx notes dima"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я быстро учусь.",
+       "I'm a quick learner."
+      ],
+      [
+       "Надо было много учиться.",
+       "You should have studied a lot."
+      ],
+      [
+       "Я учусь на своих ошибках.",
+       "I learn from my mistakes."
+      ]
+     ]
+    },
+    {
+     "id": "школа",
+     "clip": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": {
+       "mama": "L",
+       "papa": "R"
+      },
+      "props": [
+       "b=bed@R*1.6"
+      ],
+      "say": [
+       {
+        "who": "papa",
+        "t": "Не хочу в школу.",
+        "en": "I don't want to go to school.",
+        "do": [
+         "sleep papa",
+         "mood papa sad",
+         "think papa school",
+         "look mama papa",
+         "mood mama neutral"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "Надо. Ты директор.",
+        "en": "You have to. You're the headmaster.",
+        "do": [
+         "gest mama hips",
+         "mood mama angry",
+         "cam wide"
+        ],
+        "after": [
+         "wake papa",
+         "mood papa surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я ещё в школе.",
+       "I'm still at school."
+      ],
+      [
+       "Сегодня в школу не надо.",
+       "No school today."
+      ],
+      [
+       "Что вы делали по́сле школы?",
+       "What did you do after school?"
+      ]
+     ]
+    },
+    {
+     "id": "вид",
+     "clip": {
+      "set": "hotel",
+      "time": "day",
+      "cast": {
+       "anya": "L",
+       "prodavets": "R"
+      },
+      "say": [
+       {
+        "who": "anya",
+        "t": "А вид на море есть?",
+        "en": "Does it have a sea view?",
+        "do": [
+         "hold anya suitcase",
+         "mood anya happy",
+         "look anya prodavets",
+         "mood prodavets neutral"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Есть.",
+        "en": "It does.",
+        "do": [
+         "look prodavets anya"
+        ],
+        "after": [
+         "prop p=picture@C*1.5 drop",
+         "sfx ding",
+         "look anya p",
+         "mood anya confused",
+         "look prodavets cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "У тебя больной вид.",
+       "You look ill."
+      ],
+      [
+       "Он только делает вид.",
+       "He's only pretending."
+      ],
+      [
+       "Сделай вид, что спишь.",
+       "Pretend you're asleep."
+      ]
+     ]
+    },
+    {
+     "id": "умный",
+     "clip": {
+      "set": "train_inside",
+      "time": "day",
+      "cast": {
+       "baba": "L",
+       "gosha": "C",
+       "prodavets": "R"
+      },
+      "say": [
+       {
+        "who": "baba",
+        "t": "Он умный. Всё понимает.",
+        "en": "He's clever. He understands everything.",
+        "do": [
+         "mood baba smug",
+         "look baba gosha",
+         "look prodavets gosha",
+         "mood gosha happy"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Как тебя зовут?",
+        "en": "What's your name?",
+        "do": [
+         "look prodavets gosha",
+         "mood prodavets neutral"
+        ]
+       },
+       {
+        "who": "gosha",
+        "t": "Умный!",
+        "en": "Clever!",
+        "do": [
+         "jump gosha",
+         "look gosha cam",
+         "mood gosha smug",
+         "mood baba love"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Какой ты у меня умный!",
+       "What a clever boy you are!"
+      ],
+      [
+       "Он думает, что он умный.",
+       "He thinks he's clever."
+      ],
+      [
+       "Она умная, но молчит.",
+       "She's clever, but she keeps quiet."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Умный вид",
+     "en": "Looking clever"
+    },
+    "set": "livingroom",
+    "time": "night",
+    "cast": {
+     "boris": "R",
+     "ryba": "OFFL",
+     "anya": "OFFL"
+    },
+    "props": [
+     "so=sofa@R*1.8",
+     "la=lamp@RR*.9"
+    ],
+    "say": [
+     {
+      "do": [
+       "hold boris book",
+       "mood boris thinking",
+       "look boris down",
+       "cam boris mid"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "ryba",
+      "t": "Что читаешь?",
+      "en": "What are you reading?",
+      "do": [
+       "cam wide",
+       "enter ryba L slide",
+       "look ryba boris"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Книгу. Очень умную.",
+      "en": "A book. A very clever one.",
+      "do": [
+       "cam boris mid",
+       "look boris ryba",
+       "mood boris smug"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "Она у тебя на голове стои́т.",
+      "en": "It's standing on its head.",
+      "do": [
+       "cam ryba close",
+       "mood ryba neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam boris close",
+       "look boris down",
+       "mood boris surprised",
+       "fx sweat boris",
+       "spin boris"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "boris",
+      "t": "Я так учусь.",
+      "en": "That's how I study.",
+      "do": [
+       "cam boris close",
+       "mood boris smug",
+       "look boris up"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "Бори́с. Ты не умеешь читать.",
+      "en": "Boris. You can't read.",
+      "do": [
+       "cam ryba close",
+       "look ryba boris"
+      ]
+     },
+     {
+      "do": [
+       "cam boris close",
+       "mood boris scared",
+       "look boris cam",
+       "hold boris none"
+      ],
+      "wait": 1.7
+     },
+     {
+      "who": "boris",
+      "t": "Я учился. В школе жизни.",
+      "en": "I did go to school. The school of life.",
+      "do": [
+       "cam wide",
+       "look boris left",
+       "mood boris sad"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Ты всем скажешь?",
+      "en": "Are you going to tell everyone?",
+      "do": [
+       "cam boris close",
+       "look boris ryba",
+       "mood boris sad"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "Я рыба.",
+      "en": "I'm a fish.",
+      "do": [
+       "cam ryba close",
+       "look ryba boris",
+       "mood ryba neutral"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "Бори́с! Что ты там делаешь?",
+      "en": "Boris! What are you doing in there?",
+      "do": [
+       "cam wide",
+       "sfx steps",
+       "mood boris scared",
+       "look boris left"
+      ],
+      "off": true
+     },
+     {
+      "who": "ryba",
+      "t": "Умный вид. Быстро.",
+      "en": "Clever face. Quick.",
+      "do": [
+       "cam ryba mid",
+       "look ryba boris"
+      ],
+      "after": [
+       "cam boris close",
+       "hold boris book",
+       "mood boris thinking",
+       "look boris down"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Бори́с умеет читать?",
+     "en": "Can Boris read?",
+     "a": [
+      "Нет, он делает вид.",
+      "No, he's pretending."
+     ],
+     "no": [
+      [
+       "Да, он учился в школе.",
+       "Yes, he went to school."
+      ],
+      [
+       "Да, но только днём.",
+       "Yes, but only in the daytime."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "под",
+     "clip": {
+      "set": "livingroom",
+      "time": "day",
+      "cast": {
+       "papa": "L",
+       "boris": "C"
+      },
+      "props": [
+       "ph=phone@C*.6"
+      ],
+      "say": [
+       {
+        "who": "papa",
+        "t": "Где мой телефон?",
+        "en": "Where's my phone?",
+        "do": [
+         "look papa left",
+         "mood papa confused",
+         "mood boris smug",
+         "look boris cam"
+        ],
+        "after": [
+         "sfx buzz",
+         "shake boris",
+         "fx exclaim ph"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Не знаю.",
+        "en": "I don't know.",
+        "do": [
+         "look boris up",
+         "mood boris neutral"
+        ]
+       },
+       {
+        "who": "papa",
+        "t": "Он под тобо́й.",
+        "en": "It's under you.",
+        "do": [
+         "look papa ph",
+         "gest papa point",
+         "cam wide"
+        ],
+        "after": [
+         "move boris R",
+         "look boris ph",
+         "mood boris surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Кот спит под столом.",
+       "The cat's asleep under the table."
+      ],
+      [
+       "Мне нравится под столом.",
+       "I like it under the table."
+      ],
+      [
+       "Вы под столом смотрели?",
+       "Have you looked under the table?"
+      ]
+     ]
+    },
+    {
+     "id": "поставить",
+     "clip": {
+      "set": "office",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "anya": "R"
+      },
+      "say": [
+       {
+        "who": "dima",
+        "t": "Куда поставить?",
+        "en": "Where do I put it?",
+        "do": [
+         "hold dima computer",
+         "mood dima scared",
+         "fx sweat dima",
+         "look dima anya",
+         "mood anya thinking"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Так… Туда. Нет.",
+        "en": "Let's see… There. No.",
+        "do": [
+         "look anya left",
+         "gest anya point",
+         "mood anya thinking",
+         "shake dima"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "Уже поставил.",
+        "en": "I've already put it down.",
+        "do": [
+         "hold dima none",
+         "prop co=computer@CL drop",
+         "sfx crash",
+         "mood anya surprised",
+         "look anya co"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Кто это тут поставил?",
+       "Who put this here?"
+      ],
+      [
+       "Поставь чай, пожалуйста.",
+       "Put the kettle on, please."
+      ],
+      [
+       "Поставьте машину перед домом.",
+       "Park the car in front of the house."
+      ]
+     ]
+    },
+    {
+     "id": "попасть",
+     "clip": {
+      "set": "police",
+      "time": "day",
+      "cast": {
+       "prodavets": "C",
+       "baba": "OFFL"
+      },
+      "say": [
+       {
+        "who": "baba",
+        "t": "Это магазин?",
+        "en": "Is that the shop?",
+        "do": [
+         "sfx ring",
+         "hold prodavets phone",
+         "gest prodavets phone",
+         "mood prodavets neutral"
+        ],
+        "off": true
+       },
+       {
+        "who": "prodavets",
+        "t": "Вы не туда попа́ли.",
+        "en": "You've got the wrong number.",
+        "do": [
+         "gest prodavets phone",
+         "cam prodavets mid",
+         "look prodavets cam"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "А хлеб есть?",
+        "en": "Have you got any bread?",
+        "do": [
+         "cam prodavets close",
+         "mood prodavets thinking",
+         "look prodavets up"
+        ],
+        "after": [
+         "hold prodavets bread",
+         "mood prodavets neutral",
+         "look prodavets cam"
+        ],
+        "off": true
+       }
+      ]
+     },
+     "more": [
+      [
+       "Как ты туда попал?",
+       "How did you get in there?"
+      ],
+      [
+       "Мне надо попасть домой.",
+       "I need to get home."
+      ],
+      [
+       "Как мне попасть в больницу?",
+       "How do I get to the hospital?"
+      ]
+     ]
+    },
+    {
+     "id": "случай",
+     "clip": {
+      "set": "doctor",
+      "time": "day",
+      "cast": {
+       "vrach": "L",
+       "anya": "R",
+       "boris": "C"
+      },
+      "props": [
+       "b=bed@C*1.4"
+      ],
+      "say": [
+       {
+        "who": "vrach",
+        "t": "Тяжёлый слу́чай.",
+        "en": "A difficult case.",
+        "do": [
+         "sleep boris",
+         "mood boris sleepy",
+         "mood vrach thinking",
+         "look vrach boris",
+         "mood anya scared",
+         "look anya boris",
+         "no vrach"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Он просто спит.",
+        "en": "He's just asleep.",
+        "do": [
+         "look anya vrach",
+         "mood anya confused"
+        ],
+        "after": [
+         "fx zzz boris",
+         "look vrach boris"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "У меня был похожий слу́чай.",
+       "I had a similar case."
+      ],
+      [
+       "Простите, это не тот слу́чай.",
+       "Sorry, this isn't that kind of case."
+      ],
+      [
+       "Я никогда не забуду этот слу́чай.",
+       "I'll never forget that time."
+      ]
+     ]
+    },
+    {
+     "id": "объяснить",
+     "clip": {
+      "set": "station",
+      "time": "day",
+      "cast": {
+       "papa": "L",
+       "anya": "R"
+      },
+      "say": [
+       {
+        "who": "papa",
+        "t": "Сейчас объясню. Туда, пото́м туда…",
+        "en": "I'll explain. That way, then that way…",
+        "do": [
+         "hold anya suitcase",
+         "look anya papa",
+         "gest papa point",
+         "mood papa happy",
+         "look papa right",
+         "mood anya confused"
+        ],
+        "after": [
+         "spin papa",
+         "gest papa raise",
+         "look papa left"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Вы здесь живёте?",
+        "en": "Do you live here?",
+        "do": [
+         "look anya papa",
+         "mood anya confused"
+        ]
+       },
+       {
+        "who": "papa",
+        "t": "Нет.",
+        "en": "No.",
+        "do": [
+         "look papa anya",
+         "mood papa happy",
+         "cam papa mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я сам не могу объяснить.",
+       "I can't explain it myself."
+      ],
+      [
+       "Объясните, пожалуйста, ещё раз.",
+       "Explain it once more, please."
+      ],
+      [
+       "Кто-нибудь может это объяснить?",
+       "Can anyone explain this?"
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Под столом",
+     "en": "Under the table"
+    },
+    "set": "kitchen",
+    "time": "evening",
+    "cast": {
+     "baba": "L",
+     "dima": "OFFR"
+    },
+    "props": [
+     "t=table@C*1.2"
+    ],
+    "say": [
+     {
+      "do": [
+       "mood baba smug",
+       "hold baba bread",
+       "look baba t",
+       "cam baba mid"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "baba",
+      "t": "Так. Хлеб под столом.",
+      "en": "Right. Bread's under the table.",
+      "do": [
+       "cam wide",
+       "hold baba none",
+       "prop h=bread@C*.6 drop",
+       "look baba h"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "А я — за дверью.",
+      "en": "And I'm behind the door.",
+      "do": [
+       "cam baba close",
+       "look baba cam",
+       "mood baba smug"
+      ],
+      "after": [
+       "exit baba left"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "time night",
+       "sfx steps"
+      ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "cam wide",
+       "enter dima R walk",
+       "mood dima scared",
+       "look dima left"
+      ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "cam wide",
+       "prop k=basket@R*2.6 drop",
+       "sfx crash",
+       "unprop h",
+       "mood dima surprised",
+       "fx stars dima"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "baba",
+      "t": "Ага́! Поймала.",
+      "en": "Aha! Got you.",
+      "do": [
+       "cam wide",
+       "enter baba L",
+       "hold baba emptypan",
+       "mood baba angry",
+       "time evening",
+       "look baba dima"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Это я… Здравствуйте.",
+      "en": "It's me… Good evening.",
+      "do": [
+       "cam dima close",
+       "mood dima scared",
+       "gest dima wave"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Объясните.",
+      "en": "Explain.",
+      "do": [
+       "cam baba close",
+       "mood baba neutral",
+       "look baba dima"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Я за водой. Нет… за хлебом.",
+      "en": "I came for water. No… for bread.",
+      "do": [
+       "cam dima mid",
+       "look dima up",
+       "fx sweat dima"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "А под стол вы как попа́ли?",
+      "en": "And how did you end up under the table?",
+      "do": [
+       "cam baba mid",
+       "look baba dima",
+       "gest baba hips"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Понимаете… был один слу́чай…",
+      "en": "You see… there was this one time…",
+      "do": [
+       "cam dima close",
+       "look dima down",
+       "mood dima sad"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Сидите. Я чай поставлю.",
+      "en": "Stay there. I'll put the kettle on.",
+      "do": [
+       "cam wide",
+       "look baba dima",
+       "mood baba neutral"
+      ],
+      "after": [
+       "hold baba none",
+       "exit baba left",
+       "mood dima confused"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold baba soupbowl",
+       "enter baba L",
+       "prop c=tea@CL*.6 on:t",
+       "prop pi=pie@C*.6 on:t",
+       "mood dima love",
+       "look dima pi"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "baba",
+      "t": "Где же я вас видела…",
+      "en": "Now where have I seen you…",
+      "do": [
+       "cam baba close",
+       "mood baba thinking",
+       "look baba dima"
+      ],
+      "after": [
+       "cam dima close",
+       "mood dima scared",
+       "sleep dima",
+       "look dima cam"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Кого поймала бабушка?",
+     "en": "Who did Grandma catch?",
+     "a": [
+      "Ди́му",
+      "Dima"
+     ],
+     "no": [
+      [
+       "Бори́са",
+       "Boris"
+      ],
+      [
+       "Дедушку",
+       "Grandpa"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "ряд",
+     "clip": {
+      "set": "classroom",
+      "time": "day",
+      "cast": {
+       "prodavets": "L",
+       "sharik": "C",
+       "misha": "R"
+      },
+      "props": [
+       "c1=chair@C*1.1"
+      ],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Последний ряд, не спать!",
+        "en": "Back row, no sleeping!",
+        "do": [
+         "sleep misha",
+         "mood misha sleepy",
+         "sleep sharik",
+         "mood sharik sleepy",
+         "look prodavets misha",
+         "mood prodavets angry",
+         "gest prodavets hips"
+        ],
+        "after": [
+         "wake misha",
+         "mood misha surprised"
+        ]
+       },
+       {
+        "who": "misha",
+        "t": "А первый уже спит.",
+        "en": "The front row's asleep already.",
+        "do": [
+         "look misha sharik",
+         "mood misha smug",
+         "cam wide"
+        ],
+        "after": [
+         "cam sharik mid",
+         "fx zzz sharik"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Сколько человек в первом ряду́?",
+       "How many people are in the front row?"
+      ],
+      [
+       "Я люблю последний ряд.",
+       "I like the back row."
+      ],
+      [
+       "Деревья стоя́т в ряд.",
+       "The trees stand in a row."
+      ]
+     ]
+    },
+    {
+     "id": "место",
+     "clip": {
+      "set": "busstopset",
+      "time": "day",
+      "cast": {
+       "anya": "L",
+       "baba": "R",
+       "boris": "OFFR"
+      },
+      "props": [
+       "b=bench@C*1.3"
+      ],
+      "say": [
+       {
+        "who": "anya",
+        "t": "Вот место. Садитесь, пожалуйста.",
+        "en": "Here's a seat. Do sit down.",
+        "do": [
+         "gest anya point",
+         "look anya baba",
+         "mood anya happy",
+         "look baba b",
+         "hold baba bag"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Я что, старая?",
+        "en": "What am I, old?",
+        "do": [
+         "mood baba angry",
+         "look baba anya",
+         "gest baba hips",
+         "cam baba mid"
+        ],
+        "after": [
+         "cam wide",
+         "enter boris C pop",
+         "mood boris smug",
+         "mood anya surprised",
+         "look baba boris"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Это место точно свободно?",
+       "Are you sure this seat's free?"
+      ],
+      [
+       "Ме́ста тут всем хватит.",
+       "There's enough room here for everyone."
+      ],
+      [
+       "Жаль, но свободных мест нет.",
+       "Sorry, there are no free seats."
+      ]
+     ]
+    },
+    {
+     "id": "перед",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "sharik": "R"
+      },
+      "props": [
+       "h=house@R*2"
+      ],
+      "say": [
+       {
+        "who": "dima",
+        "t": "Отлично. Стой там, перед домом.",
+        "en": "Great. Stay there, in front of the house.",
+        "do": [
+         "hold dima camera",
+         "mood dima happy",
+         "look dima sharik",
+         "mood sharik happy"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "А можно перед тобо́й?",
+        "en": "Can I stand in front of you?",
+        "do": [
+         "move sharik CL",
+         "mood sharik love",
+         "look sharik dima",
+         "fx hearts sharik",
+         "mood dima surprised",
+         "cam wide"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Перед домом стои́т машина.",
+       "There's a car in front of the house."
+      ],
+      [
+       "Я сижу перед дверью.",
+       "I'm sitting in front of the door."
+      ],
+      [
+       "Он никогда не ест перед сном.",
+       "He never eats before bed."
+      ]
+     ]
+    },
+    {
+     "id": "сесть",
+     "clip": {
+      "set": "restaurant",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "misha": "R"
+      },
+      "props": [
+       "ch=chair@R"
+      ],
+      "say": [
+       {
+        "who": "misha",
+        "t": "Можно сесть?",
+        "en": "May I sit down?",
+        "do": [
+         "mood misha love",
+         "look misha ch",
+         "hold prodavets notebook",
+         "look prodavets misha"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Садитесь.",
+        "en": "Have a seat.",
+        "do": [
+         "mood prodavets neutral",
+         "look prodavets misha"
+        ],
+        "after": [
+         "unprop ch",
+         "sfx crash",
+         "fall misha",
+         "fx stars misha",
+         "mood prodavets surprised"
+        ]
+       },
+       {
+        "who": "misha",
+        "t": "Сел.",
+        "en": "I'm sitting.",
+        "do": [
+         "cam wide",
+         "mood misha sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Мне надо сесть.",
+       "I need to sit down."
+      ],
+      [
+       "Садитесь, я сейчас.",
+       "Take a seat, I'll be right there."
+      ],
+      [
+       "Сядь, есть новость.",
+       "Sit down, I've got news."
+      ]
+     ]
+    },
+    {
+     "id": "огромный",
+     "clip": {
+      "set": "dacha",
+      "time": "day",
+      "cast": {
+       "anya": "L",
+       "baba": "R"
+      },
+      "props": [
+       "t=table@C*1.1",
+       "pi=pie@C*1.5 on:t"
+      ],
+      "say": [
+       {
+        "who": "anya",
+        "t": "Бабушка, он же огромный.",
+        "en": "Grandma, it's huge.",
+        "do": [
+         "look anya pi",
+         "mood anya scared",
+         "look baba anya",
+         "mood baba love"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Это только тебе.",
+        "en": "That's just for you.",
+        "do": [
+         "mood baba happy",
+         "look baba anya",
+         "cam wide"
+        ],
+        "after": [
+         "mood anya surprised",
+         "look anya cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Спасибо вам огромное!",
+       "Thank you ever so much!"
+      ],
+      [
+       "Очередь сегодня огромная.",
+       "The queue is huge today."
+      ],
+      [
+       "Мне нравится этот огромный дом.",
+       "I like this huge house."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Сядьте!",
+     "en": "Sit down!"
+    },
+    "set": "cinema",
+    "time": "night",
+    "cast": {
+     "anya": "CL",
+     "dima": "CR",
+     "misha": "OFFR"
+    },
+    "props": [
+     "c1=chair@CL",
+     "c2=chair@CR"
+    ],
+    "say": [
+     {
+      "who": "dima",
+      "t": "Вот наш ряд. И места́ хорошие.",
+      "en": "Here's our row. Good seats, too.",
+      "do": [
+       "mood dima happy",
+       "mood anya happy",
+       "look dima anya",
+       "look anya dima"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "И перед на́ми никого.",
+      "en": "And nobody in front of us.",
+      "do": [
+       "cam anya mid",
+       "mood anya love",
+       "look anya cam"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "enter misha C",
+       "mood misha neutral",
+       "mood anya surprised",
+       "mood dima surprised",
+       "look misha cam",
+       "look anya misha",
+       "look dima misha"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "dima",
+      "t": "Он… огромный.",
+      "en": "He's… huge.",
+      "do": [
+       "cam dima close",
+       "look dima misha",
+       "mood dima scared"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "Извините! Сядьте, пожалуйста.",
+      "en": "Excuse me! Could you sit down, please?",
+      "do": [
+       "cam anya close",
+       "mood anya angry",
+       "look anya misha"
+      ]
+     },
+     {
+      "do": [
+       "cam misha mid",
+       "look misha left",
+       "mood misha confused"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "misha",
+      "t": "Я сижу.",
+      "en": "I am sitting down.",
+      "do": [
+       "cam misha close",
+       "look misha cam",
+       "mood misha sad"
+      ]
+     },
+     {
+      "who": "misha",
+      "t": "А так?",
+      "en": "How about now?",
+      "do": [
+       "cam wide",
+       "move misha L",
+       "mood misha happy",
+       "mood anya confused"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "Лучше расскажите, что там.",
+      "en": "Better just tell us what's going on.",
+      "do": [
+       "cam anya mid",
+       "mood anya sleepy",
+       "look anya misha"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "move misha C",
+       "look anya dima",
+       "look dima anya",
+       "mood anya happy",
+       "mood dima love",
+       "look misha left"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "misha",
+      "t": "Он сидит. Она сидит. Молчат.",
+      "en": "He's sitting. She's sitting. Nobody's talking.",
+      "do": [
+       "cam misha mid",
+       "look misha dima",
+       "mood misha thinking"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Это фильм?",
+      "en": "Is that the film?",
+      "do": [
+       "cam dima close",
+       "mood dima confused",
+       "look dima misha"
+      ]
+     },
+     {
+      "who": "misha",
+      "t": "Нет. Это вы.",
+      "en": "No. That's you two.",
+      "do": [
+       "cam wide",
+       "look misha cam",
+       "mood misha happy"
+      ],
+      "after": [
+       "laugh anya",
+       "mood dima surprised",
+       "gest dima cover",
+       "fx hearts dima"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Почему они не видят фильм?",
+     "en": "Why can't they see the film?",
+     "a": [
+      "Перед ни́ми Ми́ша",
+      "Misha's in front of them"
+     ],
+     "no": [
+      [
+       "Они спят",
+       "They're asleep"
+      ],
+      [
+       "Там темно",
+       "It's dark in there"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "клиент",
+     "clip": {
+      "set": "market",
+      "time": "day",
+      "cast": {
+       "boris": "L",
+       "sharik": "R"
+      },
+      "props": [
+       "t=table@L*.9",
+       "f=friedfish@L*.6 on:t"
+      ],
+      "say": [
+       {
+        "who": "boris",
+        "t": "О! Клиент.",
+        "en": "Oh! A customer.",
+        "do": [
+         "mood boris love",
+         "look boris sharik",
+         "mood sharik surprised"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "Где? Где?",
+        "en": "Where? Where?",
+        "do": [
+         "look sharik right",
+         "jump sharik",
+         "mood sharik happy"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Ты.",
+        "en": "You.",
+        "do": [
+         "look boris sharik",
+         "mood boris smug",
+         "cam wide"
+        ],
+        "after": [
+         "mood sharik love",
+         "fx hearts sharik"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Вы мой лучший клиент.",
+       "You're my best customer."
+      ],
+      [
+       "Следующий клиент, пожалуйста!",
+       "Next customer, please!"
+      ],
+      [
+       "Клиент ждёт уже час.",
+       "The customer's been waiting an hour."
+      ]
+     ]
+    },
+    {
+     "id": "вместо",
+     "clip": {
+      "set": "kitchen",
+      "time": "morning",
+      "cast": {
+       "papa": "L",
+       "mama": "R"
+      },
+      "say": [
+       {
+        "who": "papa",
+        "t": "Я тебя плохо слышу!",
+        "en": "I can hardly hear you!",
+        "do": [
+         "hold papa bread",
+         "gest papa phone",
+         "mood papa angry",
+         "look papa up",
+         "look mama papa",
+         "mood mama confused"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "У тебя хлеб вместо телефона.",
+        "en": "That's bread, not a phone.",
+        "do": [
+         "gest mama point",
+         "mood mama sleepy",
+         "look mama papa"
+        ],
+        "after": [
+         "look papa cam",
+         "mood papa surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Принеси чай вместо кофе.",
+       "Bring tea instead of coffee."
+      ],
+      [
+       "Я пойду туда вместо тебя.",
+       "I'll go there instead of you."
+      ],
+      [
+       "Вместо ответа он поёт.",
+       "He sings instead of answering."
+      ]
+     ]
+    },
+    {
+     "id": "обычно",
+     "clip": {
+      "set": "cafe",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "dima": "R"
+      },
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Вам как обычно?",
+        "en": "The usual?",
+        "do": [
+         "hold prodavets notebook",
+         "look prodavets dima",
+         "mood prodavets sleepy",
+         "mood dima happy"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "Я тут первый раз.",
+        "en": "It's my first time here.",
+        "do": [
+         "look dima prodavets",
+         "mood dima confused"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Обычно все пьют кофе.",
+        "en": "People usually have coffee.",
+        "do": [
+         "hold prodavets coffee",
+         "sfx pop",
+         "look prodavets cam",
+         "mood prodavets neutral",
+         "cam wide"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Обычно тут никто не сидит.",
+       "Usually nobody sits here."
+      ],
+      [
+       "Вечером я обычно дома.",
+       "I'm usually at home in the evening."
+      ],
+      [
+       "Обычно пото́м мы пьём чай.",
+       "Usually we have tea afterwards."
+      ]
+     ]
+    },
+    {
+     "id": "часто",
+     "clip": {
+      "set": "bathroom",
+      "time": "morning",
+      "cast": {
+       "anya": "R",
+       "ryba": "L"
+      },
+      "say": [
+       {
+        "who": "anya",
+        "t": "Да, мама. Всё хорошо.",
+        "en": "Yes, Mum. Everything's fine.",
+        "do": [
+         "hold anya phone",
+         "gest anya phone",
+         "mood anya sleepy",
+         "look anya up",
+         "look ryba anya"
+        ],
+        "after": [
+         "gest anya rest",
+         "hold anya toothbrush"
+        ]
+       },
+       {
+        "who": "ryba",
+        "t": "Часто она звонит?",
+        "en": "Does she ring often?",
+        "do": [
+         "look ryba anya",
+         "mood ryba neutral"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Нет, не часто.",
+        "en": "No, not often.",
+        "do": [
+         "look anya ryba",
+         "mood anya happy"
+        ],
+        "after": [
+         "sfx ring",
+         "mood anya scared",
+         "hold anya phone",
+         "gest anya phone",
+         "look anya cam",
+         "look ryba cam",
+         "mood ryba smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я часто думаю о море.",
+       "I often think about the sea."
+      ],
+      [
+       "Меня часто не слышат.",
+       "People often don't hear me."
+      ],
+      [
+       "Вы часто здесь бываете?",
+       "Do you come here often?"
+      ]
+     ]
+    },
+    {
+     "id": "чтобы",
+     "clip": {
+      "set": "balcony",
+      "time": "day",
+      "cast": {
+       "boris": "R",
+       "ryba": "L"
+      },
+      "say": [
+       {
+        "who": "boris",
+        "t": "Я ем, чтобы спать.",
+        "en": "I eat in order to sleep.",
+        "do": [
+         "hold boris sausage",
+         "mood boris smug",
+         "look boris ryba"
+        ]
+       },
+       {
+        "who": "ryba",
+        "t": "А спишь зачем?",
+        "en": "And what do you sleep for?",
+        "do": [
+         "look ryba boris",
+         "mood ryba thinking"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Чтобы есть.",
+        "en": "In order to eat.",
+        "do": [
+         "look boris cam",
+         "mood boris neutral",
+         "cam boris mid"
+        ],
+        "after": [
+         "eat boris",
+         "mood boris love"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я тут, чтобы помо́чь.",
+       "I'm here to help."
+      ],
+      [
+       "Чтобы понять, надо слушать.",
+       "To understand, you have to listen."
+      ],
+      [
+       "Она пришла, чтобы спросить.",
+       "She came to ask."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Для больного",
+     "en": "For a patient"
+    },
+    "set": "shop",
+    "time": "day",
+    "cast": {
+     "vrach": "L",
+     "anya": "R"
+    },
+    "props": [
+     "t=table@C*1.1",
+     "k1=cake@CL*.5 on:t",
+     "k2=cake@C*.5 on:t",
+     "k3=cake@CR*.5 on:t"
+    ],
+    "say": [
+     {
+      "do": [
+       "mood vrach thinking",
+       "look vrach k2",
+       "look anya vrach",
+       "mood anya happy",
+       "cam vrach mid"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "vrach",
+      "t": "Три, пожалуйста. Вот этих.",
+      "en": "Three, please. Of these.",
+      "do": [
+       "cam wide",
+       "gest vrach point",
+       "look vrach k2",
+       "mood vrach neutral"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "Обычно вы говорите: «Нельзя».",
+      "en": "Usually you say, \"Not allowed.\"",
+      "do": [
+       "cam anya mid",
+       "look anya vrach",
+       "mood anya smug"
+      ]
+     },
+     {
+      "who": "vrach",
+      "t": "Это для больного.",
+      "en": "It's for a patient.",
+      "do": [
+       "cam vrach close",
+       "look vrach up",
+       "mood vrach neutral"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "А зачем ему три?",
+      "en": "And what does he need three for?",
+      "do": [
+       "cam wide",
+       "look anya vrach",
+       "mood anya confused"
+      ]
+     },
+     {
+      "who": "vrach",
+      "t": "Чтобы жить.",
+      "en": "To live.",
+      "do": [
+       "cam vrach close",
+       "look vrach anya",
+       "mood vrach sad"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "И часто он болеет?",
+      "en": "And is he often ill?",
+      "do": [
+       "cam anya mid",
+       "mood anya thinking",
+       "look anya k2"
+      ]
+     },
+     {
+      "who": "vrach",
+      "t": "Часто. Это мой лучший клиент.",
+      "en": "Often. He's my best customer.",
+      "do": [
+       "cam vrach mid",
+       "mood vrach love",
+       "look vrach k2"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "А может, вот это вместо?",
+      "en": "Maybe this instead?",
+      "do": [
+       "cam wide",
+       "hold anya vegetables",
+       "mood anya happy",
+       "look anya vrach"
+      ]
+     },
+     {
+      "who": "vrach",
+      "t": "Не вместо, а вместе.",
+      "en": "Not instead. As well.",
+      "do": [
+       "cam vrach close",
+       "mood vrach thinking",
+       "look vrach cam"
+      ]
+     },
+     {
+      "cut": {
+       "set": "street",
+       "time": "day",
+       "cast": {
+        "vrach": "L",
+        "anya": "OFFR"
+       },
+       "props": [
+        "b=bench@C*1.3",
+        "v=vegetables@C*.7 on:b"
+       ]
+      }
+     },
+     {
+      "do": [
+       "hold vrach cake",
+       "mood vrach love",
+       "look vrach down",
+       "cam vrach mid"
+      ],
+      "wait": 1.6
+     },
+     {
+      "do": [
+       "cam wide",
+       "eat vrach",
+       "enter anya R",
+       "hold anya money",
+       "mood anya surprised",
+       "look anya vrach"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "vrach",
+      "t": "Ему уже лучше.",
+      "en": "He's feeling better already.",
+      "do": [
+       "cam vrach close",
+       "look vrach anya",
+       "mood vrach scared"
+      ],
+      "after": [
+       "mood vrach happy",
+       "look vrach cam"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Кто этот больной?",
+     "en": "Who is this patient?",
+     "a": [
+      "Сам врач",
+      "The doctor himself"
+     ],
+     "no": [
+      [
+       "Друг А́ни",
+       "A friend of Anya's"
+      ],
+      [
+       "Дедушка",
+       "Grandpa"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "петь",
+     "clip": {
+      "set": "carinside",
+      "time": "day",
+      "cast": {
+       "sharik": "L",
+       "mama": "R"
+      },
+      "say": [
+       {
+        "do": [
+         "mood mama love",
+         "look mama up",
+         "fx notes mama",
+         "sfx music",
+         "look sharik mama",
+         "mood sharik happy"
+        ],
+        "wait": 1.3
+       },
+       {
+        "who": "sharik",
+        "t": "Ты поёшь!",
+        "en": "You're singing!",
+        "do": [
+         "mood sharik love",
+         "look sharik mama"
+        ],
+        "after": [
+         "mood mama surprised"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "Это машина.",
+        "en": "That's the car.",
+        "do": [
+         "look mama cam",
+         "mood mama neutral",
+         "cam mama mid"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "Хорошо поёт.",
+        "en": "It sings well.",
+        "do": [
+         "cam wide",
+         "look sharik cam",
+         "mood sharik happy"
+        ],
+        "after": [
+         "mood mama happy"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Ты очень хорошо поёшь.",
+       "You sing very well."
+      ],
+      [
+       "Я не умею петь.",
+       "I can't sing."
+      ],
+      [
+       "Мы часто поём вместе.",
+       "We often sing together."
+      ]
+     ]
+    },
+    {
+     "id": "песня",
+     "clip": {
+      "set": "restaurant",
+      "time": "evening",
+      "cast": {
+       "papa": "L",
+       "mama": "R"
+      },
+      "say": [
+       {
+        "who": "papa",
+        "t": "О! На́ша песня.",
+        "en": "Oh! Our song.",
+        "do": [
+         "sfx music",
+         "fx notes papa",
+         "mood papa love",
+         "look papa mama",
+         "mood mama neutral",
+         "look mama papa"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "Это твой телефон.",
+        "en": "That's your phone.",
+        "do": [
+         "look mama papa",
+         "gest mama point",
+         "mood mama smug",
+         "cam wide"
+        ],
+        "after": [
+         "hold papa phone",
+         "sfx ring",
+         "mood papa surprised",
+         "look papa down"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я знаю эту песню.",
+       "I know this song."
+      ],
+      [
+       "Это очень старая песня.",
+       "It's a very old song."
+      ],
+      [
+       "Кто написал эту песню?",
+       "Who wrote this song?"
+      ]
+     ]
+    },
+    {
+     "id": "музыка",
+     "clip": {
+      "set": "stairwell",
+      "time": "night",
+      "cast": {
+       "baba": "L",
+       "misha": "R"
+      },
+      "props": [
+       "ra=radio@CR*.8"
+      ],
+      "say": [
+       {
+        "who": "baba",
+        "t": "Ночь! Что это за музыка?",
+        "en": "It's night! What's this music?",
+        "do": [
+         "hold baba broom",
+         "mood baba angry",
+         "sfx music",
+         "fx notes ra",
+         "look baba misha",
+         "mood misha scared"
+        ]
+       },
+       {
+        "who": "misha",
+        "t": "Всё, всё. Извините.",
+        "en": "All right, all right. Sorry.",
+        "do": [
+         "look misha ra",
+         "fx sweat misha"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Стой. Хорошая.",
+        "en": "Wait. It's good.",
+        "do": [
+         "look baba ra",
+         "mood baba love",
+         "cam wide"
+        ],
+        "after": [
+         "hold baba none",
+         "dance baba",
+         "fx notes ra",
+         "mood misha happy"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я люблю такую музыку.",
+       "I like this kind of music."
+      ],
+      [
+       "Под эту музыку хорошо спать.",
+       "This music's good to sleep to."
+      ],
+      [
+       "Какую музыку вы слушаете?",
+       "What music do you listen to?"
+      ]
+     ]
+    },
+    {
+     "id": "любимый",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "boris": "L",
+       "anya": "R"
+      },
+      "props": [
+       "tr=trashbin@RR"
+      ],
+      "say": [
+       {
+        "who": "boris",
+        "t": "Стой! Это моя любимая.",
+        "en": "Stop! That's my favourite.",
+        "do": [
+         "hold anya boxempty",
+         "look anya tr",
+         "mood boris scared",
+         "look boris anya",
+         "gest boris raise"
+        ]
+       },
+       {
+        "who": "anya",
+        "t": "Она же пустая.",
+        "en": "But it's empty.",
+        "do": [
+         "look anya boris",
+         "mood anya confused"
+        ],
+        "after": [
+         "hold anya none",
+         "prop bx=box@C*1.6 pop",
+         "move boris C",
+         "sfx pop",
+         "look anya boris"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Уже нет.",
+        "en": "Not any more.",
+        "do": [
+         "cam wide",
+         "look boris cam",
+         "mood boris smug",
+         "mood anya surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Это моё любимое место.",
+       "This is my favourite place."
+      ],
+      [
+       "Какая твоя любимая книга?",
+       "What's your favourite book?"
+      ],
+      [
+       "Сегодня мой любимый день.",
+       "Today's my favourite day."
+      ]
+     ]
+    },
+    {
+     "id": "прекратить",
+     "clip": {
+      "set": "busstopset",
+      "time": "night",
+      "cast": {
+       "baba": "L",
+       "sharik": "R"
+      },
+      "say": [
+       {
+        "do": [
+         "sfx bark",
+         "jump sharik",
+         "mood sharik angry",
+         "look sharik right",
+         "mood baba sleepy"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "baba",
+        "t": "Шарик! Прекрати.",
+        "en": "Sharik! Stop it.",
+        "do": [
+         "mood baba angry",
+         "look baba sharik",
+         "sfx bark"
+        ]
+       },
+       {
+        "who": "sharik",
+        "t": "Всё, всё.",
+        "en": "All right, all right.",
+        "do": [
+         "look sharik baba",
+         "mood sharik sad"
+        ],
+        "after": [
+         "look sharik right",
+         "look baba left",
+         "mood baba neutral"
+        ]
+       },
+       {
+        "do": [
+         "cam sharik mid",
+         "look sharik cam",
+         "mood sharik thinking"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "sharik",
+        "t": "…Гав.",
+        "en": "…Woof.",
+        "do": [
+         "cam wide",
+         "mood sharik smug",
+         "look sharik right"
+        ],
+        "after": [
+         "mood baba angry",
+         "look baba sharik"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Прекрати играть с едой.",
+       "Stop playing with your food."
+      ],
+      [
+       "Я не могу прекратить!",
+       "I can't stop!"
+      ],
+      [
+       "Прекратите, тут люди.",
+       "Stop it, there are people here."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Не пой!",
+     "en": "Don't sing!"
+    },
+    "set": "bathroom",
+    "time": "morning",
+    "cast": {
+     "gosha": "R",
+     "boris": "OFFL"
+    },
+    "props": [
+     "s1=word:ПЕТЬ@C*.95",
+     "s2=word:НЕ@C*.95 on:s1"
+    ],
+    "say": [
+     {
+      "do": [
+       "mood gosha love",
+       "fx notes gosha",
+       "sfx music",
+       "dance gosha",
+       "cam gosha mid"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "gosha",
+      "t": "Хлеб! Хлеб… Хлеб…",
+      "en": "Bread! Bread… Bread…",
+      "do": [
+       "cam gosha mid",
+       "fx notes gosha",
+       "mood gosha love"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Что это за музыка?",
+      "en": "What's this music?",
+      "do": [
+       "cam wide",
+       "enter boris L",
+       "mood boris sleepy",
+       "look boris gosha"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "Любимая песня! Хлеб, хлеб…",
+      "en": "My favourite song! Bread, bread…",
+      "do": [
+       "cam gosha close",
+       "fx notes gosha",
+       "look gosha cam"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Прекрати. Там напи́сано.",
+      "en": "Stop it. It says so over there.",
+      "do": [
+       "cam wide",
+       "mood boris angry",
+       "gest boris point",
+       "look boris s1",
+       "look gosha s1"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "Что напи́сано? Что напи́сано?",
+      "en": "What does it say? What does it say?",
+      "do": [
+       "cam gosha mid",
+       "mood gosha happy",
+       "look gosha boris"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "jump boris",
+       "look boris s1",
+       "mood boris thinking"
+      ],
+      "wait": 1.4
+     },
+     {
+      "do": [
+       "cam s1 mid",
+       "look boris s2"
+      ],
+      "wait": 1.3
+     },
+     {
+      "do": [
+       "cam boris close",
+       "mood boris scared",
+       "look boris cam",
+       "fx sweat boris"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "boris",
+      "t": "Там… то, что надо.",
+      "en": "It says… what it should say.",
+      "do": [
+       "cam boris close",
+       "mood boris smug",
+       "look boris up"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "То, что надо! То, что надо…",
+      "en": "What it should say! What it should say…",
+      "do": [
+       "cam wide",
+       "fx notes gosha",
+       "dance gosha",
+       "mood gosha love",
+       "sfx music"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Не пой!",
+      "en": "Don't sing!",
+      "do": [
+       "cam boris close",
+       "mood boris angry",
+       "look boris gosha",
+       "fx anger boris"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "Не пой, не пой… хлеб…",
+      "en": "Don't sing, don't sing… bread…",
+      "do": [
+       "cam gosha mid",
+       "mood gosha love",
+       "look gosha up",
+       "fx notes gosha"
+      ],
+      "after": [
+       "cam wide",
+       "exit boris left",
+       "sfx door"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Хлеб, хлеб…",
+      "en": "Bread, bread…",
+      "do": [
+       "cam gosha close",
+       "look gosha left",
+       "mood gosha surprised"
+      ],
+      "after": [
+       "mood gosha smug",
+       "look gosha cam"
+      ],
+      "off": true
+     }
+    ],
+    "ask": {
+     "q": "Почему Бори́с не говорит, что там напи́сано?",
+     "en": "Why won't Boris say what's written there?",
+     "a": [
+      "Он не умеет читать",
+      "He can't read"
+     ],
+     "no": [
+      [
+       "Там ничего не напи́сано",
+       "There's nothing written there"
+      ],
+      [
+       "Он не хочет говорить с Го́шей",
+       "He doesn't want to talk to Gosha"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "устать",
+     "clip": {
+      "set": "livingroom",
+      "time": "evening",
+      "cast": {
+       "boris": "R",
+       "misha": "OFFL"
+      },
+      "props": [
+       "so=sofa@R*1.7"
+      ],
+      "say": [
+       {
+        "who": "misha",
+        "t": "Ох… Я устал.",
+        "en": "Oof… I'm tired.",
+        "do": [
+         "enter misha L",
+         "hold misha box",
+         "mood misha sleepy",
+         "fx sweat misha",
+         "look boris misha",
+         "mood boris sleepy"
+        ],
+        "after": [
+         "hold misha none",
+         "faint misha",
+         "sfx crash"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "Я тоже устал.",
+        "en": "I'm tired too.",
+        "do": [
+         "look boris down",
+         "mood boris sad",
+         "cam boris mid"
+        ]
+       },
+       {
+        "who": "misha",
+        "t": "Ты же весь день спал.",
+        "en": "You slept all day.",
+        "do": [
+         "cam wide"
+        ],
+        "after": [
+         "mood boris smug",
+         "look boris cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "За этот год я очень устал.",
+       "I've got very tired this year."
+      ],
+      [
+       "Я устал ждать.",
+       "I'm tired of waiting."
+      ],
+      [
+       "Вы уста́ли? Садитесь.",
+       "Are you tired? Sit down."
+      ]
+     ]
+    },
+    {
+     "id": "лежать",
+     "clip": {
+      "set": "forest",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "baba": "OFFR"
+      },
+      "props": [
+       "bb=bench@CR*.7"
+      ],
+      "say": [
+       {
+        "do": [
+         "faint dima",
+         "cam wide"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "baba",
+        "t": "Молодой человек! Вы почему лежите?",
+        "en": "Young man! Why are you lying there?",
+        "do": [
+         "enter baba CR",
+         "hold baba basket",
+         "mood baba scared",
+         "look baba dima"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "Я на работе.",
+        "en": "I'm at work.",
+        "do": [
+         "cam wide"
+        ],
+        "after": [
+         "mood baba confused",
+         "look baba cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Не лежи около две́ри.",
+       "Don't lie by the door."
+      ],
+      [
+       "Я люблю лежать на солнце.",
+       "I like lying in the sun."
+      ],
+      [
+       "Твой документ лежит на столе.",
+       "Your document's lying on the table."
+      ]
+     ]
+    },
+    {
+     "id": "плечо",
+     "clip": {
+      "set": "metro",
+      "time": "morning",
+      "cast": {
+       "anya": "L",
+       "misha": "C"
+      },
+      "say": [
+       {
+        "who": "anya",
+        "t": "Извините… Это моё плечо.",
+        "en": "Excuse me… That's my shoulder.",
+        "do": [
+         "sleep misha",
+         "mood misha sleepy",
+         "look anya misha",
+         "mood anya scared",
+         "fx zzz misha"
+        ]
+       },
+       {
+        "who": "misha",
+        "t": "Хорошее плечо.",
+        "en": "It's a nice shoulder.",
+        "do": [
+         "mood misha love",
+         "cam wide"
+        ],
+        "after": [
+         "look anya cam",
+         "mood anya confused",
+         "fx zzz misha"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Го́ша сидит у меня на плече.",
+       "Gosha is sitting on my shoulder."
+      ],
+      [
+       "Плечи у меня больши́е.",
+       "I've got big shoulders."
+      ],
+      [
+       "Он держит меня за плечо.",
+       "He's holding me by the shoulder."
+      ]
+     ]
+    },
+    {
+     "id": "чувствовать",
+     "clip": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": {
+       "vrach": "L",
+       "papa": "R",
+       "mama": "OFFL"
+      },
+      "props": [
+       "b=bed@R*1.6"
+      ],
+      "say": [
+       {
+        "who": "vrach",
+        "t": "Как вы себя чувствуете?",
+        "en": "How are you feeling?",
+        "do": [
+         "hold papa thermometer",
+         "mood papa sad",
+         "look vrach papa",
+         "mood vrach neutral",
+         "look papa up"
+        ]
+       },
+       {
+        "who": "papa",
+        "t": "Плохо. Очень плохо.",
+        "en": "Bad. Very bad.",
+        "do": [
+         "mood papa sad",
+         "look papa vrach",
+         "cam papa mid"
+        ]
+       },
+       {
+        "who": "mama",
+        "t": "Еда готова!",
+        "en": "Food's ready!",
+        "do": [
+         "cam wide",
+         "look papa left",
+         "mood papa surprised"
+        ],
+        "after": [
+         "hold papa none",
+         "mood papa happy",
+         "exit papa left",
+         "mood vrach surprised",
+         "look vrach papa"
+        ],
+        "off": true
+       }
+      ]
+     },
+     "more": [
+      [
+       "Я чувствую, вы уста́ли.",
+       "I sense that you're tired."
+      ],
+      [
+       "Я ничего не чувствую.",
+       "I can't feel anything."
+      ],
+      [
+       "Я плохо себя чувствую.",
+       "I don't feel well."
+      ]
+     ]
+    },
+    {
+     "id": "пора",
+     "clip": {
+      "set": "kitchen",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "baba": "R"
+      },
+      "props": [
+       "t=table@C*1.1",
+       "k=clock:7:00@C*.6 on:t"
+      ],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Ну, мне пора́.",
+        "en": "Well, I must be going.",
+        "do": [
+         "look prodavets k",
+         "mood prodavets neutral",
+         "look baba prodavets",
+         "mood baba happy"
+        ]
+       },
+       {
+        "do": [
+         "swap k clock:9:30",
+         "time night",
+         "cam k mid"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "prodavets",
+        "t": "Всё. Точно пора́.",
+        "en": "Right. I really must be going.",
+        "do": [
+         "cam wide",
+         "look prodavets k",
+         "mood prodavets sleepy"
+        ]
+       },
+       {
+        "who": "baba",
+        "t": "Ещё чаю?",
+        "en": "More tea?",
+        "do": [
+         "hold baba teapot",
+         "mood baba smug",
+         "look baba prodavets"
+        ],
+        "after": [
+         "hold prodavets tea",
+         "drink prodavets",
+         "mood prodavets love"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "До свидания, мне пора́.",
+       "Goodbye, I have to go."
+      ],
+      [
+       "Тебе давно пора́ спать.",
+       "You should've been in bed long ago."
+      ],
+      [
+       "Пора́ домой, уже почти семь.",
+       "Time to go home, it's almost seven."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Я просто лежу",
+     "en": "I'm just lying down"
+    },
+    "set": "livingroom",
+    "time": "evening",
+    "cast": {
+     "baba": "OFFL",
+     "anya": "CL",
+     "ded": "OFFR"
+    },
+    "props": [
+     "c1=chair@L*.9",
+     "c2=chair@L*.9",
+     "c3=chair@L*.9",
+     "c4=chair@L*.9",
+     "w=fridge@R*1.1",
+     "s=sofa@C*2.2",
+     "pn=emptypan@R*.65"
+    ],
+    "say": [
+     {
+      "do": [
+       "enter baba L drop",
+       "faint baba",
+       "sfx boing",
+       "look anya baba",
+       "mood anya surprised",
+       "cam wide"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "anya",
+      "t": "Бабушка, пора́ спать. Ты устала.",
+      "en": "Grandma, time for bed. You're tired.",
+      "do": [
+       "cam wide",
+       "mood anya love",
+       "look anya baba"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Я не устала. Я просто лежу.",
+      "en": "I'm not tired. I'm just lying down.",
+      "do": [
+       "cam w xclose",
+       "mood baba neutral"
+      ]
+     },
+     {
+      "who": "anya",
+      "t": "А это зачем?",
+      "en": "And what's this for?",
+      "do": [
+       "cam wide",
+       "look anya pn",
+       "gest anya hips",
+       "mood anya confused",
+       "fx question pn"
+      ]
+     },
+     {
+      "who": "baba",
+      "t": "Это тоже просто лежит.",
+      "en": "That's just lying there too.",
+      "do": [
+       "cam w xclose"
+      ],
+      "after": [
+       "cam wide",
+       "exit anya right"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "time night",
+       "sfx steps"
+      ],
+      "wait": 1.4
+     },
+     {
+      "do": [
+       "cam wide",
+       "enter ded CL",
+       "mood ded love",
+       "look ded pn"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "baba",
+      "t": "Я не сплю…",
+      "en": "I'm not asleep…",
+      "do": [
+       "cam wide",
+       "jump ded",
+       "mood ded scared"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Не спишь, не спишь.",
+      "en": "No, no, you're not.",
+      "do": [
+       "cam ded mid",
+       "mood ded love",
+       "look ded right"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Плечи холодные.",
+      "en": "Your shoulders are cold.",
+      "do": [
+       "cam wide",
+       "hold ded coat",
+       "look ded right"
+      ],
+      "after": [
+       "hold ded none",
+       "hold baba coat",
+       "fx hearts w"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "exit ded right",
+       "sfx door"
+      ],
+      "wait": 1.5
+     },
+     {
+      "cut": {
+       "set": "livingroom",
+       "time": "morning",
+       "cast": {
+        "baba": "C",
+        "anya": "OFFL"
+       },
+       "props": [
+        "s=sofa@C*2",
+        "kl=clock:8:00@LL*.8"
+       ]
+      }
+     },
+     {
+      "do": [
+       "hold baba coat",
+       "mood baba confused",
+       "look baba down",
+       "cam baba mid"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "anya",
+      "t": "Бабушка, ты как себя чувствуешь? Уже восемь!",
+      "en": "Grandma, how are you feeling? It's eight already!",
+      "do": [
+       "cam wide",
+       "look baba left",
+       "mood baba surprised"
+      ],
+      "off": true
+     },
+     {
+      "do": [
+       "cam baba close",
+       "look baba down",
+       "mood baba love"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "baba",
+      "t": "Восемь… Пора́ спать.",
+      "en": "Eight… Time for bed.",
+      "do": [
+       "cam baba close",
+       "mood baba love",
+       "look baba cam"
+      ],
+      "after": [
+       "cam wide",
+       "sleep baba",
+       "fx hearts baba"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Кто был в комнате ночью?",
+     "en": "Who was in the room during the night?",
+     "a": [
+      "Дедушка",
+      "Grandpa"
+     ],
+     "no": [
+      [
+       "Ми́ша",
+       "Misha"
+      ],
+      [
+       "Никто",
+       "Nobody"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

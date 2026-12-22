@@ -1,0 +1,32 @@
+{
+ "name": "Русский",
+ "title": "Русский: scroll to learn",
+ "hello": "A thousand words of Russian, one cartoon at a time. You don’t need to know the letters yet. Turn the sound on and scroll.",
+ "other": "<a href=\"https://leomarston.github.io/espa-a/\" style=\"color:inherit\">Español</a> · <a href=\"https://leomarston.github.io/italia/\" style=\"color:inherit\">Italiano</a> · <a href=\"lenta.html\" style=\"color:inherit\">Лента</a>",
+ "colors": {
+  "panel": "#6B1D2A",
+  "panel2": "#4C141E",
+  "hot": "#E8492F",
+  "soft": "#F0C3B8"
+ },
+ "trim": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Crect width='36' height='18' fill='%23FBF0D9'/%3E%3Cpath d='M18 2 25 9 18 16 11 9ZM0 2 7 9 0 16M36 2 29 9 36 16' fill='%23D8432C'/%3E%3Cpath d='M18 6 21 9 18 12 15 9Z' fill='%23FBF0D9'/%3E%3Cpath d='M8 1h2v2H8zM26 1h2v2h-2zM8 15h2v2H8zM26 15h2v2h-2z' fill='%23D8432C'/%3E%3C/svg%3E",
+ "sets": {},
+ "signs": {
+  "N": "С",
+  "S": "Ю",
+  "HOTEL": "ОТЕЛЬ"
+ },
+ "about": "<p>The cartoons, stories and voices were made with AI: the drawings are code, the words were written by Claude with help from real sentences by people on <a href=\"https://tatoeba.org\" target=\"_blank\" rel=\"noopener\">Tatoeba</a> (CC BY 2.0), and the voices are synthetic (<a href=\"https://huggingface.co/Supertone/supertonic-3\" target=\"_blank\" rel=\"noopener\">Supertonic</a>). Stress marks from OpenRussian (CC BY-SA 4.0). Word order by frequency in film subtitles (OpenSubtitles, CC BY-SA 4.0).</p><p style=\"margin-top:8px\">Progress is kept only on this phone.</p>",
+ "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" fill=\"#6B1D2A\"/><rect x=\"66\" y=\"126\" width=\"380\" height=\"250\" rx=\"46\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" transform=\"rotate(-5 256 251)\"/><path d=\"M190 366v78l72-74z\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" stroke-linejoin=\"round\"/><path d=\"M188 352h84v24h-84z\" fill=\"#FBF0D9\" transform=\"rotate(-5 256 251)\"/><g transform=\"rotate(-5 256 251)\" fill=\"#D8432C\"><path d=\"M340 176v154h-42v-48h-18l-34 48h-50l42-56q-32-12-32-46 0-52 60-52zm-42 34h-28q-24 0-24 20t24 20h28z\"/></g></svg>",
+ "translit": true,
+ "cover": {
+  "set": "street",
+  "time": "day",
+  "cast": {
+   "anya": "L",
+   "dima": "R"
+  },
+  "props": [],
+  "say": []
+ }
+}

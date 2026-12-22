@@ -1,0 +1,59 @@
+# Records every line of the days listed in factory/render.json, checks each one by transcribing it back, and publishes the site.
+name: voices
+on:
+  push: { branches: [main], paths: ['factory/render.json'] }
+concurrency: { group: voices, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { days: '${{ steps.d.outputs.days }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: factory/render.json, sparse-checkout-cone-mode: false }
+      - id: d
+        run: echo "days=$(python3 -c "import json;print(json.dumps(json.load(open('factory/render.json'))['days']))")" >> "$GITHUB_OUTPUT"
+  day:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { day: '${{ fromJson(needs.plan.outputs.days) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: factory }
+      - uses: actions/cache@v4
+        id: m
+        with: { path: models, key: models-1 }
+      - if: steps.m.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models && cd models
+          curl -sSL --retry 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2 | tar xj
+          curl -sSL --retry 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2 | tar xj
+          ls
+      - run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+          pip install -q sherpa_onnx==2.0.4 numpy pymorphy3 simplemma
+          gunzip -k factory/data/*.gz
+          mkdir -p out && MODELS=$PWD/models REPORTS=$PWD/out python3 factory/tools/render.py ru ${{ matrix.day }} out 2> err.txt | tail -60; tail -3 err.txt; test -f out/d$(printf %02d ${{ matrix.day }}).json
+      - uses: actions/upload-artifact@v4
+        with: { name: 'day-${{ matrix.day }}', path: out, retention-days: 3 }
+  publish:
+    needs: [plan, day]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got, pattern: 'day-*', merge-multiple: true }
+      - run: |
+          sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null)
+          pip install -q cairosvg pymorphy3 simplemma
+          gunzip -kf factory/data/*.gz
+          mkdir -p course/a factory/reports
+          for f in got/d??.json; do d=$(basename $f .json); rm -rf course/a/$d; cp -r got/a/$d course/a/; cp $f course/; done
+          cp got/*.report.json factory/reports/ || true
+          python3 factory/tools/pack.py ru .
+          rm -f factory/data/ru_stress.json factory/data/lem_??.txt; rm -rf got
+          git config user.name Claude; git config user.email noreply@anthropic.com
+          git add -A . ':!models'; git commit -qm "Voices: days ${{ needs.plan.outputs.days }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done

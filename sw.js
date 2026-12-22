@@ -1,5 +1,5 @@
 /* Audio you have heard stays on the phone, so going over old words costs no data and works on the metro. */
-const V='2415d08b',AUDIO='scroll-audio',APP='scroll-app-'+V;
+const V='08223588',AUDIO='scroll-audio',APP='scroll-app-'+V;
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('scroll-app-')&&x!==APP).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;

@@ -9,6 +9,6 @@ Static site, no build step, no tracking. Every video is drawn live in the browse
 
 ## Учёба (Learn)
 
-A 30-day path through the 1,000 most common Russian words, about 46 new words a day. Each day mixes new-word cards, short dialogue scenes that use only the words learned so far, and quick checks. Words come back for review after 1, 3, 7, 14 and 30 days. Days 1–4 are ready.
+Learn Russian by scrolling. In the Feed, the third tab at the top (Учёба) turns the feed into a day of the 30-day path to the 1,000 most common words: full-screen clips of new words, short voiced scenes that use only the words learned so far, and one-tap checks. Words from earlier days come back as checks inside later days, after 1, 3, 7, 14 and 30 days. The Learn tab at the bottom shows progress and lets you pick a day. Days 1–4 are ready.
 
 Lines are read aloud by the phone's own Russian voice. The content is made and checked by the scripts in `factory/`.

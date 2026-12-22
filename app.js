@@ -304,7 +304,7 @@ function setCurrent(i) {
 }
 let dragging = false;
 const dlgOpen = () => document.querySelector('dialog[open]');
-const canPlay = () => tab === 'feed' && !prof && !document.hidden && !gateOpen && !dlgOpen() && !dragging;
+const canPlay = () => tab === 'feed' && !prof && !document.hidden && !gateOpen && !dlgOpen() && !dragging && !window.LEARN_ON;
 
 async function activate() {
   if (act === cur || cur < 0) { sync(); return; }
@@ -490,7 +490,12 @@ function openFeed(kind, quiet) {
   const l = kind === 'fol' ? folList : mainList; want = true; openList(l, l.idx); if (!quiet) sync();
 }
 backBtn.innerHTML = IC.back; backBtn.addEventListener('click', closeList);
-$('#feeds').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; b.blur(); if (b.dataset.feed !== list.kind) openFeed(b.dataset.feed); });
+$('#feeds').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; b.blur();
+  if (b.dataset.feed === 'learn') { halt(); $$('#feeds button').forEach(x => x.setAttribute('aria-selected', x === b)); if (window.LEARN) LEARN.feed(); return; }
+  if (window.LEARN_ON && window.LEARN) { LEARN.hideFeed(); $$('#feeds button').forEach(x => x.setAttribute('aria-selected', x.dataset.feed === list.kind)); if (b.dataset.feed === list.kind) { want = true; return sync(); } }
+  if (b.dataset.feed !== list.kind) openFeed(b.dataset.feed);
+});
 
 function buildMain(startId) {
   const last = st.last && byId.has(st.last.id) ? st.last : null, reels = items.some(i => !isToon(i)), flow = new Flow();
@@ -529,7 +534,8 @@ function place(t, p, keep) {         // what is on top: the feed, a page, or an 
   $$('button', tabsEl).forEach(b => b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   document.querySelector('meta[name=theme-color]').content = onFeed || dark.matches ? (onFeed ? '#000000' : '#0B0B0C') : '#ffffff';
   if (prof && !keep) drawProf(); else if (!prof && t !== 'feed' && (was !== t || !pages[t].firstChild)) DRAW[t]();
-  if (!onFeed) halt(); layer();
+  if (!onFeed) { halt(); if (window.LEARN) LEARN.pause(); } else if (window.LEARN_ON && window.LEARN) LEARN.feed();
+  layer();
 }
 function showTab(t) {
   if (t === 'feed') { if (tab === 'feed' && !prof) { if (!isMain()) { openFeed('all'); } return; } if (!isMain()) { place('feed'); openFeed('all'); return; } place('feed'); return sync(); }

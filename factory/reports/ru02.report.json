@@ -1,0 +1,116 @@
+[
+ {
+  "at": "w09/2",
+  "want": "Да.",
+  "heard": "Da.",
+  "err": 1.0
+ },
+ {
+  "at": "w10/word",
+  "want": "но.",
+  "heard": "No.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/1",
+  "want": "Ещё!",
+  "heard": "Ещ<unk>.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/2",
+  "want": "Ещё!",
+  "heard": "Ещ<unk>.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/3",
+  "want": "Ещё?..",
+  "heard": "Ещ<unk>?",
+  "err": 1.0
+ },
+ {
+  "at": "w16/3",
+  "want": "Мя́у.",
+  "heard": "Meow.",
+  "err": 1.33
+ },
+ {
+  "at": "e4/7",
+  "want": "Да!",
+  "heard": "Da.",
+  "err": 1.0
+ },
+ {
+  "at": "w21/word",
+  "want": "в.",
+  "heard": "Um",
+  "err": 2.0
+ },
+ {
+  "at": "w26/word",
+  "want": "на.",
+  "heard": "Nah.",
+  "err": 1.0
+ },
+ {
+  "at": "w28/2",
+  "want": "Наш.",
+  "heard": "Now.",
+  "err": 1.0
+ },
+ {
+  "at": "w28/word",
+  "want": "пол.",
+  "heard": "Paul.",
+  "err": 1.33
+ },
+ {
+  "at": "e6/2",
+  "want": "Я.",
+  "heard": "Yeah.",
+  "err": 4.0
+ },
+ {
+  "at": "w39/1",
+  "want": "Они́?",
+  "heard": "Honey.",
+  "err": 1.67
+ },
+ {
+  "at": "w39/word",
+  "want": "они́.",
+  "heard": "А не",
+  "err": 0.67
+ },
+ {
+  "at": "w40/more2",
+  "want": "Два окна́, одна́ дверь.",
+  "heard": "2 окна, 1 дверь.",
+  "err": 0.44
+ },
+ {
+  "at": "e8/7",
+  "want": "Они́.",
+  "heard": "Ani",
+  "err": 1.0
+ },
+ {
+  "at": "letter Г",
+  "want": "гриб.",
+  "heard": "Грип.",
+  "err": 0.25
+ },
+ {
+  "at": "letter З",
+  "want": "зонт.",
+  "heard": "Zont.",
+  "err": 1.0
+ },
+ {
+  "at": "letter Й",
+  "want": "чай.",
+  "heard": "Chi.",
+  "err": 1.0
+ }
+]

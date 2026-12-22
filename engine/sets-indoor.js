@@ -199,7 +199,7 @@ bg(o){const w='#7F2E3B',w2='#8E3B46';R(X0,Y0,XW,1400,w);
  // café half-curtain
  ln(80,330,458,330,8,C.yel);{const p=[[92,334]];for(let i=0;i<=8;i++)p.push([92+i*43.75,334]);const b=[];for(let i=8;i>=0;i--){b.push([92+i*43.75,452]);if(i)b.push([92+i*43.75-22,466])}shape(poly([...p,...b],4,.5),C.cream,5);for(let i=1;i<8;i++)ln(92+i*43.75,346,92+i*43.75,440,4,'#E2CDA4');R(96,424,344,10,C.tom)}
  // menu board
- at(806,222,()=>{box(-196,-170,392,332,C.wood,7,3);box(-174,-148,348,288,'#1E2B3A',5,4);txt('МЕНЮ',0,-94,48,C.yel);[['чай','90'],['кофе','150'],['блины','200'],['борщ','250']].forEach(([a,b],i)=>{const y=-48+i*42;txt(a,-146,y,38,C.cream,HAND,'left');txt(b,146,y,38,C.pink,HAND,'right');for(let x=ctx.measureText(a).width-130+20;x<60;x+=16)dot(x,y-6,2,'#8299A8')});
+ at(806,222,()=>{box(-196,-170,392,332,C.wood,7,3);box(-174,-148,348,288,'#1E2B3A',5,4);txt('МЕНЮ',0,-94,48,C.yel);[['чай','90 '],['кофе','150 '],['блины','200 '],['борщ','250 ']].forEach(([a,b],i)=>{const y=-48+i*42;txt(a,-146,y,38,C.cream,HAND,'left');txt(b,146,y,38,C.pink,HAND,'right');for(let x=ctx.measureText(a).width-130+20;x<60;x+=16)dot(x,y-6,2,'#8299A8')});
   txt('Кота не кормить!',0,124,29,C.yel,HAND)},1,.012);
  // the bar on the right, piano on the left
  box(1090,470,460,570,C.wood,7);box(1070,446,480,32,'#B5622F',6);shelf(1120,230,360);for(let i=0;i<4;i++)at(1170+i*84,230,()=>{quad([[-28,-44],[28,-44],[18,0],[-18,0]],[C.tom,C.yel,C.tealL,C.cream][i],5,i);ink(curve([[28,-38],[46,-32],[40,-14],[22,-12]],i,.3),6)});

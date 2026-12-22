@@ -78,7 +78,7 @@ PROPS.door={w:280,h:486,d(o){const a=(o&&o.open||0)*1.2,c=Math.cos(a),s=Math.sin
  const P=rp([M(0,0),M(1,0),M(1,1),M(0,1)],5,82);
  pat(P,C.tealL,()=>{const q=new Path2D(),d=[];for(let i=-5;i<3;i++)for(const k of[0,1]){const u=i/3;q.moveTo(...M(k?1-u:u,0));q.lineTo(...M(k?-1-u:u+2,1))}
   ink(q,5,C.teal);for(let j=1;j<12;j++)for(let i=0;i<3;i++){const u=i/3+(j%2?1/6:0);if(u>.02)d.push(M(u,j/12))}fill(dots(d,5.5),C.yel)},6);
- const e=M(.5,.2);G(()=>{ctx.translate(...e);ctx.scale(Math.max(.15,c),1);S2(bx(-29,-24,29,24,6,84),C.cream);txt('12',0,13,36)});
+ const e=M(.5,.2);G(()=>{ctx.translate(...e);ctx.scale(Math.max(.15,c),1);S2(bx(-20,-14,20,14,6,84),C.cream);fill(E(0,0,7,7,85,.2),C.ink)});
  const k=M(.87,.5);S2(bx(k[0]-11*c-1,k[1]-30,k[0]+11*c+1,k[1]+34,8,85),C.yel);tube([[k[0],k[1]-8],[k[0]-34*c-4,k[1]-8]],9,C.yel,86);fill(E(k[0],k[1]+16,4,7,87),C.ink);
  ink(segs([[-134,-2,134,-2]]),6)}};
 

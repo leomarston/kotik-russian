@@ -194,7 +194,7 @@ SETS.station={floor:1180,clock:[540,322],bg(o){const c=light(o,'station',SN);
  for(const s of[-1,1])shape(blob([[540+s*104,236+176],[540+s*188,412],[540+s*232,412],[540+s*210,368],[540+s*188,330],[540+s*188,280]],1,0),c(W2),0);
  // big letters on a frame
  for(const x of[320,380,440,500,560,620,680,740,760])box(x,168,5,50,c(C.ink));box(312,190,458,6,c(C.ink));
- G(()=>{const s='ВОКЗАЛ';ctx.font='400 108px Dela';ctx.textAlign='left';ctx.textBaseline='alphabetic';const w=[...s].map(q=>ctx.measureText(q).width+5),t=w.reduce((a,b)=>a+b,0);let x=540-t/2;[...s].forEach((q,i)=>{ctx.lineJoin='round';ctx.lineWidth=13;ctx.strokeStyle=C.ink;ctx.strokeText(q,x+3,185);ctx.fillStyle=c.lit?'#FF8A5C':c(C.tom);ctx.fillText(q,x,187);x+=w[i]})});
+ G(()=>{const s=sign('ВОКЗАЛ');ctx.font=`400 ${s.length>6?84:108}px Dela`;ctx.textAlign='left';ctx.textBaseline='alphabetic';const w=[...s].map(q=>ctx.measureText(q).width+5),t=w.reduce((a,b)=>a+b,0);let x=540-t/2;[...s].forEach((q,i)=>{ctx.lineJoin='round';ctx.lineWidth=13;ctx.strokeStyle=C.ink;ctx.strokeText(q,x+3,185);ctx.fillStyle=c.lit?'#FF8A5C':c(C.tom);ctx.fillText(q,x,187);x+=w[i]})});
  cap(c,[[336,218],[744,218]],18,167,5,44);cap(c,[[240,412],[336,412]],18,168,5,30);cap(c,[[744,412],[840,412]],18,169,5,30);
  // ticket window
  shape(rr(462,600,156,52,5),plate(c),5);text('КАССА',540,637,31,c.lit?C.tomD:c(C.tomD));{const P=new Path2D();P.arc(540,742,52,Math.PI,0);P.lineTo(592,850);P.lineTo(488,850);P.closePath();shape(P,c.lit?GLOW:c('#A9D4D2'),5);box(486,780,108,6,C.ink);fill(poly([[512,850],[512,826],[536,812],[558,826],[558,850]],1,0),c.lit?'#D9A24F':c('#8FBFC0'))}shape(rr(466,848,148,18,3),c(C.wood),5);box(470,900,140,118,c(W3,.1));

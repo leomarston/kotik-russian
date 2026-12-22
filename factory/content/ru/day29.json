@@ -119,8 +119,8 @@
      },
      {
       "who": "anya",
-      "t": "Бабушка, пошли́ на секунду во двор. Просто так.",
-      "en": "Grandma, come down to the yard for a second. No reason.",
+      "t": "Бабушка, пошли́ во двор на минуту. Просто так.",
+      "en": "Grandma, come down to the yard for a minute. No reason.",
       "do": [
        "cam wide",
        "enter anya R",
@@ -147,8 +147,8 @@
      },
      {
       "who": "anya",
-      "t": "…А я ещё ничего не сказала.",
-      "en": "…I haven't said anything yet.",
+      "t": "…Так я ещё ничего не сказала.",
+      "en": "…But I haven't said anything yet.",
       "do": [
        "cam anya close",
        "look anya baba",
@@ -592,8 +592,8 @@
      },
      {
       "who": "baba",
-      "t": "Вот. Теперь полностью.",
-      "en": "There. Now all of me.",
+      "t": "Ну вот. Теперь я вся.",
+      "en": "That's better. Now it's all of me.",
       "do": [
        "cam wide",
        "hold baba none",
@@ -652,8 +652,8 @@
        "Grandpa forgot the name"
       ],
       [
-       "Бабушку так зовут",
-       "That's Grandma's name"
+       "Ми́ша так написал",
+       "Misha wrote it that way"
       ]
      ]
     }
@@ -822,27 +822,22 @@
        "time": "day",
        "weather": "none",
        "cast": {
-        "misha": "L",
         "ded": "C",
         "prodavets": "R"
        },
        "props": [
-        "sh=boat@CL*2.3",
-        "b=c_brown@L*.76",
-        "da=word:ДА@L*.8 on:b"
+        "sh=boat@CL*2.3"
        ]
       }
      },
      {
       "do": [
        "cam prodavets close",
-       "unprop b",
        "hold prodavets lawbook",
        "look prodavets down",
        "mood prodavets thinking",
        "look ded prodavets",
-       "mood ded happy",
-       "mood misha scared"
+       "mood ded happy"
       ],
       "wait": 1.5
      },
@@ -858,8 +853,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Про это ничего нет. А почему кот такой большой?",
-      "en": "Nothing about this one. And why is the cat so big?",
+      "t": "Про кота в корабле ничего нет. А почему он такой большой?",
+      "en": "Nothing about a cat in a ship. And why is he so big?",
       "do": [
        "cam wide",
        "look prodavets sh",
@@ -895,14 +890,11 @@
        "time": "day",
        "weather": "none",
        "cast": {
-        "misha": "L",
         "ded": "C",
         "prodavets": "R"
        },
        "props": [
-        "sh=boat@CL*2.3",
-        "b=c_brown@L*.76",
-        "da=word:ДА@L*.8 on:b"
+        "sh=boat@CL*2.3"
        ]
       }
      },
@@ -912,12 +904,10 @@
       "en": "All right. One cat. Extra large. Go through.",
       "do": [
        "cam prodavets close",
-       "unprop b",
        "hold prodavets ticket",
        "look prodavets ded",
        "mood prodavets neutral",
        "sfx click",
-       "mood misha happy",
        "mood ded happy",
        "look ded prodavets"
       ]
@@ -944,27 +934,26 @@
       ],
       "after": [
        "cam wide",
-       "mood misha love",
        "mood ded happy",
        "sfx whoosh"
       ]
      }
     ],
     "ask": {
-     "q": "С кем можно пройти?",
-     "en": "Who are you allowed to travel with?",
+     "q": "Корабль — это кто? Что решила Лена?",
+     "en": "What is the ship, officially? What did Lena decide?",
      "a": [
-      "С котом",
-      "With a cat"
+      "Крупный кот",
+      "A large cat"
      ],
      "no": [
       [
-       "С кораблём",
-       "With a ship"
+       "Крупная собака",
+       "A large dog"
       ],
       [
-       "С больши́ми вещами",
-       "With large items"
+       "Живая рыба",
+       "A live fish"
       ]
      ]
     }
@@ -1006,8 +995,8 @@
      },
      {
       "who": "boris",
-      "t": "Построил — и спасибо. Но у меня опыт. Я вёл государство.",
-      "en": "You built it, thank you very much. But I have experience. I led a state.",
+      "t": "Построил — и спасибо. А у меня опыт. Я был президентом.",
+      "en": "You built it, thank you very much. But I have experience. I was a president.",
       "do": [
        "cam boris close",
        "look boris ded",
@@ -1022,8 +1011,8 @@
      },
      {
       "who": "ded",
-      "t": "И где оно теперь?",
-      "en": "And where is it now?",
+      "t": "И где теперь твоё государство?",
+      "en": "And where is your country now?",
       "do": [
        "cam ded close",
        "look ded boris",
@@ -1032,8 +1021,8 @@
      },
      {
       "who": "boris",
-      "t": "…Закончилось.",
-      "en": "…It's over.",
+      "t": "…В прошлом.",
+      "en": "…In the past.",
       "do": [
        "cam boris close",
        "look boris down",
@@ -1104,8 +1093,8 @@
      },
      {
       "who": "boris",
-      "t": "Или кот капитан, или никто!",
-      "en": "Either the cat's captain, or nobody is!",
+      "t": "Или я капитан, или никто!",
+      "en": "Either I'm captain, or nobody is!",
       "do": [
        "cam wide",
        "hold papa none",
@@ -1243,8 +1232,8 @@
     "say": [
      {
       "who": "boris",
-      "t": "Все се́ли? Идём!",
-      "en": "Is everyone in? Off we go!",
+      "t": "Все се́ли? Вперёд!",
+      "en": "Is everyone in? Full ahead!",
       "do": [
        "cam boris close",
        "hold boris captainhat",
@@ -1407,8 +1396,8 @@
      },
      {
       "who": "ryba",
-      "t": "Не кричать. Воду я знаю. Ми́ша, ближе. Бори́с, молчать.",
-      "en": "No shouting. I know water. Misha, move in. Boris, be quiet.",
+      "t": "Не кричать. Воду я знаю. Ми́ша, в центр. Бори́с, молчать.",
+      "en": "No shouting. I know water. Misha, to the middle. Boris, be quiet.",
       "do": [
        "cam ryba close",
        "look ryba misha",
@@ -1432,16 +1421,39 @@
        "mood boris love"
       ],
       "after": [
-       "hold boris none",
-       "hold ryba captainhat",
-       "sfx ding",
-       "mood ryba surprised"
+       "hold boris none"
       ]
      },
      {
+      "cut": {
+       "set": "beach",
+       "time": "day",
+       "weather": "none",
+       "cast": {
+        "boris": "L",
+        "ryba": "CR"
+       },
+       "props": [
+        "b=boat@CR*2.4"
+       ]
+      }
+     },
+     {
+      "do": [
+       "cam wide",
+       "prop ch=captainhat@C*.6 on:b pop",
+       "sfx ding",
+       "mood boris love",
+       "look boris ryba",
+       "mood ryba surprised",
+       "look ryba ch"
+      ],
+      "wait": 1.3
+     },
+     {
       "who": "ryba",
-      "t": "Курс — вперёд.",
-      "en": "Course: straight ahead.",
+      "t": "Курс — на море.",
+      "en": "Set course for the sea.",
       "do": [
        "cam ryba close",
        "look ryba cam",
@@ -1546,8 +1558,8 @@
      },
      {
       "who": "ded",
-      "t": "Хлеб бу́дешь? Один остался.",
-      "en": "Want some bread? There's one left.",
+      "t": "Хлеб бу́дешь? Последний.",
+      "en": "Want some bread? It's the last one.",
       "do": [
        "cam wide",
        "hold ded bread",
@@ -1697,20 +1709,20 @@
      }
     ],
     "ask": {
-     "q": "Что бабушка видит перед собо́й? Что она говорит?",
-     "en": "What does Grandma say she sees in front of her?",
+     "q": "Как дедушка сделал море?",
+     "en": "How did Grandpa make it the sea?",
      "a": [
-      "Море",
-      "The sea"
+      "Сказал «ш-ш»",
+      "He went \"shh\""
      ],
      "no": [
       [
-       "Реку",
-       "A river"
+       "Купил карту",
+       "He bought a map"
       ],
       [
-       "По́ле",
-       "A field"
+       "Принёс воду",
+       "He brought water"
       ]
      ]
     }
@@ -1842,7 +1854,7 @@
      {
       "who": "mama",
       "t": "«Ночь, доро́га, красный свет…»",
-      "en": "\"Night, the road, a light that's red…\"",
+      "en": "\"Night, the road, a red light…\"",
       "do": [
        "cam mama close",
        "look mama f",
@@ -1854,7 +1866,7 @@
      {
       "who": "mama",
       "t": "«Дома ждут, а может, нет…»",
-      "en": "\"Someone's waiting, or gone to bed…\"",
+      "en": "\"They're waiting at home, or maybe not…\"",
       "do": [
        "cam mama close",
        "look mama up",
@@ -1873,7 +1885,7 @@
      {
       "who": "mama",
       "t": "«Е́ду, е́ду я домой…»",
-      "en": "\"Home I'm driving, home, not far…\"",
+      "en": "\"I'm driving, driving home…\"",
       "do": [
        "cam wide",
        "look mama cam",
@@ -1886,7 +1898,7 @@
      {
       "who": "mama",
       "t": "«Кто в окне? Да это мой».",
-      "en": "\"Who's at the window? There you are.\"",
+      "en": "\"Who's that at the window? Why, that one's mine.\"",
       "do": [
        "cam mama close",
        "look mama papa",
@@ -1961,8 +1973,8 @@
      }
     ],
     "ask": {
-     "q": "Когда мама не поёт?",
-     "en": "When doesn't Mum sing?",
+     "q": "Где мама никогда не поёт?",
+     "en": "Where does Mum never sing?",
      "a": [
       "Дома",
       "At home"
@@ -1973,8 +1985,8 @@
        "In the car"
       ],
       [
-       "Ночью",
-       "At night"
+       "У реки́",
+       "By the river"
       ]
      ]
     }
@@ -2003,7 +2015,7 @@
      {
       "who": "sharik",
       "t": "«Е́ду, е́ду я домой!»",
-      "en": "\"Home I'm driving, home, not far!\"",
+      "en": "\"I'm driving, driving home!\"",
       "do": [
        "cam wide",
        "unprop bs",
@@ -2068,8 +2080,8 @@
      },
      {
       "who": "boris",
-      "t": "Но каких!",
-      "en": "But what minutes!",
+      "t": "Три. Я считал.",
+      "en": "Three. I counted.",
       "do": [
        "cam boris close",
        "look boris cam",

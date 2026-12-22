@@ -48,7 +48,8 @@ def _put(w, s):
         if i < len(s) and s[i] == A: out.append(A); i += 1
     return ''.join(out)
 R = re.compile(r"[А-Яа-яЁё\u0301]+(?:-[А-Яа-яЁё\u0301]+)*")
-def mark(t): return R.sub(lambda m: one(m.group())[0], t)
+NE = re.compile('([Нн]е) (бы)\u0301(л[ои]?)\\b')
+def mark(t): return NE.sub('\\1\u0301 \\2\\3', R.sub(lambda m: one(m.group())[0], t))
 def problems(t): return [(m, p) for m in R.findall(t) for p in [one(m)[1]] if p]
 if __name__ == '__main__':
     if sys.argv[1:] == ['build']: build()

@@ -27,7 +27,7 @@ const row=(n,f)=>Array.from({length:n},(_,i)=>f(i));
 const mir=a=>[...a,...a.slice().reverse().filter(q=>q[0]).map(([x,y])=>[-x,y])];
 const star5=(x,y,R,q=.46,r=0,n=5)=>row(n*2,i=>{const u=-Math.PI/2+i*Math.PI/n+r,k=i%2?R*q:R;return[x+Math.cos(u)*k,y+Math.sin(u)*k]});
 const arch=(x,y,w,h)=>{const P=new Path2D();P.moveTo(x-w/2,y);P.lineTo(x-w/2,y-h+w/2);P.arc(x,y-h+w/2,w/2,Math.PI,0);P.lineTo(x+w/2,y);P.closePath();return P};
-const euroP=(x,y,s)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
+const euroP=(x,y,s)=>{if(RU())return rubP(x,y,s);const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
 const gleam=(l,c=WHT)=>{const P=new Path2D();for(const [x,y,r,k=0] of l){const s=r*(.78+.22*Math.sin(T*3+k*2.1+1.2)),q=s*.16;P.moveTo(x,y-s);P.quadraticCurveTo(x+q,y-q,x+s,y);P.quadraticCurveTo(x+q,y+q,x,y+s);P.quadraticCurveTo(x-q,y+q,x-s,y);P.quadraticCurveTo(x-q,y-q,x,y-s);P.closePath()}ink(P,8);fill(P,c)};
 const steam=(xs,y,h=40,w=6,c=C.ink)=>{const p=new Path2D();xs.forEach((x,i)=>{const s=Math.sin(T*4+i*.6)*8;p.addPath(K([[x,y],[x+s,y-h*.5],[x-s,y-h]],700+i,.4))});ink(p,w,c)};
 /* ribbon that gets narrower: p = [x,y,width] */

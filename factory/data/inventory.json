@@ -574,7 +574,10 @@
 "envelope",
 "lady",
 "scientist",
-"courtyard"
+"courtyard",
+"toupee",
+"greenfeather",
+"puddle"
 ],
 "prop_notes": {
 "man": "a man standing, plain everyday clothes, friendly icon",
@@ -839,6 +842,9 @@
 "envelope": "envelope with a stamp and address lines",
 "lady": "elegant lady in a wide hat with a fan",
 "scientist": "woman in a lab coat holding a flask",
-"courtyard": "yard between blocks of flats, bench, swing, washing line"
+"courtyard": "yard between blocks of flats, bench, swing, washing line",
+"toupee": "a man's short dark wig",
+"greenfeather": "the parrot's green feather",
+"puddle": "a small puddle of water on the floor"
 }
 }

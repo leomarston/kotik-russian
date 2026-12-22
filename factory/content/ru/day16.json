@@ -302,7 +302,7 @@
      "en": "The meeting"
     },
     "set": "station",
-    "time": "day",
+    "time": "morning",
     "cast": {
      "anya": "C",
      "dima": "R",
@@ -398,8 +398,8 @@
      },
      {
       "who": "mama",
-      "t": "Вот так встреча! Ребёнок мой, что это за волосы?",
-      "en": "Fancy meeting you here! My baby, what's this hair?",
+      "t": "Вот так встреча! Солнце моё, а что с волосами?",
+      "en": "Well, look who's here! Sweetheart, what's happened to your hair?",
       "do": [
        "cam wide",
        "look anya mama",
@@ -465,7 +465,7 @@
      {
       "who": "mama",
       "t": "Просто соседи дома сидят.",
-      "en": "Just neighbours stay at home.",
+      "en": "\"Just neighbours\" stay at home.",
       "do": [
        "cam mama close",
        "look mama dima",
@@ -852,7 +852,7 @@
      "en": "Everything's in the wrong place"
     },
     "set": "kitchen",
-    "time": "day",
+    "time": "morning",
     "cast": {
      "mama": "L",
      "baba": "OFFR"
@@ -1002,7 +1002,7 @@
      {
       "who": "baba",
       "t": "Вот именно. Мать.",
-      "en": "Exactly. Mother.",
+      "en": "Exactly. I'm the mother.",
       "do": [
        "cam baba close",
        "mood baba smug",
@@ -1053,7 +1053,7 @@
        "cam wide",
        "gest mama point",
        "gest baba point",
-       "time evening",
+       "time day",
        "fx poof p",
        "look mama p",
        "look baba p",
@@ -1147,8 +1147,8 @@
        },
        {
         "who": "mama",
-        "t": "…Успел.",
-        "en": "…Just in time.",
+        "t": "А кто-то ещё хотел?",
+        "en": "Did anyone else want it?",
         "do": [
          "look mama right"
         ],
@@ -1203,8 +1203,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Вы и так на той стороне.",
-        "en": "You are on the other side.",
+        "t": "А вы уже на той стороне.",
+        "en": "You're already on the other side.",
         "do": [
          "mood prodavets neutral",
          "gest vrach rest"
@@ -1291,45 +1291,43 @@
     {
      "id": "отказаться",
      "clip": {
-      "set": "cafe",
-      "time": "evening",
+      "set": "forest",
+      "time": "day",
       "cast": {
-       "papa": "L",
-       "prodavets": "R"
+       "baba": "L",
+       "boris": "R"
       },
-      "props": [
-       "t=table@C*1.05",
-       "pl=dirtyplate@C*.8 on:t"
-      ],
+      "props": [],
       "say": [
        {
-        "who": "papa",
-        "t": "А если я откажусь?",
-        "en": "What if I refuse?",
+        "who": "boris",
+        "t": "Я же отказался!",
+        "en": "But I refused!",
         "do": [
-         "hold papa bill",
-         "look papa down",
-         "mood papa scared",
-         "look prodavets papa",
-         "mood prodavets neutral",
-         "no papa"
-        ],
-        "after": [
-         "look papa prodavets"
+         "hold baba sack",
+         "look baba boris",
+         "mood baba neutral",
+         "look boris baba",
+         "mood boris angry",
+         "no boris"
         ]
        },
        {
-        "who": "prodavets",
-        "t": "Кухня там.",
-        "en": "The kitchen's through there.",
+        "who": "baba",
+        "t": "Слышала. Пошли́.",
+        "en": "I heard you. Let's go.",
         "do": [
-         "hold prodavets towel",
-         "gest prodavets point",
-         "mood prodavets sleepy"
+         "cam wide",
+         "hold baba none",
+         "hold boris sack",
+         "mood baba smug",
+         "mood boris surprised",
+         "look boris down"
         ],
         "after": [
-         "mood papa sad",
-         "look papa pl"
+         "mood boris sad",
+         "look boris cam",
+         "exit baba left"
         ]
        }
       ]
@@ -1352,51 +1350,44 @@
     {
      "id": "общий",
      "clip": {
-      "set": "paper",
+      "set": "park",
       "time": "day",
+      "weather": "rain",
       "cast": {
        "misha": "L",
        "mysh": "CR"
       },
-      "props": [],
+      "props": [
+       "u=umbrella@L*2.2"
+      ],
       "say": [
        {
-        "who": "misha",
-        "t": "У нас с ва́ми много общего.",
-        "en": "You and I have a lot in common.",
-        "do": [
-         "hold misha tea",
-         "mood misha happy",
-         "look misha mysh",
-         "look mysh misha",
-         "mood mysh neutral"
-        ]
-       },
-       {
         "who": "mysh",
-        "t": "Что?",
-        "en": "What?",
+        "t": "Это твой?",
+        "en": "Is that yours?",
         "do": [
-         "look mysh misha",
-         "mood mysh confused",
-         "gest mysh hips"
-        ],
-        "after": [
-         "mood misha thinking",
-         "look misha up"
+         "mood misha neutral",
+         "look misha mysh",
+         "mood mysh sad",
+         "look mysh u",
+         "shake mysh"
         ]
        },
        {
         "who": "misha",
-        "t": "…Стена́.",
-        "en": "…A wall.",
+        "t": "Теперь общий.",
+        "en": "It's shared now.",
         "do": [
          "cam wide",
+         "unprop u",
+         "prop u2=umbrella@C*2.6 pop",
          "mood misha love",
          "look misha mysh"
         ],
         "after": [
-         "nod mysh"
+         "move mysh C",
+         "mood mysh happy",
+         "look mysh u2"
         ]
        }
       ]
@@ -1423,7 +1414,7 @@
      "en": "My side"
     },
     "set": "livingroom",
-    "time": "evening",
+    "time": "day",
     "cast": {
      "boris": "C",
      "mama": "OFFL"
@@ -1446,8 +1437,8 @@
      },
      {
       "who": "mama",
-      "t": "Так. Сегодня здесь сплю я.",
-      "en": "Right. I'm sleeping here tonight.",
+      "t": "Так. Я с доро́ги. Сейчас здесь сплю я.",
+      "en": "Right. I've had a long trip. I'm sleeping here now.",
       "do": [
        "cam mama mid",
        "mood mama neutral",
@@ -1487,8 +1478,8 @@
      },
      {
       "who": "mama",
-      "t": "Бори́с. На одну́ ночь.",
-      "en": "Boris. Just for one night.",
+      "t": "Бори́с. На один час.",
+      "en": "Boris. Just for an hour.",
       "do": [
        "cam mama mid",
        "gest mama rest",
@@ -1566,7 +1557,6 @@
       "do": [
        "cam wide",
        "gest mama rest",
-       "time night",
        "sleep boris",
        "sleep mama",
        "fx zzz mama",
@@ -1607,7 +1597,7 @@
      {
       "do": [
        "cam wide",
-       "time morning",
+       "time evening",
        "unprop w1",
        "unprop w2",
        "faint mama",
@@ -1648,8 +1638,8 @@
      }
     ],
     "ask": {
-     "q": "Где мама спит утром?",
-     "en": "Where is Mum sleeping in the morning?",
+     "q": "Где теперь спит мама?",
+     "en": "Where is Mum sleeping now?",
      "a": [
       "На полу́",
       "On the floor"
@@ -1938,8 +1928,8 @@
        "The facts are on my side."
       ],
       [
-       "Это не факт, это ошибка.",
-       "That's not a fact, that's a mistake."
+       "Это ещё не факт.",
+       "That's not certain yet."
       ],
       [
        "Давай смотреть фактам в лицо.",
@@ -1980,8 +1970,8 @@
      },
      {
       "who": "mama",
-      "t": "А где отец?",
-      "en": "So where's Dad?",
+      "t": "А папа где?",
+      "en": "And where's Dad?",
       "do": [
        "cam mama mid",
        "look mama baba",
@@ -3296,8 +3286,8 @@
      }
     ],
     "ask": {
-     "q": "Где было молоко?",
-     "en": "Where was the milk?",
+     "q": "Где было молоко? Честно.",
+     "en": "Where was the milk? Honestly.",
      "a": [
       "У папы в руке",
       "In Dad's hand"
@@ -3373,8 +3363,8 @@
      },
      "more": [
       [
-       "Дети растут очень быстро.",
-       "Children grow very fast."
+       "Как быстро дети растут…",
+       "They grow up so fast…"
       ],
       [
        "Сначала я рос быстро. Пото́м ещё быстрее.",
@@ -3838,8 +3828,8 @@
        "Husband and wife"
       ],
       [
-       "Брат и мать",
-       "Brother and mother"
+       "Они вместе работают",
+       "They work together"
       ]
      ]
     }
@@ -4011,8 +4001,8 @@
      },
      "more": [
       [
-       "Дочь пришла поздним вечером.",
-       "My daughter came late in the evening."
+       "Поздний вечер, а ты всё работаешь.",
+       "It's late evening and you're still working."
       ],
       [
        "Извините за поздний звоно́к.",
@@ -4150,7 +4140,7 @@
      "en": "Everything's fine"
     },
     "set": "balcony",
-    "time": "evening",
+    "time": "night",
     "cast": {
      "anya": "L",
      "mama": "C",
@@ -4184,8 +4174,8 @@
      },
      {
       "who": "baba",
-      "t": "Поздний уже.",
-      "en": "A late one, by now.",
+      "t": "Поздний, вот и тихий.",
+      "en": "It's a late one. That's why.",
       "do": [
        "cam baba mid",
        "look baba up"
@@ -4279,8 +4269,8 @@
      },
      {
       "who": "mama",
-      "t": "А раньше так легко было поговорить…",
-      "en": "It used to be so easy to talk…",
+      "t": "А раньше как легко разговаривали…",
+      "en": "We used to talk so easily…",
       "do": [
        "cam mama close",
        "look mama down",
@@ -4331,7 +4321,7 @@
      {
       "do": [
        "cam wide",
-       "time night",
+       "time morning",
        "look anya cam",
        "look mama cam",
        "look baba cam",
@@ -4369,8 +4359,8 @@
        "Only Grandma"
       ],
       [
-       "Ни у кого. Так они говорят.",
-       "None of them. So they say."
+       "Только у мамы",
+       "Only Mum"
       ]
      ]
     }

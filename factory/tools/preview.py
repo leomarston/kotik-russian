@@ -16,7 +16,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s, *a): pass
     def do_GET(s):
         if s.path.startswith('/preview.html'):
-            h = open(f'{R}/app/preview.html', encoding='utf-8').read().replace('/*PACK*/', 'window.PACK=' + json.dumps({'lang': L, 'signs': P.get('signs', {}), 'sets': P.get('sets', {}), 'props': P.get('props', {})}, ensure_ascii=False)).encode(); s.send_response(200); s.send_header('Content-Type', 'text/html; charset=utf-8'); s.end_headers(); s.wfile.write(h)
+            h = open(f'{R}/app/preview.html', encoding='utf-8').read().replace('/*PACK*/', 'window.PACK=' + json.dumps({'lang': L, 'signs': P.get('signs', {}), 'sets': P.get('sets', {}), 'props': P.get('props', {}), 'doors': P.get('doors'), 'catdoor': P.get('catdoor')}, ensure_ascii=False)).encode(); s.send_response(200); s.send_header('Content-Type', 'text/html; charset=utf-8'); s.end_headers(); s.wfile.write(h)
         else: super().do_GET()
 async def main():
     S = [sc(n) for n in names]; srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(H, directory=f'{R}/app')); srv.daemon_threads = True; threading.Thread(target=srv.serve_forever, daemon=True).start()

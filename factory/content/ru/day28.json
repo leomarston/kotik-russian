@@ -130,8 +130,8 @@
      },
      {
       "who": "baba",
-      "t": "Тогда вон туда. Хочу что-нибудь посмотреть.",
-      "en": "Then that way. I want to see something.",
+      "t": "Тогда вон туда. Город хоть посмотрю.",
+      "en": "Then that way. At least I'll see the town.",
       "do": [
        "cam wide",
        "gest baba point",
@@ -182,32 +182,32 @@
      },
      {
       "who": "baba",
-      "t": "Знаю. Давно.",
-      "en": "I know. Have done for ages.",
+      "t": "Давно знаю. Начальники до пяти́ не свободны.",
+      "en": "I've known for ages. Bosses aren't free till five.",
       "do": [
        "cam baba close",
-       "look baba mama",
-       "mood baba love"
+       "look baba cam",
+       "mood baba neutral"
       ]
      },
      {
       "who": "mama",
-      "t": "И молчала?",
-      "en": "And you never said?",
+      "t": "А я тебе говорила: «Всё хорошо».",
+      "en": "And I told you everything was fine.",
       "do": [
        "cam mama mid",
        "look mama baba",
-       "mood mama surprised"
+       "mood mama sad"
       ]
      },
      {
       "who": "baba",
-      "t": "Ты так красиво говорила: «Всё хорошо».",
-      "en": "You said \"everything's fine\" so nicely.",
+      "t": "Красиво говорила. Прямо как А́ня.",
+      "en": "You said it beautifully. Just like Anya.",
       "do": [
        "cam baba mid",
        "look baba mama",
-       "mood baba smug"
+       "mood baba love"
       ],
       "after": [
        "cam wide",
@@ -220,8 +220,8 @@
      },
      {
       "who": "mama",
-      "t": "Всё. Стои́м.",
-      "en": "That's it. We're stuck.",
+      "t": "Ну вот. Очередь из машин.",
+      "en": "Great. A queue of cars.",
       "do": [
        "cam mama mid",
        "look mama cam",
@@ -230,8 +230,8 @@
      },
      {
       "who": "baba",
-      "t": "Вот и хорошо. Сидишь, а очередь сама идёт.",
-      "en": "Lovely. You just sit, and the queue moves by itself.",
+      "t": "И хорошо. Сидишь, а она сама идёт.",
+      "en": "Lovely. You just sit, and it moves by itself.",
       "do": [
        "cam baba close",
        "look baba cam",
@@ -327,9 +327,19 @@
       ]
      },
      {
+      "who": "sharik",
+      "t": "А где брат Лены? Который с машиной.",
+      "en": "Where's Lena's brother? The one with the machine.",
+      "do": [
+       "cam sharik close",
+       "look sharik up",
+       "mood sharik thinking"
+      ]
+     },
+     {
       "who": "misha",
-      "t": "Бори́с… Он тяжёлый.",
-      "en": "Boris… It's heavy.",
+      "t": "Ест. Сказал: «Держи». …Бори́с, он тяжёлый.",
+      "en": "Eating. He said, \"Hold this.\" …Boris, it's heavy.",
       "do": [
        "cam wide",
        "look boris up",
@@ -551,8 +561,8 @@
     "say": [
      {
       "who": "baba",
-      "t": "Всё. Хочу домой.",
-      "en": "That's it. I want to go home.",
+      "t": "Ну, город посмотрела. Теперь домой.",
+      "en": "Right, I've seen the town. Home now.",
       "do": [
        "cam wide",
        "look baba mama",
@@ -681,8 +691,8 @@
      },
      {
       "who": "baba",
-      "t": "Вот это моя дочь.",
-      "en": "Now that's my daughter.",
+      "t": "Сразу ви́дно: моя дочь.",
+      "en": "You can tell she's my daughter.",
       "do": [
        "cam baba close",
        "look baba mama",
@@ -1124,7 +1134,7 @@
     },
     "props": [
      "sh=boat@CR*2.7",
-     "f=flowers@CL*.55"
+     "f=garden@CL*.8"
     ],
     "say": [
      {
@@ -1166,7 +1176,7 @@
      },
      {
       "do": [
-       "cam f mid",
+       "cam f close",
        "look anya f",
        "look misha f",
        "mood anya scared"
@@ -1195,8 +1205,8 @@
      },
      {
       "who": "anya",
-      "t": "Так. План практически гото́в. Пять часов, дверь, дедушка.",
-      "en": "Right. The plan is practically done. Five o'clock, the door, Grandpa.",
+      "t": "Так. Дальше по плану: пять часов, дверь, дедушка.",
+      "en": "Right. Next on the plan: five o'clock, the door, Grandpa.",
       "do": [
        "cam wide",
        "hold anya list",
@@ -1278,8 +1288,8 @@
      },
      {
       "who": "anya",
-      "t": "Подумай, Ми́ша. Что?",
-      "en": "Think, Misha. What?",
+      "t": "Вспомни, Ми́ша. Что?",
+      "en": "Try to remember, Misha. What?",
       "do": [
        "cam anya close",
        "look anya misha",
@@ -1429,8 +1439,8 @@
      },
      {
       "who": "vrach",
-      "t": "Никак нельзя. Всем только хлеб.",
-      "en": "Not possible. Everybody only wants bread.",
+      "t": "Нельзя. Всем только хлеб.",
+      "en": "You can't. Everybody \"only wants bread\".",
       "do": [
        "cam vrach mid",
        "look vrach right",
@@ -1483,7 +1493,7 @@
      {
       "who": "ded",
       "t": "Месяц все верили. А сказал правду — никто.",
-      "en": "For a month everyone believed me. Now I tell the truth, and nobody does.",
+      "en": "For a month everyone believed me. I tell the truth once, and nobody does.",
       "do": [
        "cam ded close",
        "gest ded rest",
@@ -1502,6 +1512,34 @@
        "mood vrach surprised",
        "mood ded surprised",
        "sfx gasp"
+      ],
+      "off": true
+     },
+     {
+      "who": "ded",
+      "t": "А вон там?",
+      "en": "What about up there?",
+      "do": [
+       "cam wide",
+       "look ded up",
+       "look vrach up",
+       "gest ded raise",
+       "mood ded happy",
+       "mood vrach neutral"
+      ],
+      "after": [
+       "gest ded rest"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "Там для ви́да.",
+      "en": "That's just for show.",
+      "do": [
+       "cam wide",
+       "look ded right",
+       "mood ded surprised",
+       "look vrach right"
       ],
       "off": true
      },
@@ -1822,8 +1860,8 @@
      },
      {
       "who": "baba",
-      "t": "Выглядишь ты…",
-      "en": "The state of you…",
+      "t": "Господи… Как ты выглядишь.",
+      "en": "Good Lord… The state of you.",
       "do": [
        "cam baba close",
        "look baba ded",
@@ -1832,8 +1870,8 @@
      },
      {
       "who": "ded",
-      "t": "А ты — как всегда.",
-      "en": "And you look the same as ever.",
+      "t": "А ты красивая. Как всегда.",
+      "en": "And you look lovely. As always.",
       "do": [
        "cam ded close",
        "look ded baba",
@@ -2115,6 +2153,10 @@
        "look baba ded",
        "mood baba neutral",
        "look ded down"
+      ],
+      "after": [
+       "prop h=palette@C*.55 on:t pop",
+       "sfx pop"
       ]
      },
      {
@@ -2122,9 +2164,10 @@
       "t": "А это откуда?",
       "en": "And where's this from?",
       "do": [
-       "cam baba close",
-       "look baba down",
-       "mood baba thinking"
+       "cam baba mid",
+       "look baba h",
+       "mood baba thinking",
+       "look ded h"
       ]
      },
      {
@@ -2145,6 +2188,9 @@
        "cam baba close",
        "look baba down",
        "mood baba love"
+      ],
+      "after": [
+       "unprop h"
       ]
      },
      {
@@ -2267,8 +2313,8 @@
      }
     ],
     "ask": {
-     "q": "Что говорит дедушка о руке?",
-     "en": "What does Grandpa say about his hand?",
+     "q": "«А это откуда?» Что говорит дедушка?",
+     "en": "\"Where's this from?\" What does Grandpa say?",
      "a": [
       "Это от хлеба",
       "It's from the bread"

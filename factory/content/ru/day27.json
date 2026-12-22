@@ -107,8 +107,8 @@
      },
      {
       "who": "ded",
-      "t": "Месяц! Месяц я смотрю на эту дверь!",
-      "en": "A month! A month I've been staring at that door!",
+      "t": "Третий день! Третий день я смотрю на эту дверь!",
+      "en": "Three days! Three days I've been staring at that door!",
       "do": [
        "cam ded close",
        "look ded cam",
@@ -127,7 +127,7 @@
      },
      {
       "who": "boris",
-      "t": "Решено́. В окно и вниз. Это победа.",
+      "t": "Решено́. В окно и вниз. Победа.",
       "en": "Settled. Out of the window and down. Victory.",
       "do": [
        "cam wide",
@@ -1303,8 +1303,8 @@
      },
      {
       "who": "baba",
-      "t": "Ди́ма! Твоя музыка! Быстро беги сюда!",
-      "en": "Dima! They're playing your music! Quick, run!",
+      "t": "Ди́ма! Твоя музыка! Быстро сюда!",
+      "en": "Dima! That's your music! Quick, in here!",
       "do": [
        "cam wide",
        "sfx music",
@@ -1557,8 +1557,8 @@
      },
      {
       "who": "anya",
-      "t": "Может, он обещал. Я бы тоже молчала.",
-      "en": "Maybe he promised. I'd keep quiet too.",
+      "t": "А вдруг ему нельзя говорить?",
+      "en": "What if he isn't allowed to say?",
       "do": [
        "cam anya close",
        "look anya down",
@@ -1567,8 +1567,8 @@
      },
      {
       "who": "baba",
-      "t": "Ты? У тебя лицо честное.",
-      "en": "You? You've got an honest face.",
+      "t": "Ты бы сразу сказала. У тебя лицо честное.",
+      "en": "You'd have said at once. You've got an honest face.",
       "do": [
        "cam baba close",
        "look baba anya",
@@ -1757,7 +1757,7 @@
      },
      {
       "who": "anya",
-      "t": "Ты мне уже месяц пытаешься что-то сказать?",
+      "t": "Ты уже месяц пытаешься мне что-то сказать?",
       "en": "Have you been trying to tell me something for a month?",
       "do": [
        "cam anya close",

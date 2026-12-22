@@ -389,8 +389,8 @@
      },
      {
       "who": "anya",
-      "t": "Ладно. Второе — я. Третье — ты.",
-      "en": "Fine. Second, me. Third, you.",
+      "t": "Ладно. Второе — улица, это я. Третье — ты.",
+      "en": "Fine. Second, the street, that's me. Third, you.",
       "do": [
        "cam wide",
        "look anya down",
@@ -525,8 +525,8 @@
      },
      "more": [
       [
-       "Тут почти не глубоко́.",
-       "It's hardly deep at all here."
+       "А там глубоко́?",
+       "Is it deep there?"
       ],
       [
        "У меня очень глубокий сон.",
@@ -1101,13 +1101,13 @@
        "anya": "R"
       },
       "props": [
-       "p=plant@C*.8"
+       "p=tree@C*.4"
       ],
       "say": [
        {
         "who": "baba",
-        "t": "Маленькое ещё.",
-        "en": "It's still little.",
+        "t": "Маленькое ещё дерево.",
+        "en": "It's still a little tree.",
         "do": [
          "look baba p",
          "look anya p",
@@ -1123,8 +1123,8 @@
        },
        {
         "who": "anya",
-        "t": "Бабушка, уже большое стало!",
-        "en": "Grandma, it's become big already!",
+        "t": "Уже не маленькое. Вон какое стало!",
+        "en": "Not little any more. Look what it became!",
         "do": [
          "cam wide",
          "look anya up",
@@ -1333,7 +1333,7 @@
      },
      {
       "who": "boris",
-      "t": "И пусть все бу́дут счастливые. А собака — пото́м.",
+      "t": "И пусть все бу́дут счастливы. А собака — пото́м.",
       "en": "And let everyone be happy. The dog can wait.",
       "do": [
        "cam boris mid",
@@ -1343,7 +1343,7 @@
      },
      {
       "who": "gosha",
-      "t": "Все бу́дут счастливые. Все! Все…",
+      "t": "Все бу́дут счастливы. Все! Все…",
       "en": "Everyone will be happy. Everyone! Everyone…",
       "do": [
        "cam gosha close",
@@ -1526,7 +1526,7 @@
          "weather rain",
          "sfx splash",
          "mood anya surprised",
-         "hold baba umbrella",
+         "nod baba",
          "mood baba smug",
          "look baba cam"
         ]
@@ -2127,8 +2127,8 @@
        "I've got a bad heart, you know!"
       ],
       [
-       "Я слушаю своё сердце.",
-       "I listen to my heart."
+       "Сердце у него́ большое.",
+       "He's got a big heart."
       ],
       [
        "Ты всегда в моём сердце.",
@@ -2215,8 +2215,8 @@
     "say": [
      {
       "who": "baba",
-      "t": "Доктор, у меня вот тут боль.",
-      "en": "Doctor, I have a pain right here.",
+      "t": "Доктор, у меня вот тут болит.",
+      "en": "Doctor, it hurts right here.",
       "do": [
        "enter dima CR",
        "hold dima stethoscope",
@@ -2281,8 +2281,8 @@
      },
      {
       "who": "anya",
-      "t": "Она очень больная?",
-      "en": "Is she very ill?",
+      "t": "Она серьёзно больна?",
+      "en": "Is she seriously ill?",
       "do": [
        "cam anya mid",
        "mood anya scared",
@@ -2340,20 +2340,20 @@
      }
     ],
     "ask": {
-     "q": "Кто больной?",
-     "en": "Who's ill?",
+     "q": "Что слушал доктор?",
+     "en": "What did the doctor listen to?",
      "a": [
-      "Никто",
-      "Nobody"
+      "Стол",
+      "The table"
      ],
      "no": [
       [
-       "Бабушка",
-       "Grandma"
+       "Сердце",
+       "A heart"
       ],
       [
-       "А́ня",
-       "Anya"
+       "Голову",
+       "A head"
       ]
      ]
     }

@@ -87,7 +87,7 @@
       "say": [
        {
         "who": "mama",
-        "t": "Ты купил хлеб?",
+        "t": "Хлеб купил?",
         "en": "Did you buy bread?",
         "do": [
          "enter papa R",
@@ -107,8 +107,8 @@
        },
        {
         "who": "papa",
-        "t": "Ой. Я купил… не хлеб.",
-        "en": "Oh. I bought… something else.",
+        "t": "Купил. Но не хлеб.",
+        "en": "I bought something. Just not bread.",
         "do": [
          "cam wide",
          "mood papa scared",
@@ -355,8 +355,8 @@
      },
      {
       "who": "anya",
-      "t": "Бори́с! Тихо. Ты меня не видел.",
-      "en": "Boris! Shh. You never saw me.",
+      "t": "Тихо! Дома про это молчи.",
+      "en": "Shh! Not a word about this at home.",
       "do": [
        "cam anya mid",
        "hold anya none",
@@ -366,8 +366,8 @@
      },
      {
       "who": "boris",
-      "t": "Я вижу молоко. Сколько?",
-      "en": "I see milk. How much?",
+      "t": "Я вижу только молоко. Сколько?",
+      "en": "All I see is milk. How much?",
       "do": [
        "cam boris close",
        "look boris m",
@@ -436,7 +436,7 @@
      },
      {
       "who": "boris",
-      "t": "Вот так надо покупать.",
+      "t": "Вот как надо покупать.",
       "en": "And that's how you shop.",
       "do": [
        "cam boris mid",
@@ -521,8 +521,8 @@
        },
        {
         "who": "boris",
-        "t": "Каждый? А вы?",
-        "en": "Every day? What about you?",
+        "t": "Каждый? И вы тоже?",
+        "en": "Every day? You too?",
         "do": [
          "mood boris angry",
          "look boris vrach"
@@ -530,8 +530,8 @@
        },
        {
         "who": "vrach",
-        "t": "Я врач.",
-        "en": "I'm a doctor.",
+        "t": "Я… вчера ел.",
+        "en": "I… had some yesterday.",
         "do": [
          "cam vrach close",
          "look vrach down",
@@ -794,8 +794,8 @@
      },
      "more": [
       [
-       "Зачем ты меня спросил?",
-       "Why did you ask me, then?"
+       "А мне это зачем?",
+       "What do I need that for?"
       ],
       [
        "Зачем молчать?",
@@ -835,8 +835,8 @@
      },
      {
       "who": "anya",
-      "t": "Опять два. А зачем каждый день два?",
-      "en": "Two again. What do you need two for every day?",
+      "t": "Опять два. И так каждый день. Зачем?",
+      "en": "Two again. Same every day. What for?",
       "do": [
        "cam anya mid",
        "hold anya bread",
@@ -846,8 +846,8 @@
      },
      {
       "who": "misha",
-      "t": "Для меня.",
-      "en": "For me.",
+      "t": "Ем.",
+      "en": "I eat them.",
       "do": [
        "cam misha mid",
        "mood misha happy",
@@ -856,8 +856,8 @@
      },
      {
       "who": "anya",
-      "t": "Один — для вас. А ещё один?",
-      "en": "One's for you. And the other one?",
+      "t": "Один — для вас. А ещё один для кого?",
+      "en": "One's for you. And who's the other one for?",
       "do": [
        "cam anya close",
        "mood anya smug",
@@ -910,7 +910,7 @@
      },
      {
       "who": "misha",
-      "t": "И ещё один. Для… недели.",
+      "t": "И ещё один. На… неделю.",
       "en": "And one more. For… the week.",
       "do": [
        "cam misha mid",
@@ -920,7 +920,7 @@
      },
      {
       "who": "anya",
-      "t": "Ладно. А завтра — для месяца?",
+      "t": "Ладно. А завтра — на месяц?",
       "en": "OK. And tomorrow, for the month?",
       "do": [
        "cam anya mid",
@@ -1097,8 +1097,8 @@
        "I'm tall, I can see everything."
       ],
       [
-       "Какой старый и высокий дом!",
-       "What a tall old building!"
+       "Не могу, это очень высоко́.",
+       "I can't, it's too high up."
       ]
      ]
     },
@@ -1286,7 +1286,7 @@
        "Thanks for your help."
       ],
       [
-       "Мне уже не нужна помощь.",
+       "Помощь мне уже не нужна.",
        "I don't need help any more."
       ]
      ]
@@ -1324,7 +1324,7 @@
      },
      {
       "who": "sharik",
-      "t": "Бори́с! Ты зачем на дереве?",
+      "t": "Бори́с! Ты что делаешь на дереве?",
       "en": "Boris! What are you doing up a tree?",
       "do": [
        "cam wide",
@@ -1587,7 +1587,7 @@
        {
         "do": [
          "mood anya sleepy",
-         "hold anya sausage",
+         "hold anya milk",
          "sfx click"
         ],
         "wait": 0.9
@@ -1607,8 +1607,8 @@
        },
        {
         "who": "boris",
-        "t": "Я услышал.",
-        "en": "I heard.",
+        "t": "Я услышал молоко.",
+        "en": "I heard the milk.",
         "do": [
          "cam boris close",
          "mood boris smug",
@@ -1617,7 +1617,7 @@
         "after": [
          "cam wide",
          "hold anya none",
-         "hold boris sausage"
+         "hold boris milk"
         ]
        }
       ]
@@ -1628,8 +1628,8 @@
        "I heard a strange voice."
       ],
       [
-       "Кто-то пришёл, я услышал.",
-       "Someone came in, I heard it."
+       "Тихо! Я что-то услышал.",
+       "Quiet! I heard something."
       ],
       [
        "Я хочу услышать всю историю.",
@@ -1690,8 +1690,8 @@
      },
      "more": [
       [
-       "Наконец ты меня понял!",
-       "At last you've understood me!"
+       "Наконец-то ты меня понял!",
+       "You finally got what I meant!"
       ],
       [
        "Я не понял, вы к кому?",
@@ -1757,8 +1757,8 @@
        "Who's shouting out there?"
       ],
       [
-       "Я слышал, как кричит женщина.",
-       "I heard a woman shouting."
+       "Не надо кричать, я рядом.",
+       "No need to shout, I'm right here."
       ]
      ]
     },
@@ -1819,15 +1819,15 @@
        "That's it, I'm home again."
       ],
       [
-       "Он снова не нашёл телефон.",
-       "He couldn't find his phone again."
+       "О, это снова вы.",
+       "Oh, it's you again."
       ]
      ]
     }
    ],
    "ep": {
     "title": {
-     "t": "Скажи снова",
+     "t": "Скажи ещё раз",
      "en": "Say it again"
     },
     "set": "livingroom",
@@ -1891,19 +1891,14 @@
      },
      {
       "who": "baba",
-      "t": "Нет. Я услышала. Это его голос.",
-      "en": "No. I heard it. That's his voice.",
+      "t": "Нет. Я услышала его голос. Скажи ещё раз.",
+      "en": "No. I heard his voice. Say it again.",
       "do": [
        "cam baba mid",
        "mood baba angry",
        "look baba gosha"
-      ]
-     },
-     {
-      "who": "baba",
-      "t": "Скажи снова.",
-      "en": "Say it again.",
-      "do": [
+      ],
+      "after": [
        "cam wide",
        "move baba CL",
        "look baba gosha"
@@ -1950,13 +1945,26 @@
       ]
      },
      {
+      "who": "baba",
+      "t": "Снова «гав»?",
+      "en": "\"Woof\" again?",
       "do": [
-       "cam wide",
        "time evening",
+       "cam wide",
        "mood gosha sleepy",
-       "mood baba neutral"
-      ],
-      "wait": 1.5
+       "mood baba neutral",
+       "look baba gosha"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "Гав…",
+      "en": "Woof…",
+      "do": [
+       "cam gosha close",
+       "mood gosha sleepy",
+       "look gosha down"
+      ]
      },
      {
       "do": [
@@ -2372,8 +2380,8 @@
      },
      {
       "who": "dima",
-      "t": "А́ня… Есть серьёзный разговор.",
-      "en": "Anya… There's something serious we need to talk about.",
+      "t": "А́ня… У меня к вам серьёзный разговор.",
+      "en": "Anya… I need to talk to you about something serious.",
       "do": [
        "cam wide",
        "mood dima scared",
@@ -3052,8 +3060,8 @@
        "You can't go that way, there's a dog."
       ],
       [
-       "Я туда вчера не пошёл.",
-       "I didn't go there yesterday."
+       "Я туда больше не пойду.",
+       "I'm not going back there."
       ]
      ]
     },
@@ -3069,8 +3077,8 @@
       "say": [
        {
         "who": "anya",
-        "t": "Какой большой город!",
-        "en": "What a big city!",
+        "t": "И это всё — город?",
+        "en": "And that's all city?",
         "do": [
          "mood anya love",
          "look anya cam",
@@ -3852,8 +3860,8 @@
      },
      {
       "who": "misha",
-      "t": "Бабушка всё видит. А А́ня идёт за мно́й.",
-      "en": "Grandma sees everything. And Anya's following me.",
+      "t": "Бабушка всё видит. И А́ня за мно́й шла.",
+      "en": "Grandma sees everything. And Anya was following me.",
       "do": [
        "cam misha close",
        "mood misha scared",

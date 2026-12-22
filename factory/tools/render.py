@@ -38,11 +38,19 @@ def hear(y):
         else: ws[-1][0] += t
     return r.text, ws
 report = []
+NUMW = {'es': 'cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece quince veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento mil millon millones doscientos doscientas primero primera segundo',
+ 'it': 'zero uno una un due tre quattro cinque sei sette otto nove dieci undici dodici venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento mila mille milione milioni primo prima secondo',
+ 'ru': 'ноль один одна одно два две три четыре пять шесть семь восемь девять десять двадцать тридцать сорок пятьдесят сто двести тысяча тысячи тысяч миллион миллиона миллионов первый первая второй двух трех'}
+NUMS = set(NUMW[L].split())
+def fair(want, heard):   # "3 euro" and "tre euro" are the same thing heard
+    w, h = norm(want), norm(heard)
+    if any(re.search(r'\d', x) for x in h): h = [x for x in h if not re.search(r'\d', x) and x not in NUMS]; w = [x for x in w if x not in NUMS]
+    return ''.join(w), ''.join(h)
 SAME = {'see': 'si', 'c': 'si', 'sea': 'si', 'two': 'tu', 'too': 'tu', 'to': 'tu', 'yes': 'yo', 'k': 'que', 'okay': 'que', 'ok': 'que', 'key': 'chi', 'ma': 'ma', 'know': 'no', 'nah': 'na', 'e': 'e', 'eh': 'e'}   # one-syllable lines are often written down as English
 def record(text, voice, speed, pitch, tag):
     want = norm(text); j = ''.join(want); best = None
     for n in range(5 if len(j) > 3 else 2):
-        y = speak(text, voice, speed * (1 if n < 3 else .93), pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); cer = lev(j, got) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
+        y = speak(text, voice, speed * (1 if n < 3 else .93), pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); fw, fh = fair(text, h); cer = lev(j, got) / max(1, len(j)) if fw == j else lev(fw, fh) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
         bad = cer + (0 if 4 < cps < 26 or len(j) < 5 else .5)
         if best is None or bad < best[0]: best = (bad, y, ws, h)
         if bad <= (.0 if len(j) > 7 else .2): break

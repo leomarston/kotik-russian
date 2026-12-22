@@ -65,5 +65,8 @@ function heldProp(p,s=1){if(!p.hold)return;const q=PROPS[p.hold];if(!q)return;co
 /* every field an actor can receive; the player overrides them */
 const POSE0={mood:'neutral',m:MOODS.neutral,mo:{o:0,w:.5,r:0},lx:0,ly:0,blink:0,g0:'rest',g1:'rest',gk:1,hold:null,eatK:null,walk:0,wk:0,rumble:0,sleep:0,face:1,nap:0};
 /* ---- signs in the language of the course: every text drawn on a canvas goes through PACK.signs first ---- */
+/* the rouble sign as a path, for shared art when the course is set in Moscow */
+const RU=()=>!!(window.PACK&&PACK.lang==='ru');
+const rubP=(x,y,s)=>{const P=new Path2D();P.moveTo(x-s*.36,y+s*.98);P.lineTo(x-s*.36,y-s*.92);P.lineTo(x+s*.2,y-s*.92);P.arc(x+s*.2,y-s*.36,s*.56,-1.571,1.571);P.lineTo(x-s*.78,y+s*.2);P.moveTo(x-s*.78,y+s*.6);P.lineTo(x+s*.3,y+s*.6);return P};
 const sign=s=>{const m=window.PACK&&PACK.signs;return m&&m[s]!=null?m[s]:s};
 for(const n of['fillText','strokeText','measureText']){const f=CanvasRenderingContext2D.prototype[n];CanvasRenderingContext2D.prototype[n]=function(s,...a){return f.call(this,sign(s),...a)}}

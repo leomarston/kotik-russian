@@ -19,7 +19,7 @@ const S2=(P,c,w=5)=>shape(P,c,w,3,-2);
 const dela=(s,x,y,px,c=C.ink,max=1e4)=>{ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillStyle=c;ctx.font=`400 ${px}px Dela`;const w=ctx.measureText(s).width;if(w>max){px*=max/w;y-=(1-max/w)*px*.36;ctx.font=`400 ${px}px Dela`}ctx.fillText(s,x,y)};
 const at=(x,y,r,f,s=1)=>G(()=>{ctx.translate(x,y);if(r)ctx.rotate(r);if(s!==1)ctx.scale(s,s);f()});
 const row=(n,f)=>Array.from({length:n},(_,i)=>f(i));
-const euroP=(x,y,s)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
+const euroP=(x,y,s)=>{if(RU())return rubP(x,y,s);const P=new Path2D();P.arc(x+s*.18,y,s*.82,.82,5.46);P.moveTo(x-s*.98,y-s*.24);P.lineTo(x+s*.34,y-s*.24);P.moveTo(x-s*.98,y+s*.24);P.lineTo(x+s*.26,y+s*.24);return P};
 const heartP=(x,y,s,id=1)=>B([[0,-14],[-14,-26],[-29,-15],[-25,6],[0,28],[25,6],[29,-15],[14,-26]].map(([a,b])=>[x+a*s,y+b*s]),id,.4);
 const star5=(x,y,R,q=.46,r=0)=>row(10,i=>{const u=-Math.PI/2+i*Math.PI/5+r,k=i%2?R*q:R;return[x+Math.cos(u)*k,y+Math.sin(u)*k]});
 const tick=(x,y,s)=>zig([[x-s*.62,y-s*.02],[x-s*.14,y+s*.5],[x+s*.86,y-s*.82]]);

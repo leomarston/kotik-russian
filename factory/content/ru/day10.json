@@ -198,13 +198,11 @@
          "mood boris smug"
         ],
         "after": [
-         "prop d=duck@L*.9 slide",
-         "look misha d",
-         "look boris d",
-         "jump boris",
-         "jump misha",
-         "mood boris scared",
-         "fx exclaim boris"
+         "cam wide",
+         "enter ryba L slide",
+         "look ryba cam",
+         "mood ryba smug",
+         "look misha up"
         ]
        }
       ]
@@ -324,7 +322,7 @@
      {
       "who": "baba",
       "t": "Кто-нибудь тут ел?",
-      "en": "Did anyone eat here?",
+      "en": "Has anyone been eating here?",
       "do": [
        "cam h close",
        "look baba h",
@@ -341,7 +339,7 @@
      {
       "who": "baba",
       "t": "Вчера вечером тут было пусто.",
-      "en": "Last night there was nothing here.",
+      "en": "This was empty last night.",
       "do": [
        "cam baba mid",
        "hold baba none",
@@ -815,8 +813,8 @@
      },
      {
       "who": "sharik",
-      "t": "Вон он! Давай вместе!",
-      "en": "There he is! Let's do it together!",
+      "t": "Вон она! Давай вместе!",
+      "en": "There she is! Let's do it together!",
       "do": [
        "cam sharik mid",
        "jump sharik",
@@ -894,8 +892,8 @@
      },
      {
       "who": "mysh",
-      "t": "Между на́ми — это ещё один.",
-      "en": "\"Between us\" costs one more.",
+      "t": "Между на́ми? Тогда ещё один.",
+      "en": "Between us? Then one more.",
       "do": [
        "cam mysh close",
        "look mysh cam",
@@ -917,7 +915,7 @@
      {
       "who": "sharik",
       "t": "Ну что? Поймал?",
-      "en": "Well? Did you catch him?",
+      "en": "Well? Did you catch her?",
       "do": [
        "cam wide",
        "unprop c2",
@@ -1068,8 +1066,8 @@
        "I'm a quick learner."
       ],
       [
-       "Надо было много учиться.",
-       "You should have studied a lot."
+       "Надо было лучше учиться.",
+       "You should have studied harder."
       ],
       [
        "Я учусь на своих ошибках.",
@@ -1294,8 +1292,8 @@
      },
      {
       "who": "ryba",
-      "t": "Она у тебя на голове стои́т.",
-      "en": "It's standing on its head.",
+      "t": "Она у тебя вниз головой.",
+      "en": "You've got it upside down.",
       "do": [
        "cam ryba close",
        "mood ryba neutral"
@@ -1681,7 +1679,7 @@
       "time": "day",
       "cast": {
        "papa": "L",
-       "anya": "R"
+       "misha": "R"
       },
       "say": [
        {
@@ -1689,12 +1687,12 @@
         "t": "Сейчас объясню. Туда, пото́м туда…",
         "en": "I'll explain. That way, then that way…",
         "do": [
-         "hold anya suitcase",
-         "look anya papa",
+         "hold misha suitcase",
+         "look misha papa",
          "gest papa point",
          "mood papa happy",
          "look papa right",
-         "mood anya confused"
+         "mood misha confused"
         ],
         "after": [
          "spin papa",
@@ -1703,12 +1701,12 @@
         ]
        },
        {
-        "who": "anya",
+        "who": "misha",
         "t": "Вы здесь живёте?",
         "en": "Do you live here?",
         "do": [
-         "look anya papa",
-         "mood anya confused"
+         "look misha papa",
+         "mood misha confused"
         ]
        },
        {
@@ -1716,7 +1714,7 @@
         "t": "Нет.",
         "en": "No.",
         "do": [
-         "look papa anya",
+         "look papa misha",
          "mood papa happy",
          "cam papa mid"
         ]
@@ -1947,47 +1945,42 @@
     {
      "id": "ряд",
      "clip": {
-      "set": "classroom",
-      "time": "day",
+      "set": "market",
+      "time": "morning",
       "cast": {
-       "prodavets": "L",
-       "sharik": "C",
-       "misha": "R"
+       "baba": "L",
+       "sharik": "OFFR"
       },
       "props": [
-       "c1=chair@C*1.1"
+       "k1=cabbage@CL*.7",
+       "k2=cabbage@C*.7",
+       "k3=cabbage@CR*.7"
       ],
       "say": [
        {
-        "who": "prodavets",
-        "t": "Последний ряд, не спать!",
-        "en": "Back row, no sleeping!",
+        "who": "baba",
+        "t": "Какой ряд! Раз, два, три…",
+        "en": "What a nice row! One, two, three…",
         "do": [
-         "sleep misha",
-         "mood misha sleepy",
-         "sleep sharik",
-         "mood sharik sleepy",
-         "look prodavets misha",
-         "mood prodavets angry",
-         "gest prodavets hips"
-        ],
-        "after": [
-         "wake misha",
-         "mood misha surprised"
+         "gest baba point",
+         "mood baba love",
+         "look baba k3"
         ]
        },
        {
-        "who": "misha",
-        "t": "А первый уже спит.",
-        "en": "The front row's asleep already.",
+        "who": "sharik",
+        "t": "Четыре!",
+        "en": "Four!",
         "do": [
-         "look misha sharik",
-         "mood misha smug",
-         "cam wide"
+         "enter sharik R pop",
+         "sfx boing",
+         "mood sharik happy",
+         "look sharik cam",
+         "gest baba rest"
         ],
         "after": [
-         "cam sharik mid",
-         "fx zzz sharik"
+         "look baba sharik",
+         "mood baba surprised"
         ]
        }
       ]
@@ -2013,7 +2006,7 @@
       "set": "busstopset",
       "time": "day",
       "cast": {
-       "anya": "L",
+       "papa": "L",
        "baba": "R",
        "boris": "OFFR"
       },
@@ -2022,13 +2015,13 @@
       ],
       "say": [
        {
-        "who": "anya",
+        "who": "papa",
         "t": "Вот место. Садитесь, пожалуйста.",
         "en": "Here's a seat. Do sit down.",
         "do": [
-         "gest anya point",
-         "look anya baba",
-         "mood anya happy",
+         "gest papa point",
+         "look papa baba",
+         "mood papa happy",
          "look baba b",
          "hold baba bag"
         ]
@@ -2039,7 +2032,7 @@
         "en": "What am I, old?",
         "do": [
          "mood baba angry",
-         "look baba anya",
+         "look baba papa",
          "gest baba hips",
          "cam baba mid"
         ],
@@ -2047,7 +2040,7 @@
          "cam wide",
          "enter boris C pop",
          "mood boris smug",
-         "mood anya surprised",
+         "mood papa surprised",
          "look baba boris"
         ]
        }
@@ -2765,8 +2758,8 @@
      },
      {
       "who": "vrach",
-      "t": "Три, пожалуйста. Вот этих.",
-      "en": "Three, please. Of these.",
+      "t": "Три, пожалуйста. Вот таких.",
+      "en": "Three, please. Like these.",
       "do": [
        "cam wide",
        "gest vrach point",
@@ -2776,8 +2769,8 @@
      },
      {
       "who": "anya",
-      "t": "Обычно вы говорите: «Нельзя».",
-      "en": "Usually you say, \"Not allowed.\"",
+      "t": "А обычно вы говорите: «Нельзя».",
+      "en": "But you usually say, \"Not allowed.\"",
       "do": [
        "cam anya mid",
        "look anya vrach",
@@ -2836,8 +2829,8 @@
      },
      {
       "who": "anya",
-      "t": "А может, вот это вместо?",
-      "en": "Maybe this instead?",
+      "t": "А может, вместо них — вот это?",
+      "en": "Maybe have these instead?",
       "do": [
        "cam wide",
        "hold anya vegetables",
@@ -3084,8 +3077,8 @@
        },
        {
         "who": "misha",
-        "t": "Всё, всё. Извините.",
-        "en": "All right, all right. Sorry.",
+        "t": "Извините. Сейчас будет тихо.",
+        "en": "Sorry. I'll turn it off.",
         "do": [
          "look misha ra",
          "fx sweat misha"
@@ -3094,7 +3087,7 @@
        {
         "who": "baba",
         "t": "Стой. Хорошая.",
-        "en": "Wait. It's good.",
+        "en": "Wait. It's nice.",
         "do": [
          "look baba ra",
          "mood baba love",
@@ -3593,8 +3586,8 @@
        "I like lying in the sun."
       ],
       [
-       "Твой документ лежит на столе.",
-       "Your document's lying on the table."
+       "Твой телефон лежит на столе.",
+       "Your phone is lying on the table."
       ]
      ]
     },
@@ -3617,7 +3610,8 @@
          "mood misha sleepy",
          "look anya misha",
          "mood anya scared",
-         "fx zzz misha"
+         "fx zzz misha",
+         "think anya shoulder"
         ]
        },
        {
@@ -3642,8 +3636,8 @@
        "Gosha is sitting on my shoulder."
       ],
       [
-       "Плечи у меня больши́е.",
-       "I've got big shoulders."
+       "У меня опять болит плечо.",
+       "My shoulder hurts again."
       ],
       [
        "Он держит меня за плечо.",

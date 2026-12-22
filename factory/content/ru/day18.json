@@ -82,8 +82,8 @@
        },
        {
         "who": "baba",
-        "t": "Я не спросила. Я предложила.",
-        "en": "I wasn't asking. I was offering.",
+        "t": "Я предложила. Теперь ешь.",
+        "en": "I've offered. Now eat.",
         "do": [
          "mood baba smug",
          "gest dima rest"
@@ -290,8 +290,8 @@
      },
      "more": [
       [
-       "Дайте мне один доллар, пожалуйста.",
-       "Give me one dollar, please."
+       "Доллар опять растёт.",
+       "The dollar is going up again."
       ],
       [
        "А сколько это в долларах?",
@@ -411,8 +411,8 @@
      },
      {
       "who": "anya",
-      "t": "Бори́с! Мы ничего не собираемся продавать.",
-      "en": "Boris! We're not planning to sell anything.",
+      "t": "Бори́с! Мы ничего не продаём.",
+      "en": "Boris! We're not selling anything.",
       "do": [
        "cam wide",
        "look anya boris",
@@ -957,8 +957,8 @@
      },
      {
       "who": "ryba",
-      "t": "Сон твой. А море принадлежит мне.",
-      "en": "The dream's yours. But the sea belongs to me.",
+      "t": "Сон твой. А море моё.",
+      "en": "The dream's yours. The sea's mine.",
       "do": [
        "cam ryba mid",
        "look ryba boris",
@@ -1360,7 +1360,7 @@
    ],
    "ep": {
     "title": {
-     "t": "А насчёт меня?",
+     "t": "А как насчёт меня?",
      "en": "What about me?"
     },
     "set": "livingroom",
@@ -1528,7 +1528,7 @@
      },
      {
       "who": "boris",
-      "t": "Рыба… А насчёт меня? Я где живу?",
+      "t": "Рыба… А как насчёт меня? Я где живу?",
       "en": "Fish… What about me? Where do I live?",
       "do": [
        "cam boris close",
@@ -2124,7 +2124,7 @@
       "props": [
        "t=table@C",
        "i=icecream@CL*.9 on:t",
-       "k=cake@CR*.9 on:t"
+       "k=cake@C*.9 on:t"
       ],
       "say": [
        {
@@ -2151,7 +2151,7 @@
         ],
         "after": [
          "unprop i",
-         "unprop k",
+         "look papa k",
          "hold papa icecream",
          "mood papa love",
          "mood mama angry"
@@ -4099,8 +4099,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Тысяча. Завтра заберу́.",
-      "en": "A thousand. I'll come and collect tomorrow.",
+      "t": "Тысяча. Заберу́ через час.",
+      "en": "A thousand. I'll collect in an hour.",
       "do": [
        "cam wide",
        "prop m=money@C*1.1 pop",

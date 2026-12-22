@@ -126,8 +126,8 @@
        "All right, don't start."
       ],
       [
-       "Я начинаю понимать эту идею.",
-       "I'm beginning to get the idea."
+       "Кажется, я начинаю понимать.",
+       "I think I'm beginning to understand."
       ]
      ]
     },
@@ -241,8 +241,8 @@
      },
      "more": [
       [
-       "Я пытаюсь найти наш банк.",
-       "I'm trying to find our bank."
+       "Тихо, я пытаюсь спать.",
+       "Quiet, I'm trying to sleep."
       ],
       [
        "Не пытайся меня понять.",
@@ -1189,20 +1189,20 @@
      }
     ],
     "ask": {
-     "q": "Когда у них был мир?",
-     "en": "When did they have peace?",
+     "q": "Почему они прекратили войну?",
+     "en": "Why did they stop the war?",
      "a": [
-      "Во время фильма",
-      "During the film"
+      "Из-за фильма",
+      "Because of the film"
      ],
      "no": [
       [
-       "До фильма",
-       "Before the film"
+       "Из-за хлеба",
+       "Because of the bread"
       ],
       [
-       "По́сле фильма",
-       "After the film"
+       "Из-за мамы",
+       "Because of Mum"
       ]
      ]
     }
@@ -2125,8 +2125,8 @@
      },
      {
       "who": "boris",
-      "t": "Я веду вас в реальный мир.",
-      "en": "I am leading you into the real world.",
+      "t": "Я веду вас к реальной победе. К моей.",
+      "en": "I am leading you to a real victory. Mine.",
       "do": [
        "cam boris mid",
        "gest boris point",
@@ -2136,8 +2136,8 @@
      },
      {
       "who": "gosha",
-      "t": "Товарищи! Я! Веду вас! В реальный! Мир!",
-      "en": "Comrades! I! Am leading you! Into the real! World!",
+      "t": "Товарищи! Я! Веду вас! К реальной! Победе!",
+      "en": "Comrades! I! Am leading you! To a real! Victory!",
       "do": [
        "cam wide",
        "enter gosha R hop",
@@ -2184,8 +2184,8 @@
      },
      {
       "who": "boris",
-      "t": "Он говорит так, будто это его речь.",
-      "en": "He talks as if it were his speech.",
+      "t": "Говорит так, будто сам писа́л.",
+      "en": "He says it as if he'd written it himself.",
       "do": [
        "cam boris close",
        "look boris cam",
@@ -2321,7 +2321,8 @@
          "jump sharik",
          "mood sharik surprised",
          "look baba cam",
-         "cam wide"
+         "cam wide",
+         "think sharik man"
         ]
        },
        {
@@ -2482,8 +2483,8 @@
      },
      "more": [
       [
-       "Вы больной, но тем не менее живой.",
-       "You're ill, but alive nevertheless."
+       "Больной тем не менее жив.",
+       "The patient is alive nevertheless."
       ],
       [
        "Я не менее умный, чем доктор.",
@@ -2659,7 +2660,7 @@
      {
       "who": "boris",
       "t": "Читай лучше!",
-      "en": "Read better!",
+      "en": "Read it properly!",
       "off": true,
       "do": [
        "cam wide",
@@ -3205,7 +3206,7 @@
      },
      {
       "who": "boris",
-      "t": "…вещь! Это и моя победа тоже.",
+      "t": "…вещь! Это и моя победа.",
       "en": "…thing! This is my victory too.",
       "do": [
        "cam wide",
@@ -4278,7 +4279,7 @@
      "anya": "OFFL"
     },
     "props": [
-     "l1=c_sky@C*.24"
+     "l1=puddle@C*.7"
     ],
     "say": [
      {
@@ -4342,8 +4343,8 @@
       "do": [
        "cam wide",
        "hold anya none",
-       "prop l2=c_sky@CL*.21 pop",
-       "prop l3=c_sky@LL*.2 pop",
+       "prop l2=puddle@CL*.7 pop",
+       "prop l3=puddle@LL*.7 pop",
        "look anya down",
        "look boris l2",
        "mood anya surprised",

@@ -830,13 +830,13 @@
      },
      {
       "do": [
-       "prop h=hand@C*.55 on:t pop",
+       "prop h=hand@C*.7 on:t pop",
        "sfx pop",
        "look baba h",
        "mood baba surprised",
        "cam wide"
       ],
-      "wait": 0.9
+      "wait": 1.2
      },
      {
       "do": [
@@ -861,10 +861,10 @@
       "do": [
        "cam wide",
        "unprop b1",
-       "prop h2=hand@C*.55 on:t pop",
+       "prop h2=hand@C*.7 on:t pop",
        "sfx whoosh"
       ],
-      "wait": 0.8
+      "wait": 1.2
      },
      {
       "do": [
@@ -949,10 +949,10 @@
       "do": [
        "cam wide",
        "unprop pi",
-       "prop h3=hand@C*.55 on:t pop",
+       "prop h3=hand@C*.7 on:t pop",
        "sfx pop"
       ],
-      "wait": 0.8
+      "wait": 1.2
      },
      {
       "do": [
@@ -1475,8 +1475,8 @@
      },
      {
       "who": "baba",
-      "t": "Но признаю́: сидела ты там хорошо.",
-      "en": "I'll admit it, though: you hid down there very well.",
+      "t": "А сидела ты там хорошо. Признаю́.",
+      "en": "You did hide well down there, though. I'll admit it.",
       "do": [
        "cam baba mid",
        "look baba up",
@@ -3038,7 +3038,7 @@
      {
       "who": "mama",
       "t": "Вот это уровень… А Ми́ша кто?",
-      "en": "Now that's class… And who's Misha?",
+      "en": "Now that's next level… And who's Misha?",
       "do": [
        "cam baba close",
        "mood baba scared",
@@ -3700,41 +3700,42 @@
     {
      "id": "количество",
      "clip": {
-      "set": "kitchen",
+      "set": "busstopset",
       "time": "morning",
       "cast": {
-       "anya": "L",
-       "baba": "R"
+       "papa": "L",
+       "mama": "R"
       },
       "props": [
-       "t=table@C*1.3",
-       "p1=pancakes@CL*.7 on:t",
-       "p2=pancakes@C*.9 on:t",
-       "p3=pancakes@CR*.7 on:t"
+       "s1=suitcase@CL*.9",
+       "s2=suitcase@C*1.1",
+       "s3=bag@CR*.8"
       ],
       "say": [
        {
-        "who": "anya",
-        "t": "Бабушка, куда нам такое количество?",
-        "en": "Grandma, what do we need this amount for?",
+        "who": "papa",
+        "t": "Мы же на два дня. Куда такое количество?",
+        "en": "We're only going for two days. Why such a huge amount?",
         "do": [
-         "look anya p2",
-         "mood anya surprised",
-         "look baba anya",
-         "mood baba neutral"
+         "look papa s2",
+         "mood papa surprised",
+         "look mama papa",
+         "mood mama neutral"
         ]
        },
        {
-        "who": "baba",
-        "t": "Это тебе. Я уже ела.",
-        "en": "It's for you. I've already eaten.",
+        "who": "mama",
+        "t": "Это ещё не всё.",
+        "en": "That's not all of it.",
         "do": [
-         "mood baba love",
-         "look baba anya"
+         "mood mama smug",
+         "look mama cam"
         ],
         "after": [
-         "look anya cam",
-         "mood anya scared"
+         "prop s4=backpack@CL*.8 on:s2 drop",
+         "sfx crash",
+         "look papa cam",
+         "mood papa scared"
         ]
        }
       ]

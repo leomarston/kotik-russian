@@ -73,8 +73,8 @@
      },
      {
       "who": "sharik",
-      "t": "А можно я тоже возьму?",
-      "en": "Can I heave too?",
+      "t": "А можно я тоже?",
+      "en": "Can I do it too?",
       "do": [
        "cam wide",
        "enter sharik C hop",
@@ -913,8 +913,8 @@
      },
      {
       "who": "papa",
-      "t": "Здравствуйте! Весь день к вам е́ду. Это восемь?",
-      "en": "Hello! I've been travelling all day. Is this number eight?",
+      "t": "Здравствуйте! Всю ночь к вам е́ду. Это восемь?",
+      "en": "Hello! I've been travelling all night. Is this number eight?",
       "do": [
        "cam wide",
        "look papa misha",
@@ -1785,8 +1785,8 @@
      },
      {
       "who": "mama",
-      "t": "Отец!",
-      "en": "Father!",
+      "t": "Вот ты где.",
+      "en": "So there you are.",
       "do": [
        "cam wide",
        "enter mama C slide",
@@ -1940,7 +1940,7 @@
      },
      {
       "who": "ded",
-      "t": "А это… по дороге.",
+      "t": "А, это… По дороге взял.",
       "en": "Oh, that… I picked it up on the way.",
       "do": [
        "cam wide",
@@ -2128,8 +2128,8 @@
      },
      {
       "who": "boris",
-      "t": "Это… Ми́ша поёт.",
-      "en": "That's… Misha singing.",
+      "t": "Это… у Ми́ши фильм. Интересный.",
+      "en": "That's… a film. At Misha's. A good one.",
       "do": [
        "cam boris close",
        "look boris cam",
@@ -2139,12 +2139,12 @@
      },
      {
       "who": "baba",
-      "t": "Хорошо поёт.",
-      "en": "He sings well.",
+      "t": "Знаю. Раз десять видела.",
+      "en": "I know. I've seen it about ten times.",
       "do": [
        "cam baba close",
        "look baba boris",
-       "mood baba love"
+       "mood baba smug"
       ],
       "after": [
        "cam wide",

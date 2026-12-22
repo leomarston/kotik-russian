@@ -56,12 +56,12 @@
        "It's a very serious organisation."
       ],
       [
-       "Что это за организация?",
-       "What kind of organisation is it?"
+       "В нашей организации так не делают.",
+       "That's not how we do things in our organisation."
       ],
       [
-       "Она играет важную роль в на́шей организации.",
-       "She plays an important part in our organisation."
+       "Это ещё что за организация?",
+       "And what kind of organisation is that supposed to be?"
       ]
      ]
     },
@@ -78,8 +78,8 @@
       "say": [
        {
         "who": "papa",
-        "t": "Это отдел рыбы?",
-        "en": "Is this the fish department?",
+        "t": "А рыба в каком отделе?",
+        "en": "Which department is the fish in?",
         "do": [
          "hold papa basket",
          "mood papa happy",
@@ -91,8 +91,8 @@
        },
        {
         "who": "ryba",
-        "t": "Это очередь.",
-        "en": "This is the queue.",
+        "t": "Рыба в очереди.",
+        "en": "The fish is in the queue.",
         "do": [
          "look ryba papa",
          "mood ryba angry"
@@ -837,8 +837,8 @@
       "say": [
        {
         "who": "dima",
-        "t": "А́ня послала мне сердце! Ты понимаешь значение?",
-        "en": "Anya sent me a heart! Do you get what it means?",
+        "t": "А́ня поставила мне сердце! Ты понимаешь значение?",
+        "en": "Anya gave me a heart! Do you get the meaning?",
         "do": [
          "hold dima phonemsg",
          "mood dima love",
@@ -850,8 +850,8 @@
        },
        {
         "who": "misha",
-        "t": "Мне тоже послала.",
-        "en": "She sent me one too.",
+        "t": "Мне тоже поставила.",
+        "en": "She gave me one too.",
         "do": [
          "cam wide",
          "hold dima none",
@@ -873,8 +873,8 @@
        "Explain the meaning of this word to me."
       ],
       [
-       "Я не помню значение этого сло́ва.",
-       "I don't remember what this word means."
+       "У этого сло́ва два значения.",
+       "This word has two meanings."
       ],
       [
        "В каком значении?",
@@ -1470,8 +1470,8 @@
      },
      {
       "who": "vrach",
-      "t": "Спать хочу. Две ночи на службе.",
-      "en": "I want to sleep. Two nights on duty.",
+      "t": "Спать. Я две ночи работал.",
+      "en": "Sleep. I've been working for two nights.",
       "do": [
        "cam vrach close",
        "mood vrach sleepy",
@@ -1508,8 +1508,8 @@
      },
      {
       "who": "boris",
-      "t": "С котом и без кота.",
-      "en": "With cat and without cat.",
+      "t": "С котом или без.",
+      "en": "With cat or without.",
       "do": [
        "cam boris mid",
        "gest boris hips",
@@ -1543,7 +1543,8 @@
        "unprop t",
        "faint vrach",
        "move boris C",
-       "sfx boing"
+       "sfx boing",
+       "prop ck=clock:12:00@L*.9 pop"
       ],
       "wait": 1.6
      },
@@ -1554,9 +1555,9 @@
        "fx zzz vrach",
        "fx zzz boris",
        "mood boris sleepy",
-       "time evening"
+       "swap ck clock:12:20"
       ],
-      "wait": 2.0
+      "wait": 2.2
      },
      {
       "who": "vrach",
@@ -1564,7 +1565,7 @@
       "en": "That was lovely… How much do I owe you?",
       "do": [
        "cam wide",
-       "time day",
+       "unprop ck",
        "move boris R",
        "wake boris",
        "wake vrach",
@@ -1639,8 +1640,8 @@
        "Tea"
       ],
       [
-       "Кот",
-       "A cat"
+       "Деньги",
+       "Money"
       ]
      ]
     }
@@ -1867,8 +1868,8 @@
      },
      "more": [
       [
-       "Мне надо купить новую одежду.",
-       "I need to buy some new clothes."
+       "Тут вся одежда дорогая.",
+       "All the clothes here are expensive."
       ],
       [
        "Эта одежда тебе не подходит.",
@@ -1883,40 +1884,53 @@
     {
      "id": "подумать",
      "clip": {
-      "set": "bathroom",
-      "time": "morning",
+      "set": "train_inside",
+      "time": "day",
       "cast": {
-       "boris": "R",
-       "anya": "OFFL"
+       "prodavets": "L",
+       "papa": "R"
       },
-      "props": [
-       "d=door@L*1.4"
-      ],
+      "props": [],
       "say": [
        {
-        "who": "anya",
-        "t": "Бори́с, ты там скоро?",
-        "en": "Boris, will you be long in there?",
-        "off": true,
+        "who": "prodavets",
+        "t": "Вам чай или кофе?",
+        "en": "Tea or coffee for you?",
         "do": [
-         "hold boris newspaper",
-         "mood boris neutral",
-         "look boris down",
-         "sfx knock"
+         "hold prodavets tray",
+         "look prodavets papa",
+         "mood prodavets neutral",
+         "look papa prodavets",
+         "mood papa happy"
         ]
        },
        {
-        "who": "boris",
-        "t": "Дай подумать!",
-        "en": "Let me think!",
+        "who": "papa",
+        "t": "Дайте подумать…",
+        "en": "Let me think…",
         "do": [
          "cam wide",
-         "look boris d",
-         "mood boris angry"
+         "look papa up",
+         "mood papa thinking",
+         "think papa tea,coffee"
         ],
         "after": [
-         "look boris down",
-         "mood boris thinking"
+         "time night",
+         "mood prodavets sleepy"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Приехали.",
+        "en": "We've arrived.",
+        "do": [
+         "cam wide",
+         "hold prodavets none",
+         "look prodavets papa"
+        ],
+        "after": [
+         "mood papa surprised",
+         "look papa cam"
         ]
        }
       ]
@@ -2096,7 +2110,7 @@
      },
      {
       "who": "mama",
-      "t": "Ну зови братьев. Чай пить бу́дем.",
+      "t": "Ну зовите братьев. Чай пить бу́дем.",
       "en": "Well, call your brothers. We'll have tea.",
       "do": [
        "cam wide",
@@ -2238,7 +2252,7 @@
       "say": [
        {
         "who": "sharik",
-        "t": "Я назвал его Бори́с!",
+        "t": "Я назвал его Бори́сом!",
         "en": "I've named him Boris!",
         "do": [
          "mood sharik love",
@@ -2326,8 +2340,8 @@
      },
      "more": [
       [
-       "Ему нравится его новое положение.",
-       "He enjoys his new position."
+       "И какое у нас положение?",
+       "So what's our position?"
       ],
       [
        "Как мы попа́ли в такое положение?",
@@ -2912,8 +2926,8 @@
        },
        {
         "who": "boris",
-        "t": "Где?",
-        "en": "Where?",
+        "t": "Так и было.",
+        "en": "It was like that.",
         "do": [
          "cam wide",
          "look boris anya",
@@ -2993,8 +3007,8 @@
        "My car is older than I am."
       ],
       [
-       "Вы собираетесь купить новый автомобиль?",
-       "Are you planning to buy a new car?"
+       "Ваш автомобиль занял моё место.",
+       "Your car has taken my space."
       ]
      ]
     },
@@ -4233,8 +4247,8 @@
      },
      {
       "who": "misha",
-      "t": "Многое готово. И многое осталось.",
-      "en": "A lot is ready. And a lot is left.",
+      "t": "Многое готово. А многое… не очень.",
+      "en": "A lot is ready. And a lot is… not very ready.",
       "do": [
        "cam misha close",
        "look misha ded",

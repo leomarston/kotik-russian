@@ -913,8 +913,8 @@
      }
     ],
     "ask": {
-     "q": "Первое слово на письме — это что?",
-     "en": "What is the first word on the letter?",
+     "q": "Что там правда напи́сано?",
+     "en": "What does it really say there?",
      "a": [
       "Адрес",
       "The address"
@@ -925,8 +925,8 @@
        "\"Milk\""
       ],
       [
-       "«Бори́с»",
-       "\"Boris\""
+       "«Хороший кот»",
+       "\"Good cat\""
       ]
      ]
     }
@@ -1170,8 +1170,8 @@
        "How long have we got?"
       ],
       [
-       "Срок маленький, а работы много.",
-       "Not much time, and a lot of work."
+       "Срок — неделя, а работы на месяц.",
+       "The deadline's a week, and there's a month of work."
       ]
      ]
     },
@@ -2011,8 +2011,8 @@
        "It's always the husband's fault."
       ],
       [
-       "Это не я виноват!",
-       "It's not my fault!"
+       "Я не виноват, он сам!",
+       "It's not my fault, he did it himself!"
       ],
       [
        "Виноват всегда тот, кого нет.",
@@ -2047,8 +2047,8 @@
        },
        {
         "who": "boris",
-        "t": "Ты на ней стои́шь.",
-        "en": "You're standing on it.",
+        "t": "Она и вчера тут была.",
+        "en": "It was here yesterday, too.",
         "do": [
          "look boris sharik",
          "gest boris point",
@@ -2102,8 +2102,8 @@
        },
        {
         "who": "anya",
-        "t": "Мы там уже были.",
-        "en": "We've already been out there.",
+        "t": "Мы утром там были.",
+        "en": "We were there this morning.",
         "do": [
          "look anya sharik",
          "mood anya sleepy"
@@ -2134,8 +2134,8 @@
        "He's been out in the yard for ages."
       ],
       [
-       "Кот во дворе, а собака дома.",
-       "The cat's in the yard and the dog's at home."
+       "Тихо, весь двор слышит!",
+       "Quiet, the whole yard can hear!"
       ]
      ]
     },
@@ -2486,8 +2486,8 @@
        "She's in the kitchen."
       ],
       [
-       "А́ня, у нас на кухне кот.",
-       "Anya, there's a cat in our kitchen."
+       "Мы до утра́ сидели на кухне.",
+       "We sat up in the kitchen till morning."
       ],
       [
        "У вас такая больша́я кухня!",
@@ -3441,8 +3441,8 @@
        },
        {
         "who": "vrach",
-        "t": "Ди́ма вчера историю рассказал. Я понял!",
-        "en": "Dima told a story yesterday. I just got it!",
+        "t": "Ди́ма вчера историю рассказал. Я только сейчас понял!",
+        "en": "Dima told a story yesterday. I only just got it!",
         "do": [
          "look vrach anya",
          "laugh vrach",

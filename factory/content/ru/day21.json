@@ -875,9 +875,9 @@
      "dima": "OFFL"
     },
     "props": [
-     "w1=c_sky@LL*.28",
-     "w2=c_sky@CL*.22",
-     "w3=c_sky@C*.25"
+     "w1=puddle@LL*.7",
+     "w2=puddle@CL*.7",
+     "w3=puddle@C*.7"
     ],
     "say": [
      {
@@ -1055,9 +1055,9 @@
        },
        "props": [
         "d=door@L*1.5",
-        "a1=c_sky@RR*.25",
-        "a2=c_sky@CR*.2",
-        "a3=c_sky@CL*.25"
+        "a1=puddle@RR*.7",
+        "a2=puddle@CR*.7",
+        "a3=puddle@CL*.7"
        ]
       }
      },
@@ -1168,7 +1168,7 @@
       ],
       [
        "Он признал свою вину́.",
-       "He admitted he was guilty."
+       "He admitted it was his fault."
       ]
      ]
     },
@@ -1553,8 +1553,8 @@
      },
      {
       "who": "boris",
-      "t": "Она знала. А я ей: «Рыба, не сейчас». Это моя вина́.",
-      "en": "She knew. And I kept telling her, \"Fish, not now.\" It's my fault.",
+      "t": "Она знала. А я ей: «Пото́м, Рыба». Это моя вина́.",
+      "en": "She knew. And I told her, \"Later, Fish.\" It's my fault.",
       "do": [
        "cam boris mid",
        "look boris left",
@@ -1954,8 +1954,8 @@
        "I suppose everyone's here?"
       ],
       [
-       "Полагаю, вам всё уже известно.",
-       "I suppose you already know everything."
+       "А вы как полагаете?",
+       "And what do you suppose?"
       ]
      ]
     }
@@ -1972,7 +1972,7 @@
      "prodavets": "OFFR"
     },
     "props": [
-     "r=c_sky@R*.4"
+     "r=puddle@R*.7"
     ],
     "say": [
      {
@@ -2065,7 +2065,7 @@
         "prodavets": "OFFR"
        },
        "props": [
-        "r=c_sky@R*.4"
+        "r=puddle@R*.7"
        ]
       }
      },
@@ -2287,20 +2287,20 @@
       "time": "morning",
       "cast": {
        "baba": "L",
-       "anya": "R"
+       "dima": "R"
       },
       "props": [],
       "say": [
        {
-        "who": "anya",
+        "who": "dima",
         "t": "Вы тоже на приём?",
         "en": "Are you here for an appointment too?",
         "do": [
-         "hold anya thermometer",
-         "mood anya sleepy",
-         "look anya baba",
+         "hold dima thermometer",
+         "mood dima sleepy",
+         "look dima baba",
          "mood baba happy",
-         "look baba anya"
+         "look baba dima"
         ]
        },
        {
@@ -2312,7 +2312,7 @@
          "gest baba hips"
         ],
         "after": [
-         "look anya cam"
+         "look dima cam"
         ]
        }
       ]
@@ -2491,8 +2491,8 @@
      },
      "more": [
       [
-       "Это очень важное исследование.",
-       "This is a very important study."
+       "Какое исследование? Вы просто едите!",
+       "What research? You're just eating!"
       ],
       [
        "Кому нужно это исследование?",
@@ -2652,8 +2652,8 @@
      },
      {
       "who": "vrach",
-      "t": "Понятно. Вам нужно исследование. Головы́.",
-      "en": "I see. You need some tests. On your head.",
+      "t": "Понятно. Я как раз пишу исследование. О таких, как вы.",
+      "en": "I see. I happen to be writing a study. On people like you.",
       "do": [
        "cam vrach close",
        "look vrach mama",
@@ -3093,7 +3093,7 @@
      },
      {
       "who": "ded",
-      "t": "А-а. Ну, уж тебе можно. Смотри.",
+      "t": "А-а. Ну уж тебе можно. Смотри.",
       "en": "Ah. Well, you of all people can see it. Look.",
       "do": [
        "cam ded mid",
@@ -3866,37 +3866,49 @@
     {
      "id": "попытаться",
      "clip": {
-      "set": "bedroom",
-      "time": "morning",
+      "set": "cinema",
+      "time": "night",
       "cast": {
-       "boris": "LL",
-       "anya": "R"
+       "anya": "L",
+       "boris": "R"
       },
       "props": [],
       "say": [
        {
         "who": "anya",
-        "t": "Бори́с, попытайся встать.",
-        "en": "Boris, try to get up.",
+        "t": "Бори́с, попытайся молчать.",
+        "en": "Boris, try to keep quiet.",
         "do": [
-         "faint boris",
-         "mood boris sleepy",
-         "look anya boris",
          "mood anya angry",
-         "gest anya hips"
+         "look anya boris",
+         "mood boris happy",
+         "look boris anya"
         ]
        },
        {
-        "who": "boris",
-        "t": "…Попытался.",
-        "en": "…I tried.",
         "do": [
-         "look boris up"
+         "cam boris close",
+         "look boris cam",
+         "mood boris scared",
+         "shake boris",
+         "fx sweat boris"
+        ],
+        "wait": 1.4
+       },
+       {
+        "who": "boris",
+        "t": "…Это сосед убил!",
+        "en": "…The neighbour did it!",
+        "do": [
+         "cam wide",
+         "jump boris",
+         "look boris anya",
+         "mood boris happy"
         ],
         "after": [
-         "sleep boris",
-         "fx zzz boris",
-         "look anya cam"
+         "look anya cam",
+         "mood anya sleepy",
+         "look boris cam"
         ]
        }
       ]
@@ -4125,7 +4137,7 @@
     },
     "props": [
      "l=lamp@R*1.2",
-     "r=c_sky@CR*.35",
+     "r=puddle@CR*.7",
      "p1=paper@LL*.5",
      "p2=paper@C*.4",
      "w=word:РЫБА@L*.6"
@@ -4134,7 +4146,6 @@
      {
       "do": [
        "cam wide",
-       "hold boris pen",
        "look boris w",
        "mood boris thinking"
       ],
@@ -4142,8 +4153,8 @@
      },
      {
       "who": "boris",
-      "t": "Писа́ть — получается. Читать — никак.",
-      "en": "Writing it, I can do. Reading it, no way.",
+      "t": "А́ня написала. Читаю, читаю… Никак.",
+      "en": "Anya wrote it. I read and I read… No good.",
       "do": [
        "cam boris mid",
        "look boris w",
@@ -4236,7 +4247,7 @@
        },
        "props": [
         "l=lamp@R*1.2",
-        "r=c_sky@CR*.35",
+        "r=puddle@CR*.7",
         "p1=paper@LL*.5",
         "p2=paper@C*.4",
         "w=word:РЫБА@L*.6"
@@ -4249,7 +4260,6 @@
       "en": "Wait… I remember! \"B\"! That one's mine. Boris.",
       "do": [
        "cam boris mid",
-       "hold boris pen",
        "look boris w",
        "mood boris surprised",
        "gest boris chest"

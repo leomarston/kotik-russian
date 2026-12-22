@@ -681,38 +681,47 @@
     {
      "id": "сразу",
      "clip": {
-      "set": "dacha",
+      "set": "shop",
       "time": "day",
       "cast": {
-       "baba": "L",
-       "sharik": "OFFR"
+       "anya": "R",
+       "dima": "OFFL"
       },
+      "props": [],
       "say": [
        {
-        "who": "baba",
-        "t": "…Еда.",
-        "en": "…Food.",
         "do": [
-         "cam baba mid",
-         "hold baba sausage",
-         "mood baba smug",
-         "look baba cam"
+         "cam anya mid",
+         "prop cb=cabbage@C*.9 drop",
+         "sfx crash",
+         "mood anya surprised",
+         "look anya cb"
+        ],
+        "wait": 0.9
+       },
+       {
+        "who": "anya",
+        "t": "…Ой.",
+        "en": "…Oops.",
+        "do": [
+         "cam anya mid",
+         "look anya cb"
         ]
        },
        {
-        "who": "sharik",
+        "who": "dima",
         "t": "Я как услышал — сразу к вам!",
         "en": "I heard, and I came right away!",
         "do": [
          "cam wide",
-         "enter sharik R hop",
+         "enter dima L slide",
          "sfx whoosh",
-         "mood sharik love",
-         "look sharik baba"
+         "mood dima love",
+         "look dima anya"
         ],
         "after": [
-         "look baba sharik",
-         "mood baba surprised"
+         "look anya dima",
+         "mood anya confused"
         ]
        }
       ]
@@ -735,34 +744,50 @@
     {
      "id": "чёрный",
      "clip": {
-      "set": "street",
-      "time": "night",
+      "set": "kitchen",
+      "time": "morning",
       "cast": {
-       "misha": "L",
-       "boris": "R"
+       "mama": "R",
+       "papa": "OFFL"
       },
+      "props": [
+       "t=table@C*1.2",
+       "b=bread@C*.7 on:t"
+      ],
       "say": [
        {
-        "who": "misha",
-        "t": "Там чёрный кот…",
-        "en": "There's a black cat over there…",
         "do": [
-         "mood misha scared",
-         "look misha boris",
-         "gest misha point",
-         "mood boris sleepy"
+         "cam wide",
+         "look mama b",
+         "fx poof b",
+         "swap b c_black",
+         "sfx whoosh",
+         "mood mama scared"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "papa",
+        "t": "О! Чёрный хлеб!",
+        "en": "Oh! Black bread!",
+        "do": [
+         "enter papa L",
+         "mood papa happy",
+         "look papa b",
+         "look mama papa"
         ]
        },
        {
-        "who": "boris",
-        "t": "Это я. Просто темно.",
-        "en": "It's me. It's just dark.",
+        "who": "mama",
+        "t": "Он белый. Был.",
+        "en": "It's white. It was.",
         "do": [
-         "look boris misha",
-         "mood boris sleepy"
+         "look mama papa",
+         "mood mama sleepy"
         ],
         "after": [
-         "gest misha rest"
+         "look papa cam",
+         "mood papa surprised"
         ]
        }
       ]
@@ -840,8 +865,8 @@
      },
      {
       "who": "boris",
-      "t": "Чёрт! Бог! Кто-нибудь!",
-      "en": "Devil! God! Anybody!",
+      "t": "Чёрт! Боже! Кто-нибудь!",
+      "en": "Damn! Oh God! Somebody!",
       "do": [
        "cam boris close",
        "jump boris",
@@ -906,8 +931,8 @@
      },
      {
       "who": "gosha",
-      "t": "Чёрт! Бог! Кто-нибудь!",
-      "en": "Devil! God! Anybody!",
+      "t": "Чёрт! Боже! Кто-нибудь!",
+      "en": "Damn! Oh God! Somebody!",
       "do": [
        "cam gosha close",
        "mood gosha scared",
@@ -1013,8 +1038,8 @@
       "say": [
        {
         "who": "papa",
-        "t": "О! Мы уже дома!",
-        "en": "Oh! We're home already!",
+        "t": "Красивый дом. Кто тут живёт?",
+        "en": "Nice house. Who lives here?",
         "do": [
          "mood papa happy",
          "look papa ch",
@@ -1025,8 +1050,8 @@
        },
        {
         "who": "mama",
-        "t": "Это церковь.",
-        "en": "That's a church.",
+        "t": "Бог. Это церковь.",
+        "en": "God. It's a church.",
         "do": [
          "mood mama neutral",
          "look mama ch"
@@ -2699,15 +2724,25 @@
       },
       "say": [
        {
+        "do": [
+         "cam wide",
+         "hold papa icecream",
+         "look mama tr",
+         "look papa down",
+         "mood papa happy"
+        ],
+        "wait": 1.0
+       },
+       {
         "who": "mama",
         "t": "Всё, ушёл! Из-за тебя!",
         "en": "It's gone! Because of you!",
         "do": [
+         "sfx whoosh",
+         "unprop tr",
          "mood mama angry",
          "look mama papa",
-         "hold papa icecream",
-         "mood papa happy",
-         "look papa down"
+         "gest mama point"
         ]
        },
        {
@@ -2715,6 +2750,7 @@
         "t": "…Хочешь?",
         "en": "…Want some?",
         "do": [
+         "gest mama rest",
          "mood papa scared",
          "look papa mama"
         ],
@@ -2722,6 +2758,9 @@
          "look mama cam"
         ]
        }
+      ],
+      "props": [
+       "tr=train@C*1.6"
       ]
      },
      "more": [

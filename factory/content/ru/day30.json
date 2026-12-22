@@ -55,7 +55,7 @@
      },
      {
       "who": "mama",
-      "t": "А я тут росла́! Вон линия на две́ри: мне пять лет.",
+      "t": "А я тут росла́! Вон линия на двери́: мне пять лет.",
       "en": "But I grew up here! See the line on the door? That's me at five.",
       "do": [
        "cam wide",
@@ -626,6 +626,7 @@
        "cam wide",
        "hold prodavets none",
        "prop bi=bill@CR*3.1 drop",
+       "prop wd=word:ВОДА@CR*1 drop",
        "sfx crash",
        "shake baba",
        "shake ded",
@@ -707,8 +708,8 @@
      },
      {
       "who": "mama",
-      "t": "…Месяц.",
-      "en": "…A month.",
+      "t": "…Две недели.",
+      "en": "…Two weeks.",
       "do": [
        "cam mama close",
        "look mama down",
@@ -795,8 +796,8 @@
      },
      {
       "who": "ded",
-      "t": "Было имя. Одно́ слово. Хорошее. Я его сам написал.",
-      "en": "There was a name. One word. A good one. I wrote it myself.",
+      "t": "Было имя. Одно́ слово. Я его сам написал.",
+      "en": "There was a name. One word. I wrote it myself.",
       "do": [
        "cam ded close",
        "look ded up",
@@ -815,8 +816,8 @@
      },
      {
       "who": "ded",
-      "t": "…Правильное.",
-      "en": "…The right one.",
+      "t": "…Хорошее.",
+      "en": "…A good one.",
       "do": [
        "cam ded close",
        "look ded down",
@@ -1007,8 +1008,8 @@
      },
      {
       "who": "boris",
-      "t": "Мы играли. Враги — это для вас.",
-      "en": "We were playing. The enemies thing was for you.",
+      "t": "Мы играли. А «враги» — это для вас.",
+      "en": "We were playing. The \"enemies\" bit was for you.",
       "do": [
        "cam boris close",
        "look boris sharik",
@@ -1481,8 +1482,8 @@
     "say": [
      {
       "who": "ded",
-      "t": "Вспомнил! Им нужен был такой хозяин, который всегда дома.",
-      "en": "I remember! They wanted the kind of owner who is always at home.",
+      "t": "Вспомнил! Им нужен был хозяин, который всегда дома.",
+      "en": "I remember! They wanted an owner who is always at home.",
       "do": [
        "cam wide",
        "look ded prodavets",
@@ -1604,7 +1605,7 @@
      },
      {
       "who": "prodavets",
-      "t": "Хватает. …И одна́ ещё осталась.",
+      "t": "Хватает. …И ещё одна́ осталась.",
       "en": "It's enough. …And there's one left over.",
       "do": [
        "cam wide",
@@ -1653,8 +1654,8 @@
      },
      {
       "who": "ded",
-      "t": "И чего ты захотела?",
-      "en": "And what did you wish for?",
+      "t": "И что ты попросила?",
+      "en": "And what did you ask for?",
       "do": [
        "cam ded close",
        "look ded prodavets",
@@ -1790,6 +1791,36 @@
        "cam wide",
        "mood baba love",
        "exit baba left"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Извините… У вас вода́ есть?",
+      "en": "Excuse me… Have you got any water?",
+      "do": [
+       "cam wide",
+       "enter dima L",
+       "hold dima glass",
+       "look dima ryba",
+       "mood dima scared"
+      ]
+     },
+     {
+      "who": "ryba",
+      "t": "А́ня там.",
+      "en": "Anya's through there.",
+      "do": [
+       "cam ryba close",
+       "look ryba cam",
+       "mood ryba smug",
+       "look ryba dima"
+      ],
+      "after": [
+       "cam wide",
+       "look dima left",
+       "mood dima love",
+       "jump dima",
+       "exit dima left"
       ]
      },
      {

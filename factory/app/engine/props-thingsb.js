@@ -24,7 +24,7 @@ const stars=(l,R)=>{const P=new Path2D();for(const [x,y] of l)star(x,y,R).forEac
 const spark=(x,y,r,c=wht)=>{const P=new Path2D();P.moveTo(x,y-r);P.quadraticCurveTo(x,y,x+r*.8,y);P.quadraticCurveTo(x,y,x,y+r);P.quadraticCurveTo(x,y,x-r*.8,y);P.quadraticCurveTo(x,y,x,y-r);P.closePath();G(()=>{ctx.translate(1.5,-1);ink(P,9)});fill(P,c)}; // glint
 const cyl=(x,y0,y1,rx,ry,rb=rx)=>{const P=new Path2D();P.moveTo(x-rx,y0);P.lineTo(x-rb,y1);P.ellipse(x,y1,rb,ry*rb/rx,0,Math.PI,0,true);P.lineTo(x+rx,y0);P.ellipse(x,y0,rx,ry,0,0,Math.PI,true);P.closePath();return P};
 const heart=(x,y,s,id=1)=>{const P=new Path2D();P.moveTo(x,y+s*.9);P.bezierCurveTo(x-s*1.5,y-s*.1,x-s*.9,y-s*1.15,x,y-s*.4);P.bezierCurveTo(x+s*.9,y-s*1.15,x+s*1.5,y-s*.1,x,y+s*.9);P.closePath();return P};
-const eur=(x,y,s,c,w)=>{const P=new Path2D();P.arc(x+s*.18,y,s*.82,-.85,.85,true);P.moveTo(x-s*1,y-s*.24);P.lineTo(x+s*.3,y-s*.24);P.moveTo(x-s*1,y+s*.24);P.lineTo(x+s*.2,y+s*.24);ink(P,w,c)};
+const eur=(x,y,s,c,w)=>{if(RU()){ink(rubP(x,y,s),w,c);return}const P=new Path2D();P.arc(x+s*.18,y,s*.82,-.85,.85,true);P.moveTo(x-s*1,y-s*.24);P.lineTo(x+s*.3,y-s*.24);P.moveTo(x-s*1,y+s*.24);P.lineTo(x+s*.2,y+s*.24);ink(P,w,c)};
 const gear=(R,n,a,q=.78)=>{const p=[],d=6.2832/n;for(let i=0;i<n;i++)for(const [k,r] of[[-.32,q],[-.2,1],[.2,1],[.32,q]])p.push([Math.cos(a+(i+k)*d)*R*r,Math.sin(a+(i+k)*d)*R*r]);return rp(p,4,1,0)};
 
 // ================= LAW, UNIFORMS, OLD TIMES =================

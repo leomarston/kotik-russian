@@ -429,7 +429,7 @@
      {
       "who": "baba",
       "t": "Надо было попросить.",
-      "en": "You should have asked him.",
+      "en": "You should have asked nicely.",
       "do": [
        "cam baba mid",
        "look baba prodavets",
@@ -1009,8 +1009,8 @@
      },
      {
       "who": "baba",
-      "t": "И много их там?",
-      "en": "Are there many of them over there?",
+      "t": "И много там народу?",
+      "en": "Many people over there?",
       "do": [
        "cam wide",
        "gest anya rest",
@@ -1024,7 +1024,7 @@
      {
       "who": "boris",
       "t": "Один. Но какой!",
-      "en": "Just one. But what a one!",
+      "en": "Just the one. But what a one!",
       "do": [
        "cam boris mid",
        "mood boris smug",
@@ -1235,7 +1235,7 @@
     {
      "id": "специальный",
      "clip": {
-      "set": "office",
+      "set": "market",
       "time": "day",
       "cast": {
        "papa": "L",
@@ -1247,9 +1247,10 @@
       "say": [
        {
         "who": "papa",
-        "t": "Это специальная машина!",
-        "en": "This is a special machine!",
+        "t": "Это специальная машина! Только для хлеба!",
+        "en": "It's a special machine! Just for bread!",
         "do": [
+         "hold papa bread",
          "gest papa raise",
          "mood papa happy",
          "look papa m",
@@ -1258,25 +1259,17 @@
        },
        {
         "who": "mama",
-        "t": "Для чего?",
-        "en": "What for?",
+        "t": "А ру́ки тебе зачем?",
+        "en": "And what have you got hands for?",
         "do": [
          "gest papa rest",
-         "mood mama thinking",
-         "look mama papa"
+         "gest mama hips",
+         "mood mama angry",
+         "look mama papa",
+         "look papa mama"
         ],
         "after": [
-         "mood papa confused",
-         "look papa m"
-        ]
-       },
-       {
-        "who": "papa",
-        "t": "…Специальная.",
-        "en": "…Special.",
-        "do": [
-         "cam papa close",
-         "look papa cam",
+         "look papa down",
          "mood papa confused"
         ]
        }
@@ -1325,7 +1318,7 @@
        },
        {
         "who": "baba",
-        "t": "Просто кухня. Ешь.",
+        "t": "Просто кухня. Ешьте.",
         "en": "It's just cooking. Eat.",
         "do": [
          "gest baba hips",
@@ -3064,8 +3057,8 @@
      },
      {
       "who": "boris",
-      "t": "Безопасность государства — в твоих руках. Как мы держимся?",
-      "en": "The security of the state is in your hands. How do we hold the line?",
+      "t": "Безопасность государства — в твоих руках.",
+      "en": "The security of the state is in your hands.",
       "do": [
        "cam boris mid",
        "mood boris angry",
@@ -3074,11 +3067,14 @@
      },
      {
       "who": "sharik",
-      "t": "Вместе!",
-      "en": "Together!",
+      "t": "У меня же нет рук!",
+      "en": "But I haven't got hands!",
       "do": [
        "cam sharik mid",
-       "mood sharik love",
+       "look sharik down",
+       "mood sharik scared"
+      ],
+      "after": [
        "look sharik boris"
       ]
      },
@@ -3095,8 +3091,8 @@
      },
      {
       "who": "boris",
-      "t": "Не смотри.",
-      "en": "Don't look.",
+      "t": "Не смотри. Держись.",
+      "en": "Don't look. Hold on.",
       "do": [
        "cam boris close",
        "look boris sharik",
@@ -3105,11 +3101,15 @@
      },
      {
       "who": "sharik",
-      "t": "Я не смотрю. Я о ней думаю.",
-      "en": "I'm not looking. I'm thinking about it.",
+      "t": "Держусь. …Она на меня смотрит.",
+      "en": "I'm holding on. …It's looking at me.",
       "do": [
        "cam sharik close",
        "look sharik cam",
+       "mood sharik scared"
+      ],
+      "after": [
+       "look sharik k",
        "mood sharik love"
       ]
      },
@@ -3802,8 +3802,8 @@
      },
      "more": [
       [
-       "Это ваш единственный выбор.",
-       "It's the only choice you have."
+       "Это единственный ключ, не потеряйте.",
+       "This is the only key, don't lose it."
       ],
       [
        "Ты мой единственный друг.",

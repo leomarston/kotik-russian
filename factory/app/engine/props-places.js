@@ -149,7 +149,7 @@ PROPS['marketstall']={w:480,h:440,d(){
  awning(-236,236,-432,88,9,LF,WHT,.86,6)}};
 
 /* ===================== BUILDINGS ===================== */
-const euro=(x,y,r)=>{S2(dots([[x,y,r]]),C.yel,6);ink(dots([[x,y,r*.78]]),4,C.wall2);const P=new Path2D();P.arc(x+r*.08,y,r*.42,.85,-.85);ink(P,r*.2);ink(segs([[x-r*.58,y-r*.13,x+r*.12,y-r*.13],[x-r*.58,y+r*.13,x+r*.06,y+r*.13]]),r*.13);ink(cs([[[x-r*.62,y-r*.62],[x-r*.4,y-r*.78]]],871,.2),5,WHT)};
+const euro=(x,y,r)=>{S2(dots([[x,y,r]]),C.yel,6);ink(dots([[x,y,r*.78]]),4,C.wall2);if(RU())ink(rubP(x+r*.06,y,r*.5),r*.15);else{const P=new Path2D();P.arc(x+r*.08,y,r*.42,.85,-.85);ink(P,r*.2);ink(segs([[x-r*.58,y-r*.13,x+r*.12,y-r*.13],[x-r*.58,y+r*.13,x+r*.06,y+r*.13]]),r*.13)}ink(cs([[[x-r*.62,y-r*.62],[x-r*.4,y-r*.78]]],871,.2),5,WHT)};
 PROPS['bank']={w:492,h:442,d(){
  shape(box(-196,-290,196,-40,872),C.blue,6);
  /* door like a safe */

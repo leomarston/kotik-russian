@@ -62,8 +62,8 @@
      },
      "more": [
       [
-       "Честно, это была не я.",
-       "Honestly, it wasn't me."
+       "Я там была. Ничего интересного.",
+       "I've been there. Nothing interesting."
       ],
       [
        "Вчера всё было хорошо.",
@@ -454,7 +454,7 @@
      },
      {
       "who": "baba",
-      "t": "Так… Лицо знакомое. Я вас где видела?",
+      "t": "Так… Лицо знакомое. Где я вас видела?",
       "en": "Hm… I know that face. Where have I seen you?",
       "do": [
        "cam wide",
@@ -667,8 +667,8 @@
        "I only slept an hour."
       ],
       [
-       "Я ищу тебя уже час.",
-       "I've been looking for you for an hour."
+       "У нас только час. Бежим!",
+       "We've only got an hour. Run!"
       ]
      ]
     },
@@ -796,47 +796,40 @@
       "time": "day",
       "cast": {
        "anya": "L",
-       "misha": "R"
+       "boris": "R"
       },
-      "props": [],
+      "props": [
+       "s=sack@CL*1.5",
+       "b=backpack@C*1.2"
+      ],
       "say": [
        {
-        "do": [
-         "sleep misha",
-         "mood misha sleepy",
-         "fx zzz misha",
-         "mood anya scared",
-         "look anya misha"
-        ],
-        "wait": 0.8
-       },
-       {
         "who": "anya",
-        "t": "Ми́ша! Не спи́те!",
-        "en": "Misha! Don't fall asleep!",
+        "t": "Бори́с, ты до́лжен помо́чь.",
+        "en": "Boris, you have to help.",
         "do": [
-         "gest anya raise",
-         "wake misha"
+         "hold anya basket",
+         "mood anya sad",
+         "fx sweat anya",
+         "look anya boris",
+         "mood boris smug"
         ]
        },
        {
-        "who": "misha",
-        "t": "Я до́лжен…",
-        "en": "I have to…",
+        "who": "boris",
+        "t": "Я никому ничего не до́лжен.",
+        "en": "I don't have to do a thing.",
         "do": [
-         "mood misha sleepy",
-         "look misha anya",
-         "gest misha shrug"
+         "gest boris chest",
+         "look boris anya"
         ],
         "after": [
-         "sleep misha",
-         "fx zzz misha",
-         "gest anya rest",
+         "exit boris right",
+         "mood anya angry",
          "look anya cam"
         ]
        }
-      ],
-      "weather": "snow"
+      ]
      },
      "more": [
       [
@@ -1104,7 +1097,7 @@
        },
        {
         "who": "dima",
-        "t": "Это длинная история.",
+        "t": "Это долгая история.",
         "en": "It's a long story.",
         "do": [
          "look dima vrach",
@@ -1800,8 +1793,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Это не ваш.",
-        "en": "This isn't yours.",
+        "t": "Это не вам.",
+        "en": "This isn't for you.",
         "do": [
          "look prodavets misha",
          "mood prodavets neutral"
@@ -2800,7 +2793,7 @@
    ],
    "ep": {
     "title": {
-     "t": "Кто был раньше",
+     "t": "Кто тут был раньше",
      "en": "Who was here first"
     },
     "set": "balcony",
@@ -2957,7 +2950,7 @@
      }
     ],
     "ask": {
-     "q": "Сколько лет тут стол?",
+     "q": "Сколько лет тут стои́т стол?",
      "en": "How long has the table been here?",
      "a": [
       "Семь лет",
@@ -3524,14 +3517,15 @@
     {
      "id": "стена",
      "clip": {
-      "set": "stairwell",
-      "time": "day",
+      "set": "street",
+      "time": "evening",
       "cast": {
        "dima": "R",
        "baba": "OFFL"
       },
       "props": [
-       "w=word:АНЯ@C*1.3"
+       "s=wall@C*1.7",
+       "w=word:АНЯ@C*1.2"
       ],
       "say": [
        {
@@ -3545,8 +3539,8 @@
        },
        {
         "who": "baba",
-        "t": "Кто это писа́л на стене́?",
-        "en": "Who wrote this on the wall?",
+        "t": "Кто тут писа́л на стене́?",
+        "en": "Who wrote on the wall?",
         "do": [
          "enter baba L",
          "mood baba angry",
@@ -3773,8 +3767,8 @@
        "How's your wife?"
       ],
       [
-       "Моя жена в доме главная.",
-       "My wife's the boss at home."
+       "В доме главная — жена.",
+       "At home the wife is in charge."
       ],
       [
        "Это жена дире́ктора.",
@@ -3867,8 +3861,8 @@
      },
      {
       "who": "baba",
-      "t": "Муж. Тут мы первый день муж и жена.",
-      "en": "My husband. That's our first day as man and wife.",
+      "t": "Муж. Тут мы муж и жена. Первый день.",
+      "en": "My husband. Here we're man and wife. The first day.",
       "do": [
        "cam baba mid",
        "look baba f",
@@ -3977,7 +3971,7 @@
        "Anya and Dima"
       ],
       [
-       "Мама и Папа",
+       "Мама и папа",
        "Mum and Dad"
       ]
      ]

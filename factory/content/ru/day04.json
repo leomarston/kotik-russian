@@ -54,8 +54,8 @@
      },
      "more": [
       [
-       "Утро! Утро! Где еда?",
-       "Morning! Morning! Where's the food?"
+       "Уже утро, а ты ещё не спишь?",
+       "It's morning and you're still up?"
       ],
       [
        "Утром я не работаю.",
@@ -116,8 +116,8 @@
        "I'm already at work."
       ],
       [
-       "Уже ночь, а ты не спишь.",
-       "It's night already and you're not asleep."
+       "Уже пять, а его ещё нет.",
+       "It's five already and he's still not here."
       ]
      ]
     },
@@ -283,8 +283,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Самый.",
-        "en": "That's the biggest.",
+        "t": "Это и есть самый.",
+        "en": "This is the biggest.",
         "do": [
          "mood prodavets neutral",
          "look prodavets cam"
@@ -294,12 +294,12 @@
      },
      "more": [
       [
-       "Самый маленький хлеб — этот.",
-       "This is the smallest loaf."
+       "Это на́ша самая больша́я рыба.",
+       "This is our biggest fish."
       ],
       [
-       "Ты мой самый большой друг.",
-       "You're my biggest friend."
+       "Ты мой самый старый друг.",
+       "You're my oldest friend."
       ],
       [
        "Это са́мое важное.",
@@ -334,8 +334,8 @@
      },
      {
       "who": "anya",
-      "t": "Бори́с, ты скоро?",
-      "en": "Boris, will you be long?",
+      "t": "Бори́с, ты всё?",
+      "en": "Boris, are you done?",
       "do": [
        "enter anya L",
        "hold anya toothbrush",
@@ -383,8 +383,8 @@
      },
      {
       "who": "anya",
-      "t": "Мне надо на работу. Я красивая?",
-      "en": "I have to go to work. Do I look good?",
+      "t": "Мне на работу. Ну как, я красивая?",
+      "en": "I'm off to work. Well, do I look good?",
       "do": [
        "look anya boris",
        "mood anya happy",
@@ -460,7 +460,7 @@
     ],
     "ask": {
      "q": "Кто уже гото́в?",
-     "en": "Who is ready already?",
+     "en": "Who's already ready?",
      "a": [
       "Бори́с",
       "Boris"
@@ -528,8 +528,8 @@
        "Have you got time?"
       ],
       [
-       "Сегодня у меня есть время.",
-       "I've got time today."
+       "Сколько сейчас времени?",
+       "What time is it now?"
       ],
       [
        "Сейчас не время.",
@@ -540,51 +540,72 @@
     {
      "id": "ждать",
      "clip": {
-      "set": "stairwell",
+      "set": "beach",
       "time": "day",
       "cast": {
        "misha": "R",
-       "dima": "OFFL"
+       "baba": "OFFL"
       },
       "say": [
        {
         "do": [
-         "look misha up",
-         "mood misha neutral",
-         "hold misha bread"
+         "hold misha fishrod",
+         "mood misha happy",
+         "look misha left"
         ],
         "wait": 0.8
        },
        {
-        "who": "dima",
-        "t": "Он не работает.",
-        "en": "It's out of order.",
+        "who": "baba",
+        "t": "И где рыба?",
+        "en": "So where's the fish?",
         "do": [
-         "enter dima L",
-         "gest dima point",
-         "look dima misha"
+         "enter baba L",
+         "hold baba pan",
+         "mood baba angry",
+         "look baba misha",
+         "look misha baba"
         ]
        },
        {
         "who": "misha",
-        "t": "Я знаю. Жду.",
-        "en": "I know. I'm waiting.",
+        "t": "Жду.",
+        "en": "I'm waiting.",
         "do": [
-         "look misha dima",
-         "nod misha"
+         "mood misha neutral",
+         "look misha cam"
+        ]
+       },
+       {
+        "do": [
+         "cam wide",
+         "time evening",
+         "enter ryba C slide",
+         "mood ryba neutral",
+         "look ryba cam",
+         "look baba ryba",
+         "look misha ryba",
+         "mood baba surprised"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "ryba",
+        "t": "Я тоже жду.",
+        "en": "I'm waiting too.",
+        "do": [
+         "look ryba misha"
         ],
         "after": [
-         "look misha up",
-         "look dima up",
-         "mood dima confused"
+         "mood misha scared"
         ]
        }
       ]
      },
      "more": [
       [
-       "Я вас жду в магазине.",
-       "I'll be waiting for you in the shop."
+       "Жди здесь, я скоро.",
+       "Wait here, I won't be long."
       ],
       [
        "Стою́ и жду.",
@@ -696,8 +717,8 @@
        },
        {
         "who": "anya",
-        "t": "Мама. Она долго говорит.",
-        "en": "Mum. She goes on for a long time.",
+        "t": "Мама. Это долго.",
+        "en": "Mum. This'll take a long time.",
         "do": [
          "look anya sharik"
         ],
@@ -782,8 +803,8 @@
        "When are we going home?"
       ],
       [
-       "Я в магазин не е́ду.",
-       "I'm not going to the shop."
+       "Вы едете или нет?",
+       "Are you coming or not?"
       ],
       [
        "Мы едем на работу.",
@@ -794,8 +815,8 @@
    ],
    "ep": {
     "title": {
-     "t": "Вы долго ждёте?",
-     "en": "Have you been waiting long?"
+     "t": "Долго ждать?",
+     "en": "Is it a long wait?"
     },
     "set": "busstopset",
     "time": "morning",
@@ -818,8 +839,8 @@
      },
      {
       "who": "dima",
-      "t": "Вы долго ждёте?",
-      "en": "Have you been waiting long?",
+      "t": "А долго ждать?",
+      "en": "Is it a long wait?",
       "do": [
        "mood dima happy",
        "look dima anya",
@@ -953,8 +974,8 @@
      }
     ],
     "ask": {
-     "q": "Кто едет на работу?",
-     "en": "Who is going to work?",
+     "q": "Кто правда едет на работу?",
+     "en": "Who's really going to work?",
      "a": [
       "А́ня",
       "Anya"
@@ -1019,8 +1040,8 @@
        "Food's on the table. I go first."
       ],
       [
-       "Это мой первый чай сегодня.",
-       "This is my first tea today."
+       "Это мой первый кофе сегодня.",
+       "This is my first coffee today."
       ]
      ]
     },
@@ -1103,8 +1124,8 @@
       "say": [
        {
         "who": "misha",
-        "t": "Можно в кабинет?",
-        "en": "May I come into the office?",
+        "t": "Мне в этот кабинет?",
+        "en": "Is this the right office?",
         "do": [
          "enter misha R",
          "mood misha scared"
@@ -1136,8 +1157,8 @@
      },
      "more": [
       [
-       "Я думаю, это не мой кабинет.",
-       "I don't think this is my office."
+       "Извините, а где кабинет врача?",
+       "Excuse me, where's the doctor's office?"
       ],
       [
        "Кабинет там, а очередь здесь.",
@@ -1273,8 +1294,8 @@
        "The shop's empty again."
       ],
       [
-       "В доме пусто.",
-       "The house is empty."
+       "Там никого нет. Пусто.",
+       "There's nobody there. It's empty."
       ]
      ]
     }
@@ -1533,8 +1554,8 @@
       "say": [
        {
         "who": "baba",
-        "t": "Кто здесь главный?",
-        "en": "Who's in charge here?",
+        "t": "Так. И кто у вас главный?",
+        "en": "Right. And who's in charge here?",
         "do": [
          "enter baba R",
          "mood baba angry",
@@ -1577,8 +1598,8 @@
        "The boss sits, and you stand."
       ],
       [
-       "Это са́мое главное.",
-       "That's the main thing."
+       "Главное — не молчать.",
+       "The main thing is not to keep quiet."
       ]
      ]
     },
@@ -1997,8 +2018,8 @@
      },
      "more": [
       [
-       "Я тебя вижу и очень люблю!",
-       "I can see you and I love you very much!"
+       "Я тебя не вижу. Ты где?",
+       "I can't see you. Where are you?"
       ],
       [
        "Я вижу свет в окне.",
@@ -2044,8 +2065,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Не вы. Вон мужчина.",
-        "en": "Not you. That gentleman there.",
+        "t": "Не вы. Вон какой мужчина!",
+        "en": "Not you. Now that's a man!",
         "do": [
          "gest prodavets point",
          "look prodavets misha"
@@ -2279,8 +2300,8 @@
      },
      {
       "who": "baba",
-      "t": "Вон мужчина. Опять домой идёт.",
-      "en": "There's that man. Going home again.",
+      "t": "Вон мужчина идёт. И куда это он?",
+      "en": "There goes a man. Now where's he off to?",
       "do": [
        "cam baba mid"
       ]
@@ -2312,8 +2333,8 @@
      },
      {
       "who": "baba",
-      "t": "Ми́ша. Что ты делаешь?",
-      "en": "Misha. What are you doing?",
+      "t": "Ми́ша. И что это мы делаем?",
+      "en": "Misha. And what are we up to?",
       "do": [
        "cam baba close",
        "look baba cam",
@@ -2481,8 +2502,8 @@
        "I want more coffee."
       ],
       [
-       "Кофе — это не молоко.",
-       "Coffee isn't milk."
+       "Кофе не хочу. Есть молоко?",
+       "I don't want coffee. Is there any milk?"
       ],
       [
        "Кофе здесь очень хороший.",
@@ -2656,8 +2677,8 @@
      },
      "more": [
       [
-       "Бабушка, дорогая, спасибо!",
-       "Thank you, Grandma dear!"
+       "Дорого? А сколько?",
+       "Expensive? How much, then?"
       ],
       [
        "В магазине всё дорого.",
@@ -2722,7 +2743,7 @@
    ],
    "ep": {
     "title": {
-     "t": "Тогда вода",
+     "t": "Тогда воду",
      "en": "Water, then"
     },
     "set": "cafe",
@@ -2833,7 +2854,7 @@
      },
      {
       "who": "anya",
-      "t": "Тогда… вода́.",
+      "t": "Тогда… воду.",
       "en": "Then… water.",
       "do": [
        "cam anya close",
@@ -3095,8 +3116,8 @@
        "What an interesting house!"
       ],
       [
-       "Здесь что-то интересное.",
-       "There's something interesting here."
+       "Там есть что-то интересное?",
+       "Is there anything interesting there?"
       ]
      ]
     },
@@ -3161,8 +3182,8 @@
        "I know this house very well."
       ],
       [
-       "Отлично! Тогда завтра.",
-       "Great! Tomorrow then."
+       "Отлично! Когда едем?",
+       "Great! When do we leave?"
       ]
      ]
     },

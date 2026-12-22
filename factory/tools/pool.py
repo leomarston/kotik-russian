@@ -3,12 +3,14 @@ import sys, os, random, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from vocab import *
 import pickle
 def rows(L):
-    c = f'{R}/data/human_{L}.pkl'
+    c = f'{R}/data/pool_{L}.pkl'
     if os.path.exists(c): return pickle.load(open(c, 'rb'))
     out = [];
     for l in open(f'{R}/data/human_{L}.tsv', encoding='utf-8'):
-        t, en = l.rstrip('\n').split('\t'); out.append((t, en, tuple(frozenset({key(k)} | {key(x) for x in lemmas(L, k)}) for k in tokens(L, t))))
-    pickle.dump(out, open(c, 'wb')); return out
+        t, en = l.rstrip('\n').split('\t')
+        if not 1 < len(tokens(L, t)) < 9: continue
+        out.append((t, en, tuple(frozenset({key(k)} | {key(x) for x in lemmas(L, k)}) for k in tokens(L, t))))
+    seen = {}; out = [(t, en, tuple(seen.setdefault(z, z) for z in q)) for t, en, q in out[:170000]]; pickle.dump(out, open(c, 'wb')); return out
 if __name__ == '__main__':
     L, D = sys.argv[1], int(sys.argv[2]); ask = sys.argv[3:]
     pl = next(d for d in plan(L)['days'] if d['n'] == D); ask = ask or [w for b in pl['blocks'] for w in b['words']]

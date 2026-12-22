@@ -1188,37 +1188,38 @@
       "time": "day",
       "cast": {
        "prodavets": "L",
-       "misha": "R"
+       "boris": "CR"
       },
       "props": [
-       "t=table@C"
+       "t=table@CR*1.2",
+       "n=laptop@C*.7 on:t"
       ],
       "say": [
        {
         "who": "prodavets",
-        "t": "Почему вы тут спите?",
-        "en": "Why are you sleeping here?",
+        "t": "Почему вы тут сидите?",
+        "en": "Why are you sitting here?",
         "do": [
-         "sleep misha",
-         "mood misha sleepy",
          "mood prodavets angry",
          "gest prodavets hips",
-         "look prodavets misha"
+         "look prodavets boris",
+         "mood boris neutral",
+         "look boris n"
         ]
        },
        {
-        "who": "misha",
-        "t": "Потому что я…",
-        "en": "Because I…",
+        "who": "boris",
+        "t": "Потому что я кот.",
+        "en": "Because I'm a cat.",
         "do": [
-         "wake misha",
-         "mood misha scared",
-         "look misha prodavets"
+         "mood boris smug",
+         "look boris prodavets"
         ],
         "after": [
-         "mood misha sleepy",
-         "sleep misha",
-         "fx zzz misha"
+         "gest prodavets rest",
+         "mood prodavets thinking",
+         "nod prodavets",
+         "look boris n"
         ]
        }
       ]
@@ -1449,8 +1450,8 @@
      },
      "more": [
       [
-       "Первый шаг — самый важный.",
-       "The first step is the most important one."
+       "Я слышу шаги. Это ты?",
+       "I can hear footsteps. Is that you?"
       ],
       [
        "Ещё шаг — и я дома.",
@@ -2274,8 +2275,8 @@
      },
      {
       "who": "anya",
-      "t": "Вы кого-то ждёте?",
-      "en": "Are you waiting for someone?",
+      "t": "Вы это мне?",
+      "en": "Are you talking to me?",
       "do": [
        "cam wide",
        "jump dima",
@@ -3054,8 +3055,8 @@
      },
      "more": [
       [
-       "Почему он не пришёл?",
-       "Why didn't he come?"
+       "Кто там пришёл?",
+       "Who's that at the door?"
       ],
       [
        "Ко мне никто не пришёл.",
@@ -3144,8 +3145,8 @@
        },
        {
         "who": "anya",
-        "t": "Ди́ма? Вы что тут делаете?",
-        "en": "Dima? What are you doing here?",
+        "t": "Ди́ма? Вам плохо?",
+        "en": "Dima? Are you all right?",
         "do": [
          "enter anya L",
          "mood anya surprised",
@@ -3323,8 +3324,8 @@
      },
      {
       "who": "misha",
-      "t": "Хорошо. Мы придём.",
-      "en": "All right. We'll go.",
+      "t": "Хорошо. Мы завтра.",
+      "en": "All right. We'll go tomorrow.",
       "do": [
        "cam misha mid",
        "mood misha happy",
@@ -3555,7 +3556,7 @@
       "cast": {
        "vrach": "L",
        "boris": "C",
-       "misha": "RR"
+       "misha": "R"
       },
       "say": [
        {
@@ -3591,8 +3592,8 @@
      },
      "more": [
       [
-       "Вы похожи на ва́шу бабушку.",
-       "You look like your grandmother."
+       "Вы так похожи на бабушку!",
+       "You look so much like your grandmother!"
       ],
       [
        "Я похож на маму.",

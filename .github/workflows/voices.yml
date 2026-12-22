@@ -7,12 +7,14 @@ permissions: { contents: write }
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { days: '${{ steps.d.outputs.days }}' }
+    outputs: { days: '${{ steps.d.outputs.days }}', only: '${{ steps.d.outputs.only }}' }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: factory/render.json, sparse-checkout-cone-mode: false }
       - id: d
-        run: echo "days=$(python3 -c "import json;print(json.dumps(json.load(open('factory/render.json'))['days']))")" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "days=$(python3 -c "import json;print(json.dumps(json.load(open('factory/render.json'))['days']))")" >> "$GITHUB_OUTPUT"
+          echo "only=$(python3 -c "import json;print(json.load(open('factory/render.json')).get('only',''))")" >> "$GITHUB_OUTPUT"
   day:
     needs: plan
     runs-on: ubuntu-latest
@@ -20,7 +22,7 @@ jobs:
     strategy: { fail-fast: false, max-parallel: 20, matrix: { day: '${{ fromJson(needs.plan.outputs.days) }}' } }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: factory }
+        with: { sparse-checkout: "/factory/\n/course/d*.json", sparse-checkout-cone-mode: false }
       - uses: actions/cache@v4
         id: m
         with: { path: models, key: models-1 }
@@ -34,7 +36,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
           pip install -q sherpa_onnx==2.0.4 numpy pymorphy3 simplemma
           gunzip -k factory/data/*.gz
-          mkdir -p out && MODELS=$PWD/models REPORTS=$PWD/out python3 factory/tools/render.py ru ${{ matrix.day }} out 2> err.txt | tail -60; tail -3 err.txt; test -f out/d$(printf %02d ${{ matrix.day }}).json
+          mkdir -p out && cp course/d$(printf %02d ${{ matrix.day }}).json out/ 2>/dev/null; MODELS=$PWD/models REPORTS=$PWD/out python3 factory/tools/render.py ru ${{ matrix.day }} out --only='${{ needs.plan.outputs.only }}' 2> err.txt | tail -60; tail -3 err.txt; test -f out/d$(printf %02d ${{ matrix.day }}).json
       - uses: actions/upload-artifact@v4
         with: { name: 'day-${{ matrix.day }}', path: out, retention-days: 3 }
   publish:
@@ -47,10 +49,10 @@ jobs:
         with: { path: got, pattern: 'day-*', merge-multiple: true }
       - run: |
           sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null)
-          pip install -q cairosvg pymorphy3 simplemma
+          pip install -q pillow pymorphy3 simplemma
           gunzip -kf factory/data/*.gz
-          mkdir -p course/a factory/reports
-          for f in got/d??.json; do d=$(basename $f .json); rm -rf course/a/$d; cp -r got/a/$d course/a/; cp $f course/; done
+          git pull -q --rebase origin main; mkdir -p course/a factory/reports
+          for f in got/d??.json; do d=$(basename $f .json); [ -z '${{ needs.plan.outputs.only }}' ] && rm -rf course/a/$d; mkdir -p course/a/$d; [ -d got/a/$d ] && cp -r got/a/$d/. course/a/$d/; cp $f course/; done
           cp got/*.report.json factory/reports/ || true
           python3 factory/tools/pack.py ru .
           rm -f factory/data/ru_stress.json factory/data/lem_??.txt; rm -rf got

@@ -8,6 +8,7 @@ MD = os.environ.get('MODELS', '/home/claude/dl/models'); S = MD + '/sherpa-onnx-
 SR = 44100; NT = int(os.environ.get('THREADS', os.cpu_count() or 2))
 ap = argparse.ArgumentParser(); ap.add_argument('lang'); ap.add_argument('day', type=int); ap.add_argument('out'); ap.add_argument('--only', default=''); ap.add_argument('--steps', type=int, default=8); a = ap.parse_args()
 L, N = a.lang, a.day; only = set(a.only.split(',')) - {''}
+def skip(tag): return bool(only) and tag not in only and tag[0] + '*' not in only   # --only x* = just the extra clips
 c = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(duration_predictor=S + 'duration_predictor.int8.onnx', text_encoder=S + 'text_encoder.int8.onnx', vector_estimator=S + 'vector_estimator.int8.onnx', vocoder=S + 'vocoder.int8.onnx', tts_json=S + 'tts.json', unicode_indexer=S + 'unicode_indexer.bin', voice_style=S + 'voice.bin'), num_threads=NT, provider='cpu'), max_num_sentences=1)
 TTS = sherpa_onnx.OfflineTts(c)
 ASR = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=P + 'encoder.int8.onnx', decoder=P + 'decoder.int8.onnx', joiner=P + 'joiner.int8.onnx', tokens=P + 'tokens.txt', num_threads=NT, model_type='nemo_transducer')
@@ -26,7 +27,7 @@ def trim(y):
 def resample(y, k):   # k > 1: higher and shorter
     n = int(len(y) / k); return np.interp(np.arange(n) * k, np.arange(len(y)), y).astype(np.float32)
 def speak(text, voice, speed, pitch):
-    k = 2 ** (pitch / 12); g = sherpa_onnx.GenerationConfig(); g.sid = voice; g.num_steps = a.steps; g.speed = max(.5, speed / k); g.extra = {'lang': L}
+    k = 2 ** (pitch / 12); g = sherpa_onnx.GenerationConfig(); g.sid = voice; g.num_steps = STEPS[0]; g.speed = max(.5, speed / k); g.extra = {'lang': L}
     o = TTS.generate(text, g); y = np.array(o.samples, dtype=np.float32)
     if k != 1: y = resample(y, k)
     y = trim(y); r = np.sqrt(np.mean(y[np.abs(y) > .01] ** 2)) if (np.abs(y) > .01).any() else 1; y = y * (.11 / r); m = np.abs(y).max()
@@ -37,6 +38,7 @@ def hear(y):
         if t.startswith((' ', '▁')) or not ws: ws.append([t.strip(' ▁'), tm - .25])
         else: ws[-1][0] += t
     return r.text, ws
+STEPS = [a.steps]
 report = []
 NUMW = {'es': 'cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece quince veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento mil millon millones doscientos doscientas primero primera segundo',
  'it': 'zero uno una un due tre quattro cinque sei sette otto nove dieci undici dodici venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento mila mille milione milioni primo prima secondo',
@@ -49,8 +51,9 @@ def fair(want, heard):   # "3 euro" and "tre euro" are the same thing heard
 SAME = {'see': 'si', 'c': 'si', 'sea': 'si', 'two': 'tu', 'too': 'tu', 'to': 'tu', 'yes': 'yo', 'k': 'que', 'okay': 'que', 'ok': 'que', 'key': 'chi', 'ma': 'ma', 'know': 'no', 'nah': 'na', 'e': 'e', 'eh': 'e'}   # one-syllable lines are often written down as English
 def record(text, voice, speed, pitch, tag):
     want = norm(text); j = ''.join(want); best = None
-    for n in range(5 if len(j) > 3 else 2):
-        y = speak(text, voice, speed * (1 if n < 3 else .93), pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); fw, fh = fair(text, h); cer = lev(j, got) / max(1, len(j)) if fw == j else lev(fw, fh) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
+    for n in range(8 if len(j) > 3 else 2):   # the voice sometimes babbles on one wording: then nudge the punctuation, the speed, the steps
+        tx = [text, text, text, re.sub(r'\.$', '!', text), text.replace('. ', ', '), text.rstrip('.!?…') + ' …', text.replace(',', ''), text + ' '][n]; STEPS[0] = a.steps + (0 if n < 5 else 6)
+        y = speak(tx, voice, speed * [1, 1, 1.04, .95, .97, .92, 1.06, .88][n], pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); fw, fh = fair(text, h); cer = lev(j, got) / max(1, len(j)) if fw == j else lev(fw, fh) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
         bad = cer + (0 if 4 < cps < 26 or len(j) < 5 else .5)
         if best is None or bad < best[0]: best = (bad, y, ws, h)
         if bad <= (.0 if len(j) > 7 else .2): break
@@ -98,22 +101,8 @@ def say(text, who, tag, k=1.0):
     v = C.get(who) or NV; t = text
     if L == 'ru': text = ru_stress.mark(text)
     y, ws = record(text if re.search(r'[.!?…]$', text) else text + '.', v['voice'], base * v.get('speed', 1) * k, v.get('pitch', 0), tag); w = timing(text, y, ws); return {'t': text, 'y': y, 'w': w, 'm': lips(y, w)}
-PRI = {}
-def ids(w):
-    """which course words are inside this written word"""
-    if w in PRI: return PRI[w]
-    o = []
-    for t in tokens(L, w):
-        kk = [key(t)] + [key(x) for x in lemmas(L, t)]; hit = next((OWN[q] for q in kk if q in OWN), None)
-        if hit and hit not in o: o.append(hit)
-    PRI[w] = '+'.join(o) or 0; return PRI[w]
-OWN = {}
-for i_ in words(L):
-    if ' ' not in i_: OWN[key(i_)] = i_
-for i_ in words(L):
-    for q_ in keys_of(L, i_):
-        if ' ' not in i_: OWN.setdefault(q_, i_)
-def line(r, s, who, en, **k): return {'i': [ids(w) for w in r['t'].split()], 'who': who, 't': r['t'], 'en': en, 's': round(s, 3), 'e': round(s + len(r['y']) / SR, 3), 'w': [[w, round(s + p, 2), round(s + q, 2)] for w, p, q in r['w']], 'm': r['m'], **k}
+import owner
+def line(r, s, who, en, **k): return {'i': owner.ids(L, r['t']), 'who': who, 't': r['t'], 'en': en, 's': round(s, 3), 'e': round(s + len(r['y']) / SR, 3), 'w': [[w, round(s + p, 2), round(s + q, 2)] for w, p, q in r['w']], 'm': r['m'], **k}
 class Mix:
     def __init__(s): s.b = np.zeros(SR * 5, np.float32); s.n = 0
     def add(s, y, t, g=1.0):
@@ -133,23 +122,32 @@ def scene(sc, tag, wc):
         elif e['a'] == 'cut': m.add(sfx.get('whoosh'), max(0, e['t'] - .1), .7)
     return m, [e for e in ev if e['a'] != 'sfx'], [line(r, s, x['who'], x['en'], **{k: 1 for k in ('off', 'anon') if x.get(k)}) for r, (s, _), x in zip(R_, spans, sp)], T
 D = load(L, f'day{N:02d}.json'); PL = next(d for d in plan(L)['days'] if d['n'] == N); of = f'{a.out}/d{N:02d}.json'
-old = json.load(open(of)) if only and os.path.exists(of) else None; res = {'n': N, 'title': PL['title'], 'blocks': []}; k = 0; t0 = time.time(); total = 0
+old = json.load(open(of)) if only and os.path.exists(of) else None; res = {'n': N, 'title': PL['title'], 'blocks': []}; k = xk = 0; EXTRA = []
+for n_ in range(1, 6):
+    try: EXTRA += [x for x in load(L, f'extra{n_}.json') if x['day'] == N]
+    except FileNotFoundError: pass
+t0 = time.time(); total = 0
 for bi, b in enumerate(D['blocks']):
     B = {'words': [], 'ep': None}
     for w in b['words']:
         k += 1; tag = f'w{k:02d}'; f = f'a/d{N:02d}/{tag}.mp3'
-        if only and tag not in only: B['words'].append(old['blocks'][bi]['words'][len(B['words'])]); continue
+        if skip(tag): B['words'].append(old['blocks'][bi]['words'][len(B['words'])]); continue
         W = words(L)[w['id']]; m, ev, ls, T = scene(w['clip'], tag, True); card = round(T, 2); m.add(sfx.get('card'), card); x = say(W['show'], None, tag + '/word', .82); s1 = card + .42; m.add(x['y'], s1); s2 = s1 + len(x['y']) / SR + .75; m.add(x['y'], s2); end = round(s2 + len(x['y']) / SR + .7, 2)
         mo = []; t = end + .3; who = [q for q in w['clip']['cast'] if q in C] or list(C)[:2]
         for j, (tx, en) in enumerate(w['more']):
             p = who[j % len(who)] if j < 2 else sorted(C)[(k * 7 + j) % len(C)]; r = say(tx, p, f'{tag}/more{j+1}'); m.add(r['y'], t); mo.append(line(r, t, p, en)); t = round(t + len(r['y']) / SR + .5, 2)
         total += m.save(f'{a.out}/{f}', t); B['words'].append({'id': w['id'], 'show': ru_stress.mark(W['show']) if L == 'ru' else W['show'], 'en': W['en'], 'note': W['note'], 'pos': W['pos'], 'pic': W['pic'], 'a': f, 'ev': ev, 'lines': ls, 'card': card, 'say': [round(s1, 2), round(s2, 2), round(len(x['y']) / SR, 2)], 'end': end, 'more': mo})
     tag = f'e{bi+1}'; f = f'a/d{N:02d}/{tag}.mp3'
-    if only and tag not in only: B['ep'] = old['blocks'][bi]['ep']
+    if skip(tag): B['ep'] = old['blocks'][bi]['ep']
     else:
         e = b['ep']; m, ev, ls, T = scene(e, tag, False); m.add(sfx.get('open'), 0, .8); q = e['ask']; r = say(q['q'], None, tag + '/ask'); qs = round(T + .3, 2); m.add(r['y'], qs); z = say(q['a'][0], None, tag + '/answer'); zs = round(qs + len(r['y']) / SR + .5, 2); m.add(z['y'], zs)
         total += m.save(f'{a.out}/{f}', zs + len(z['y']) / SR + .3); mk = ru_stress.mark if L == 'ru' else (lambda s: s)
         B['ep'] = {'title': {'t': mk(e['title']['t']), 'en': e['title']['en']}, 'a': f, 'ev': ev, 'lines': ls, 'end': T, 'ask': {'q': line(r, qs, None, q['en']), 'a': [mk(q['a'][0]), q['a'][1]], 'no': [[mk(x), y] for x, y in q['no']], 'say': [zs, round(len(z['y']) / SR, 2)]}}
+    B['extra'] = []
+    for x in [x for x in EXTRA if x['block'] == bi + 1]:
+        xk += 1; tag = f'x{xk:02d}'; f = f'a/d{N:02d}/{tag}.mp3'
+        if skip(tag): B['extra'] = (old['blocks'][bi].get('extra') or []); continue
+        m, ev, ls, T = scene(x['clip'], tag, False); total += m.save(f'{a.out}/{f}', T); B['extra'].append({'id': x['id'], 'a': f, 'ev': ev, 'lines': ls, 'end': T})
     res['blocks'].append(B); print(f'{L} day {N} block {bi+1} done, {total:.0f} s of audio in {time.time()-t0:.0f} s', flush=True)
 try: LT = load(L, 'letters.json').get(str(N))
 except FileNotFoundError: LT = None
@@ -157,7 +155,7 @@ if LT:
     res['letters'] = []
     for j, l in enumerate(LT):
         f = f'a/d{N:02d}/l{j+1:02d}.mp3'
-        if only and f'l{j+1:02d}' not in only: res['letters'].append(old['letters'][j]); continue
+        if skip(f'l{j+1:02d}'): res['letters'].append(old['letters'][j]); continue
         m = Mix(); m.add(sfx.get('pop'), .15); x = say(l['w'], None, f'letter {l["up"]}', .8); t1 = .5; m.add(x['y'], t1); t2 = t1 + len(x['y']) / SR + .8; m.add(x['y'], t2); T = round(t2 + len(x['y']) / SR + .5, 2); m.save(f'{a.out}/{f}', T); res['letters'].append({**l, 'a': f, 'at': .15, 'end': T})
 json.dump(res, open(of, 'w'), ensure_ascii=False, separators=(',', ':')); json.dump(report, open(os.path.join(os.environ.get('REPORTS', '/tmp'), f'{L}{N:02d}.report.json'), 'w'), ensure_ascii=False, indent=1)
 print('unclear lines:', len(report)); [print('  ', r) for r in report[:40]]

@@ -20,14 +20,24 @@
  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" fill=\"#6B1D2A\"/><rect x=\"66\" y=\"126\" width=\"380\" height=\"250\" rx=\"46\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" transform=\"rotate(-5 256 251)\"/><path d=\"M190 366v78l72-74z\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" stroke-linejoin=\"round\"/><path d=\"M188 352h84v24h-84z\" fill=\"#FBF0D9\" transform=\"rotate(-5 256 251)\"/><g transform=\"rotate(-5 256 251)\" fill=\"#D8432C\"><path d=\"M340 176v154h-42v-48h-18l-34 48h-50l42-56q-32-12-32-46 0-52 60-52zm-42 34h-28q-24 0-24 20t24 20h28z\"/></g></svg>",
  "translit": true,
  "cover": {
-  "set": "street",
+  "set": "livingroom",
   "time": "day",
   "cast": {
    "anya": "L",
-   "dima": "R"
+   "ryba": "C",
+   "boris": "R"
   },
   "props": [],
-  "say": []
+  "say": [
+   {
+    "do": [
+     "mood anya happy",
+     "mood boris smug",
+     "mood ryba neutral"
+    ],
+    "wait": 1
+   }
+  ]
  },
  "doors": [
   "8",

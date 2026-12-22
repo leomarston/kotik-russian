@@ -109,3 +109,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-
 .about{font-size:14px;font-weight:600;line-height:1.45;margin-top:14px;opacity:.85}.about a{color:inherit}
 @media(max-height:640px){.t{font-size:min(var(--fs,30px),25px)}.en{font-size:15px;margin-top:3px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.hl{color:var(--lit)}
+/* a gap to fill needs room for the choices */
+.s.gapq .t{font-size:calc(var(--fs,30px) * .86)}.s.gapq .en{margin-top:3px;font-size:15.5px}.s.gapq .who{margin-bottom:3px;font-size:14px}.s.gapq .tr{font-size:14px;margin-top:1px}.s.gapq .tiles{gap:7px;margin-top:9px!important}.s.gapq .tiles button{min-height:40px;font-size:18px;padding:3px 12px 6px}

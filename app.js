@@ -304,7 +304,7 @@ function setCurrent(i) {
 }
 let dragging = false;
 const dlgOpen = () => document.querySelector('dialog[open]');
-const canPlay = () => tab === 'feed' && !prof && !document.hidden && !gateOpen && !dlgOpen() && !dragging && !window.LEARN_ON;
+const canPlay = () => tab === 'feed' && !prof && !document.hidden && !gateOpen && !dlgOpen() && !dragging;
 
 async function activate() {
   if (act === cur || cur < 0) { sync(); return; }
@@ -492,8 +492,7 @@ function openFeed(kind, quiet) {
 backBtn.innerHTML = IC.back; backBtn.addEventListener('click', closeList);
 $('#feeds').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; b.blur();
-  if (b.dataset.feed === 'learn') { halt(); $$('#feeds button').forEach(x => x.setAttribute('aria-selected', x === b)); if (window.LEARN) LEARN.feed(); return; }
-  if (window.LEARN_ON && window.LEARN) { LEARN.hideFeed(); $$('#feeds button').forEach(x => x.setAttribute('aria-selected', x.dataset.feed === list.kind)); if (b.dataset.feed === list.kind) { want = true; return sync(); } }
+  if (b.dataset.feed === 'learn') { halt(); location.href = './'; return; }
   if (b.dataset.feed !== list.kind) openFeed(b.dataset.feed);
 });
 
@@ -526,7 +525,7 @@ function askLevel() {
 }
 lvBtn.addEventListener('click', e => { e.stopPropagation(); lvBtn.blur(); askLevel(); });
 
-const pages = {learn: $('#page-learn'), explore: $('#page-explore'), saved: $('#page-saved'), me: $('#page-me')}, pProf = $('#page-prof'), tabsEl = $('#tabs'), dark = matchMedia('(prefers-color-scheme:dark)');
+const pages = {explore: $('#page-explore'), saved: $('#page-saved'), me: $('#page-me')}, pProf = $('#page-prof'), tabsEl = $('#tabs'), dark = matchMedia('(prefers-color-scheme:dark)');
 function place(t, p, keep) {         // what is on top: the feed, a page, or an account over it
   toastEl.classList.remove('on'); const was = tab; tab = t; prof = p || null;
   for (const k in pages) pages[k].hidden = k !== t; pProf.hidden = !prof;
@@ -534,7 +533,7 @@ function place(t, p, keep) {         // what is on top: the feed, a page, or an 
   $$('button', tabsEl).forEach(b => b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   document.querySelector('meta[name=theme-color]').content = onFeed || dark.matches ? (onFeed ? '#000000' : '#0B0B0C') : '#ffffff';
   if (prof && !keep) drawProf(); else if (!prof && t !== 'feed' && (was !== t || !pages[t].firstChild)) DRAW[t]();
-  if (!onFeed) { halt(); if (window.LEARN) LEARN.pause(); } else if (window.LEARN_ON && window.LEARN) LEARN.feed();
+  if (!onFeed) { halt(); }
   layer();
 }
 function showTab(t) {
@@ -543,7 +542,7 @@ function showTab(t) {
   if (!isMain()) openFeed('all', true);
   place(t); pages[t].scrollTop = 0;
 }
-tabsEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) showTab(b.dataset.tab); });
+tabsEl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.tab === 'learn') { halt(); location.href = './'; return; } showTab(b.dataset.tab); });
 function openProf(a) { if (!groups.has(a)) return; if (dlgOpen()) closeD(dlgOpen()); place(tab, a); pProf.scrollTop = 0; }
 
 /* account page */
@@ -646,7 +645,7 @@ pages.me.addEventListener('click', e => {
   else if (d.rate) { setRate(+d.rate); $$('[data-rate]', pages.me).forEach(x => x.setAttribute('aria-checked', +x.dataset.rate === st.set.rate)); }
   else if (d.acc) openProf(d.acc); else if (d.fol) { setFollow(d.fol, true); } else if (d.a === 'reset') askReset(); else if (d.a === 'credits') openCredits();
 });
-const DRAW = {learn: () => window.LEARN && LEARN.draw(pages.learn), explore: drawExplore, saved: drawSaved, me: drawMe};
+const DRAW = {explore: drawExplore, saved: drawSaved, me: drawMe};
 
 /* ----------------------------------------------------------------- dialogs */
 const dlg = {sheet: $('#sheet'), cards: $('#cards'), ask: $('#ask')};

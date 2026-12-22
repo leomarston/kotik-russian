@@ -1,0 +1,74 @@
+[
+ {
+  "at": "w04/word",
+  "want": "про.",
+  "heard": "Proa.",
+  "err": 1.33
+ },
+ {
+  "at": "w05/2",
+  "want": "Да!",
+  "heard": "Da.",
+  "err": 1.0
+ },
+ {
+  "at": "w07/word",
+  "want": "час.",
+  "heard": "Chas.",
+  "err": 1.33
+ },
+ {
+  "at": "w13/2",
+  "want": "О ры́бе.",
+  "heard": "По рыбе.",
+  "err": 0.2
+ },
+ {
+  "at": "w13/word",
+  "want": "о.",
+  "heard": "Or.",
+  "err": 2.0
+ },
+ {
+  "at": "w26/word",
+  "want": "год.",
+  "heard": "God.",
+  "err": 1.0
+ },
+ {
+  "at": "w28/word",
+  "want": "ра́нний.",
+  "heard": "Ranni.",
+  "err": 1.0
+ },
+ {
+  "at": "w29/word",
+  "want": "семь.",
+  "heard": "Сем",
+  "err": 0.25
+ },
+ {
+  "at": "e6/8",
+  "want": "Мой.",
+  "heard": "Moi.",
+  "err": 1.0
+ },
+ {
+  "at": "w34/word",
+  "want": "пойти́.",
+  "heard": "Пайти.",
+  "err": 0.2
+ },
+ {
+  "at": "w39/word",
+  "want": "муж.",
+  "heard": "Much.",
+  "err": 1.33
+ },
+ {
+  "at": "e8/4",
+  "want": "Я.",
+  "heard": "Yeah.",
+  "err": 4.0
+ }
+]
